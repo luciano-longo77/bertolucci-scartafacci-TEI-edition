@@ -1,4 +1,4 @@
-# `schema/` — Schema di progetto e validazione
+# `schema/` - Schema di progetto e validazione
 
 Questa cartella contiene il **gate di qualità** dell'edizione: la personalizzazione TEI da cui si
 generano gli schemi e le regole d'integrità che ogni file del corpus deve rispettare.
