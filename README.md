@@ -1,101 +1,147 @@
-# Edizione scientifica digitale degli «Scartafacci» di Attilio Bertolucci
+# `build/` — strumenti dell'edizione
 
-*Edizione critico-genetica in TEI P5 degli autografi inediti di Attilio Bertolucci
-(1930–1940) conservati presso l'Archivio di Stato di Parma.*
-
-![TEI P5](https://img.shields.io/badge/TEI-P5-blue) ![Stato](https://img.shields.io/badge/stato-attiva-brightgreen) ![Validazione](https://img.shields.io/badge/validazione-ODD%20%2B%20Schematron-blue) ![Documentazione](https://img.shields.io/badge/documentazione-CC%20BY%204.0-green) ![Testi](https://img.shields.io/badge/testi-%C2%A9%20protetti-lightgrey)
-
-## Descrizione
-
-Il progetto realizza l'**edizione critico-genetica digitale** di un nucleo di
-autografi poetici inediti di Attilio Bertolucci (1930–1940), con l'obiettivo di
-rappresentare non un testo fisso ma il **processo di scrittura**: le fasi
-redazionali, le correzioni, le stratificazioni della pagina. La codifica segue le
-*Guidelines* della **TEI P5** ed è governata da uno schema di progetto (ODD) con
-controlli di integrità automatici (Schematron) in integrazione continua.
-
-## Oggetto e corpus
-
-Autografi conservati presso l'**Archivio di Stato di Parma**, «Archivio della
-Letteratura – Archivio Bertolucci», sezione *Poesie inedite degli anni tra le due
-guerre e del primo dopoguerra*. Il corpus comprende autografi inediti degli anni
-Trenta, testi coevi senza data, testi anteriori al 1929 e appendici (redazioni
-plurime, testi depennati, appunti d'autore).
-
-## Modello di codifica
-
-- **Standard:** TEI P5 (moduli *Header, Manuscript Description, Verse, Transcription
-  of Primary Sources, Critical Apparatus, Linking*).
-- **Apparato:** *parallel-segmentation* con `<app>`/`<rdg>` **senza `<lem>`** (scelta
-  statutaria): le fasi coesistono senza gerarchizzarle in un lemma; la lezione
-  critica è a sua volta un `<rdg>` (`#txt-c`), ordinata insieme alle altre da `@varSeq`.
-- **Fenomeni codificati:** aggiunte, cassature, sostituzioni, rivergature, spazi
-  bianchi, lacune materiali e incertezze grafiche (`add`, `del`, `subst`,
-  `retrace`, `space`, `gap`, `supplied`, `unclear`).
-- **Governance:** header di corpus unico (`teiCorpus`), vocabolari controllati
-  (mani/`medium`), validazione via **ODD + Schematron** con CI. Vedi
-  [`documentation/00-convenzioni.md`](documentation/00-convenzioni.md) e
-  [`schema/README.md`](schema/README.md).
-
-## Contenuto del repository
+Questa cartella raccoglie gli script che costruiscono il motore pubblico a partire dai dati non esposti per ragioni di copyright.
+Nessuno di essi contiene testo protetto; essi operano sui testi integrali, che restano in un repository privato (usati per motivi esclusivi di ricerca e studio),
+e ne derivano ciò che può stare nel repository pubblico.
 
 ```
-README.md             questo file
-.gitignore            esclude lo strato privato (testi, immagini)
-.github/workflows/    CI di validazione (well-formedness + RNG + Schematron)
-documentation/        documentazione tecnica — vedi documentation/README.md
-schema/               ODD di progetto, RNG, Schematron — vedi schema/README.md
-header/               header di corpus condiviso (teiCorpus)
-build/                strumenti (migrazione; redazione e statistiche in arrivo)
+build/
+├── redact.py            redazione pubblica: dal master genera lo specimen col corpo OSCURATO
+├── verifica_specimen.py modulo di controllo da eseguire PRIMA di committare uno specimen
+├── migrate.py           migrazione: dal vecchio impianto Versioning Machine al nuovo modello
+└── README.md            questo file
 ```
 
-In programma: `specimen/` (file TEI dimostrativi redatti, senza testo protetto),
-`analysis/` (statistiche delle varianti), `CITATION.cff` + DOI.
+---
 
-> **Due strati.** Questo repository è il **motore pubblico** (metodo, schema,
-> strumenti). I file TEI col **testo integrale** vivono in uno **strato privato**
-> separato e non sono distribuiti qui (vedi *Diritti*).
+## `redact.py` — redazione pubblica (corpo oscurato)
 
-## Diritti e disponibilità
+### A che cosa serve
 
-- Il **testo poetico** di Attilio Bertolucci è protetto dal diritto d'autore
-  (tutela sino al 2070) ed è edito a stampa in *Il fuoco e la cenere. Versi e prose
-  dal tempo perduto*, a cura di P. Lagazzi e G. Palli Baroni, Diabasis, 2014. **Non
-  è distribuito in questo repository.**
-- Le **riproduzioni fotografiche** dei manoscritti appartengono all'Archivio di
-  Stato di Parma e non sono distribuite.
-- La documentazione può citare **brevi frammenti** dei testi a fini di studio e
-  critica (art. 70, l. 633/1941).
+Il testo poetico di Attilio Bertolucci è protetto dal diritto d'autore (tutela fino al 2070), e perciò l'opera
+non può essere pubblicata per intero. Il *metodo* dell'edizione, però, sì; e la citazione di brani a
+fini di critica e di ricerca è a sua volta lecita, perché la tutela il diritto di citazione (art. 70
+l. 633/1941). Su questa distinzione si fonda lo specimen pubblico.
 
-## Stato del progetto
+`redact.py` prende un file dal master privato (`texts/`) e ne genera una copia pubblica
+(`specimen/*.public.xml`) in cui è oscurato — sostituito da `▒` — il solo *testo-edizione*, cioè i versi
+del corpo (`l`) e le letture dell'apparato (`rdg`/`lem`). Sono queste, infatti, le parti che, lette in
+fila, ricostruirebbero il componimento per intero e in tutte le sue fasi: riprodurle equivarrebbe a
+pubblicare l'opera. Tutto il resto resta leggibile.
 
-Reingegnerizzazione dal precedente modello *Versioning Machine* **consolidata**:
-header di corpus unico, vocabolari controllati e schema di progetto (ODD) con
-Schematron e CI sono **attivi**. È in corso la **migrazione** dei file del corpus
-al nuovo modello (strato privato). La documentazione tecnica in `documentation/` è
-il riferimento metodologico dell'edizione.
+### Il principio: opera contro citazione
 
-## Come citare
+Il confine non è fra parole lecite e parole vietate, ma fra la riproduzione dell'opera intera e il
+discorso che la studia. Si oscura perciò ciò che *rifà il testo* — i versi e l'apparato — e si conserva
+ciò che lo *identifica* o lo *commenta*, dove citarne frammenti è legittimo. In pratica:
 
-> Luciano Longo, *Edizione scientifica digitale degli «Scartafacci» di Attilio
-> Bertolucci*, 2015– . Repository:
-> `https://github.com/luciano-longo77/bertolucci-scartafacci-TEI-edition`.
+| Oscurato (`▒`) | Conservato |
+|---|---|
+| il testo dei versi del corpo (`l`) | l'**identificazione**: titolo, `incipit`, `explicit` (come in ogni scheda di catalogo) |
+| il testo delle letture d'apparato (`rdg`/`lem`) e degli interventi che vi stanno dentro (`del`, `add`, `retrace`, `supplied`, `hi`) | la **descrizione**: `summary` e tutta la `msDesc` |
+| | il **commento** del curatore, cioè ogni `<note>` critica, fisica o biografica, comprese le citazioni di verso che vi compaiono |
+| | tutti i **tag** e gli **attributi** (`@wit`, `@varSeq`, `@hand`, `@rend`…) e la **struttura** dell'apparato |
 
-- **Autore:** Luciano Longo — [ORCID 0009-0005-7557-7546](https://orcid.org/0009-0005-7557-7546)
+### Come funziona
 
-## Licenza
+Il criterio regge sulla struttura del documento anziché sul suo lessico; lo script
+oscura il contenuto testuale degli elementi del corpo che trascrivono l'opera (`l`, `rdg`, `lem`,
+`supplied`) e di quanto vi è annidato, mentre non tocca mai le `<note>`; titolo, `incipit`, `explicit`
+e `summary` restano perché si trovano fuori da quelle zone. Infine, visto che l'oscuramento segue la marcatura e
+non le singole parole, non può né lasciarsi sfuggire una lezione né mutilare la prosa del curatore.
 
-- **Codice** (ODD, script, fogli di trasformazione): licenza MIT.
-- **Contenuti originali del curatore** (documentazione, descrizione dei manoscritti,
-  apparato, note): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Testo di Attilio Bertolucci:** © aventi diritto; non incluso e non licenziato in
-  questa sede.
+### Esempio (v. 14)
 
-## Contatti
+Nel master privato il verso è trascritto con tutto il suo apparato e la relativa nota:
 
-**Luciano Longo**
+```xml
+<l n="14"><app>
+  <rdg wit="#txt-3" varSeq="3"><add hand="#pen2">Sempre smorta e</add> <del hand="#pen2">e</del> stanca</rdg>
+</app>
+  <note type="critical">… cassa "E stanca", lasciando il secondo "e stanca" (txt2=T1);
+     infine aggiunge a matita "Sempre smorta e", cassando la "e" (T3).</note></l>
+```
 
-- Email: [luciano.longo@dedalus.com](mailto:luciano.longo@dedalus.com)
-- ORCID: <https://orcid.org/0009-0005-7557-7546>
-- GitHub: <https://github.com/luciano-longo77>
-- Sito: <https://luciano-longo77.github.io>
+Nello specimen pubblico il verso e l'apparato spariscono, mentre la nota resta integra:
+
+```xml
+<l n="14"><app>
+  <rdg wit="#txt-3" varSeq="3"><add hand="#pen2">▒▒▒</add> <del hand="#pen2">▒▒▒</del> ▒▒▒</rdg>
+</app>
+  <note type="critical">… cassa "E stanca", lasciando il secondo "e stanca" (txt2=T1);
+     infine aggiunge a matita "Sempre smorta e", cassando la "e" (T3).</note></l>
+```
+
+Restano così leggibili l'argomentazione, le mani, le fasi, le sigle (`txt2=T1`, `T3`) e le citazioni che
+sostengono il ragionamento; sparisce soltanto il testo del verso.
+
+### Come si usa
+
+```bash
+# un singolo file
+python3 build/redact.py texts/AuIn1.xml --out specimen/AuIn1.public.xml
+# un'intera cartella
+python3 build/redact.py texts/ --out specimen/
+```
+
+Lo script legge dallo strato privato (`texts/`) e scrive nel motore pubblico (`specimen/`). Lo specimen
+che produce è valido contro `schema/bertolucci.rng` — il carattere `▒` è testo come un altro — e porta
+in testa le righe `<?xml-model?>` insieme a un avviso «SPECIMEN PUBBLICO». L'unica dipendenza è `lxml`.
+
+---
+
+## `verifica_specimen.py` — cancello di controllo (prima del commit)
+
+Questo script rende operativa la regola di redazione descritta in
+[`../documentation/07-diritti-e-facsimili.md`](../documentation/07-diritti-e-facsimili.md) (§7.4), e va
+eseguito prima di committare qualunque specimen:
+
+```bash
+python3 build/verifica_specimen.py --master texts/AuIn1.xml specimen/AuIn1.public.xml
+```
+
+Controlla tre cose, due delle quali bloccanti:
+
+| Regola | Che cosa verifica | Esito |
+|---|---|---|
+| **R1 — corpo oscurato** | che i versi `<l>` e l'apparato `<rdg>`/`<lem>` siano tutti `▒` | **blocca** se violata |
+| **R2 — niente versi interi** | che nessuna parte leggibile riproduca un verso per intero (salvo incipit ed explicit) | **blocca** se violata |
+| **R3 — citazioni come frammenti** | quanta parte del lessico del verso è recuperabile dalle sole `<note>` | **avvisa**, lasciando il giudizio al curatore |
+
+Quando R1 o R2 sono violate lo script esce con codice diverso da zero, e in tal caso lo specimen non va
+committato finché l'esito non torna pulito. Se lo si invoca senza `--master` esegue il solo controllo
+strutturale (R1): è la forma pensata per la CI del repository pubblico, dove il master non è presente.
+Anche qui l'unica dipendenza è `lxml`.
+
+---
+
+## `migrate.py` — migrazione dal vecchio impianto
+
+È il primo passaggio della Fase 3 e porta i file dal modello *Versioning Machine* a quello nuovo.
+Applica da sé le correzioni sicure — rimuove `vmachine.xsl`, gli elementi `<facsimile>` e i `<pb>`
+d'immagine, prefissa con `#` i valori di `@wit`, impone `ident="it"`, normalizza `@medium` sul
+vocabolario controllato e aggiunge `resp="#LL"` ai `<supplied>` — e segnala invece, senza deciderle, le
+questioni che richiedono giudizio filologico: la `msDesc` da commentare, il passaggio da `@change` a
+`@hand`, le rivergature da portare in apparato, i supervisori e gli sponsor da togliere, le sigle non
+dichiarate in `listWit`. Il risultato è un insieme di bozze accompagnato da un report.
+
+```bash
+python3 build/migrate.py originali/ --out bozze --report report-migrazione.md
+```
+
+Le bozze non sono ancora valide: sono il punto di partenza della revisione a lotti. Il dettaglio del
+modello e delle regole è in [`../documentation/00-convenzioni.md`](../documentation/00-convenzioni.md).
+
+---
+
+## Il flusso, in sintesi
+
+```
+originali/ (VM)  ──migrate.py──▶  bozze/  ──revisione──▶  texts/ (master privato, valido)
+                                                              │
+                                                     redact.py ▼
+                                                   specimen/ (pubblico, corpo ▒)
+                                                              │
+                                            verifica_specimen.py ▼  (R1/R2 bloccanti, R3 avviso)
+                                                   commit  ──▶  motore pubblico
+```
