@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-verifica_specimen.py — modulo di controllo da eseguire PRIMA di committare uno specimen.
+verifica_specimen.py — cancello di controllo da eseguire PRIMA di committare uno specimen.
 
 Verifica che lo specimen pubblico rispetti la regola di redazione (vedi
 documentation/00-convenzioni.md, «Regola di redazione pubblica»):
 
   R1  CORPO OSCURATO  (HARD) — versi <l> e apparato <rdg>/<lem> completamente ▒.
                                Si controlla sul solo specimen (niente master): adatto alla CI pubblica.
-  R2  NIENTE VERSI INTERI (HARD) — nessuna parte leggibile (note, summary…) riproduce per intero
-                               un verso del componimento, SALVO incipit ed explicit (identificatori
-                               ammessi dalla prassi catalografica). Richiede il master.
+  R2  NIENTE VERSI INTERI (HARD) — nessuna parte leggibile FUORI dalle note (summary, descrizione…)
+                               riproduce per intero un verso del componimento, SALVO incipit ed explicit
+                               (identificatori ammessi dalla prassi catalografica). Le <note> sono
+                               esentate: in nota critica la citazione di un verso è lecita (la somma
+                               resta sorvegliata da R3). Richiede il master.
   R3  CITAZIONI = FRAMMENTI (WARN) — le parole del componimento recuperabili dalle sole <note> non
                                superano una soglia: le citazioni devono restare frammenti a fini di
                                critica, non sommarsi fino a ritrascrivere il testo. Richiede il master.
@@ -63,16 +65,31 @@ def versi_master(path):
     exp_n = norm(testo_el(exp)) if exp is not None else ""
     return linee, vocab, inc_n, exp_n
 
+def _in_nota(el):
+    """True se l'elemento è una <note> o sta dentro una <note>."""
+    p = el
+    while p is not None:
+        if isinstance(p.tag, str) and ln(p) == "note":
+            return True
+        p = p.getparent()
+    return False
+
 def nodi_leggibili(root):
-    """Stringhe di testo leggibile (non oscurato) dello specimen, nodo per nodo:
-    text e tail di ogni elemento, saltando ciò che è interamente ▒."""
+    """Stringhe di testo leggibile (non oscurato) dello specimen, nodo per nodo,
+    ESCLUSO il contenuto delle <note>: la citazione di verso in nota critica è
+    lecita (R2 esenta le note; la somma resta sorvegliata da R3)."""
     out = []
     for el in root.iter():
         if not isinstance(el.tag, str):
             continue
-        for s in (el.text, el.tail):
-            if s and s.replace("▒", "").strip():
-                out.append(s)
+        # el.text appartiene a el: si salta se el è/sta in una nota
+        if el.text and el.text.replace("▒", "").strip() and not _in_nota(el):
+            out.append(el.text)
+        # el.tail appartiene al genitore: si salta se il genitore è/sta in una nota
+        if el.tail and el.tail.replace("▒", "").strip():
+            par = el.getparent()
+            if par is None or not _in_nota(par):
+                out.append(el.tail)
     return out
 
 def note_parole(root):
@@ -122,12 +139,12 @@ def main():
                     viol.append(L)
                     break
         if viol:
-            hard.append(("R2", f"{len(viol)} verso/i INTERO/I riprodotto/i in parti leggibili "
+            hard.append(("R2", f"{len(viol)} verso/i INTERO/I riprodotto/i in parti leggibili FUORI dalle note "
                                f"(ammessi solo incipit/explicit):",
                          [repr(v[:70]) for v in viol]))
         else:
             print(f"R2  niente versi interi ..... OK ({len(proibite)} versi controllati; "
-                  f"incipit/explicit esclusi perché identificatori)")
+                  f"note escluse, incipit/explicit esclusi)")
 
         # R3: copertura del vocabolario-verso da parte delle sole note
         nw = note_parole(sroot)
