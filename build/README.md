@@ -1,4 +1,4 @@
-# `build/` — strumenti dell'edizione
+# `build/` - strumenti dell'edizione
 
 Questa cartella raccoglie gli script che costruiscono il motore pubblico a partire dai dati non esposti per ragioni di copyright.
 Nessuno di essi contiene testo protetto; essi operano sui testi integrali, che restano in un repository privato (usati per motivi esclusivi di ricerca e studio),
@@ -14,7 +14,7 @@ build/
 
 ---
 
-## `redact.py` — redazione pubblica (corpo oscurato)
+## `redact.py` - redazione pubblica (corpo oscurato)
 
 ### A che cosa serve
 
@@ -90,7 +90,7 @@ in testa le righe `<?xml-model?>` insieme a un avviso «SPECIMEN PUBBLICO». L'u
 
 ---
 
-## `verifica_specimen.py` — cancello di controllo (prima del commit)
+## `verifica_specimen.py` - cancello di controllo (prima del commit)
 
 Questo script rende operativa la regola di redazione descritta in
 [`../documentation/07-diritti-e-facsimili.md`](../documentation/07-diritti-e-facsimili.md) (§7.4), e va
@@ -105,7 +105,7 @@ Controlla tre cose, due delle quali bloccanti:
 | Regola | Che cosa verifica | Esito |
 |---|---|---|
 | **R1 — corpo oscurato** | che i versi `<l>` e l'apparato `<rdg>`/`<lem>` siano tutti `▒` | **blocca** se violata |
-| **R2 — niente versi interi** | che nessuna parte leggibile riproduca un verso per intero (salvo incipit ed explicit) | **blocca** se violata |
+| **R2 — niente versi interi** | che nessuna parte leggibile **fuori dalle note** riproduca un verso per intero (salvo incipit ed explicit; le `<note>` sono esentate, perché la citazione in nota è lecita) | **blocca** se violata |
 | **R3 — citazioni come frammenti** | quanta parte del lessico del verso è recuperabile dalle sole `<note>` | **avvisa**, lasciando il giudizio al curatore |
 
 Quando R1 o R2 sono violate lo script esce con codice diverso da zero, e in tal caso lo specimen non va
@@ -115,7 +115,7 @@ Anche qui l'unica dipendenza è `lxml`.
 
 ---
 
-## `migrate.py` — migrazione dal vecchio impianto
+## `migrate.py` - migrazione dal vecchio impianto
 
 È il primo passaggio della Fase 3 e porta i file dal modello *Versioning Machine* a quello nuovo.
 Applica da sé le correzioni sicure — rimuove `vmachine.xsl`, gli elementi `<facsimile>` e i `<pb>`
