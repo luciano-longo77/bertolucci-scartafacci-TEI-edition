@@ -46,8 +46,9 @@ def testo_el(e):
     return "".join(e.itertext())
 
 def versi_master(path):
-    """Linee del componimento (da <l>, <rdg>, <lem>) e vocabolario di contenuto.
-    Ritorna (linee, vocabolario, incipit_norm, explicit_norm)."""
+    """Linee del componimento (da <l>, <rdg>, <lem>), vocabolario di contenuto e
+    identificatori ammessi (TUTTI gli incipit/explicit: un ms a più testi ne ha più d'uno).
+    Ritorna (linee, vocabolario, identificatori)."""
     r = etree.parse(path).getroot()
     linee = set()
     for l in r.iter(T + "l"):
@@ -60,10 +61,10 @@ def versi_master(path):
                 n = norm(testo_el(rd))
                 if n: linee.add(n)
     vocab = {w for L in linee for w in L.split() if len(w) >= 4}
-    inc = r.find(f".//{T}incipit"); exp = r.find(f".//{T}explicit")
-    inc_n = norm(testo_el(inc)) if inc is not None else ""
-    exp_n = norm(testo_el(exp)) if exp is not None else ""
-    return linee, vocab, inc_n, exp_n
+    ident = {norm(testo_el(e)) for e in r.iter(T + "incipit")}
+    ident |= {norm(testo_el(e)) for e in r.iter(T + "explicit")}
+    ident -= {""}
+    return linee, vocab, ident
 
 def _in_nota(el):
     """True se l'elemento è una <note> o sta dentro una <note>."""
@@ -126,8 +127,7 @@ def main():
 
     # ── R2 / R3: richiedono il master ───────────────────────────────────────
     if args.master:
-        linee, vocab, inc_n, exp_n = versi_master(args.master)
-        ammessi = {inc_n, exp_n} - {""}          # incipit/explicit: identificatori leciti
+        linee, vocab, ammessi = versi_master(args.master)   # ammessi = tutti gli incipit/explicit
         proibite = {L for L in linee if L not in ammessi and len(L.split()) >= MIN_PAROLE_VERSO}
 
         # R2: nessun verso intero (proibito) riprodotto in un nodo leggibile
