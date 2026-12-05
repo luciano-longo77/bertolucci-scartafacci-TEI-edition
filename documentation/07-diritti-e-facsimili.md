@@ -59,10 +59,12 @@ l. 633/1941**). Da qui tre regole, che valgono per ogni specimen in `specimen/`:
   (`<l>`) e dell'apparato (`<rdg>`/`<lem>`), con gli interventi che vi stanno dentro,
   è **sempre** sostituito da `▒`. È ciò che, letto in fila, ricostruirebbe il
   componimento integrale e tutte le sue fasi.
-- **R2 — Niente versi interi** *(vincolante)*. Nessuna parte leggibile (note,
-  `summary`, descrizione) riproduce **per intero** un verso del componimento. Fanno
-  eccezione **incipit** ed **explicit**, identificatori ammessi dalla prassi
-  catalografica (e il titolo, che coincide con l'incipit).
+- **R2 — Niente versi interi** *(vincolante)*. Nessuna parte leggibile **fuori dalle
+  note** (`summary`, descrizione) riproduce **per intero** un verso del componimento.
+  Fanno eccezione **incipit** ed **explicit**, identificatori ammessi dalla prassi
+  catalografica (e il titolo, che coincide con l'incipit). Le `<note>` sono **esentate**:
+  in nota critica la citazione di un verso è legittima (diritto di citazione), e la somma
+  complessiva resta sorvegliata da R3.
 - **R3 — Citazioni = frammenti** *(giudizio del curatore)*. Le citazioni nelle note
   restano **frammenti** a fini di critica: non devono, **sommandosi**, equivalere a
   una ritrascrizione del testo. È responsabilità editoriale del curatore.
