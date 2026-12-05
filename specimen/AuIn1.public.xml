@@ -3,11 +3,14 @@
             type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/bertolucci.isosch.sch"
             type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn1" xml:lang="it">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>I. Un triste canto, un dolce e triste canto</title>
+            <title>Un triste canto, un dolce e triste canto</title>
             <respStmt>
                <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
                <name>Luciano Longo.</name>
@@ -29,7 +32,7 @@
                   con la quale l’autore compone l’intero testo; l’uso della matita testimonia un intervento tardivo su una redazione stabile, 
                   anche se topograficamente posta nello specchio di scrittura. Nella poesia si rintracciano, dunque, due interventi, 
                   uno correttorio o di tipo “instaurativo” e uno aggiuntivo o di tipo “sostitutivo”: il primo a inchiostro nero, il secondo a matita.
-               Tale intervento interessa il v. 14 che in una prima scrittura (Tb0) si presentava nel seguente modo: "E stanca (spazio bianco) e stanca"; dall’analisi dei mezzi scrittori e 
+               Tale intervento interessa il v. 14 che in una prima scrittura (tb0) si presentava nel seguente modo: "E stanca (spazio bianco) e stanca"; dall’analisi dei mezzi scrittori e 
                   e della sequenza sintattica, si può affermare che Bertolucci scriva dapprima "E stanca", lasciando uno spazio bianco e 
                   riscrive "e stanca"; successivamente cassa, con lo stesso inchiostro del testo, "E stanca", lasciando il secondo "e stanca"; 
                   infine, a stesura completata, aggiunge a matita nella riga di scrittura "Sempre smorta e", cassando nello stesso modo la "e". 
@@ -187,8 +190,8 @@
             <div rend="witness">
                <listWit>
                   <witness xml:id="txt-c">Tc, Edizione critica</witness>
-                  <witness xml:id="txt-1">Tb0, prima stesura</witness>
-                  <witness xml:id="txt-2">Tb1, seconda stesura</witness>
+                  <witness xml:id="txt-1">tb0, prima stesura</witness>
+                  <witness xml:id="txt-2">tb1, seconda stesura</witness>
                   <witness xml:id="txt-3">T1, terza stesura</witness>
                   <witness xml:id="txt-4">T2, testo senza l'aggiunta del v. 11</witness>
                   <witness xml:id="txt-5">T3, aggiunta a inchiostro del v. 11</witness>
@@ -309,10 +312,10 @@
                                  <space resp="#txt-1" unit="char" quantity="12"/>
                                  ▒▒▒
                                  <note type="critical" anchored="true">
-                                    Il v. 14 in una prima scrittura si presentava nel seguente modo (txt1=Tb0): 
+                                    Il v. 14 in una prima scrittura si presentava nel seguente modo (txt1=tb0): 
                                        "E stanca (spazio bianco) e stanca"; 
                                        Bertolucci scrive dapprima "E stanca", 
-                                       lascia uno spazio bianco e riscrive "e stanca" (txt=Tb0); 
+                                       lascia uno spazio bianco e riscrive "e stanca" (txt=tb0); 
                                        dopo con lo stesso inchiostro del resto del ms., cassa 
                                        "E stanca", lasciando il secondo "e stanca" (txt2=T1); 
                                        infine aggiunge a matita ""Sempre smorta e", cassando  la 
@@ -323,9 +326,9 @@
                                  <add place="inline" type="integration" hand="#pen2">▒▒▒</add>
                                  <del rend="overstrike" hand="#pen2">▒▒▒</del> ▒▒▒
                                  <note type="critical" anchored="true">
-                                    Il v. 14 in una prima scrittura si presentava nel seguente modo (txt1=Tb0): 
+                                    Il v. 14 in una prima scrittura si presentava nel seguente modo (txt1=tb0): 
                                        "E stanca (spazio bianco) e stanca"; Bertolucci scrive dapprima "E stanca", 
-                                       lascia uno spazio bianco e riscrive "e stanca" (txt=Tb0); dopo con lo stesso inchiostro del resto del ms., cassa 
+                                       lascia uno spazio bianco e riscrive "e stanca" (txt=tb0); dopo con lo stesso inchiostro del resto del ms., cassa 
                                        "<del>E stanca</del>", lasciando il secondo "e stanca" (txt2=T1); infine aggiunge a matita "Sempre smorta e", cassando  la "e" (T3).
                                  </note>
                               </rdg>
