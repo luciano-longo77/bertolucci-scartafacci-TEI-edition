@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <!--
   Header di CORPUS condiviso (teiCorpus). Contiene UNA VOLTA i metadati comuni:
   responsabilità, criteri editoriali, mani/medium (vocabolario controllato), lingua.
   Le sigle dei testimoni/fasi restano nei singoli file (variano per componimento).
   Modello: parallel-segmentation SENZA <lem> (statuto dell'edizione).
+  Il <revisionDesc> qui sotto è il registro UNICO delle revisioni di progetto: si aggiorna
+  qui a ogni tappa (le <revisionDesc> dei singoli file restano come storia pre-migrazione).
 -->
 <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
   <fileDesc>
@@ -58,8 +62,21 @@
     </langUsage>
   </profileDesc>
 
-  <revisionDesc>
-    <change when="2026-08-23" who="#LL">Reingegnerizzazione: header di corpus unico; modello
-      parallel-segmentation senza lem con @varSeq; vocabolario controllato dei medium.</change>
+<revisionDesc>
+  <change when="2026-12-11" who="#LL">Chiusi i refusi di dato del lotto 1 (per esempio in AuIn4 la
+    nota al v. 2: testimone #txt-3 → #txt-2).</change>
+  <change when="2026-12-05" who="#LL">Regola di redazione R1/R2/R3 con il cancello
+    build/verifica_specimen.py (le note sono esentate da R2); catalogo degli autografi
+    (build/catalogo.py). Convenzioni di corpus: unità di analisi = il testo; titolo senza numero
+    romano; sigle tb/T/Tc; @type «integration» e «substitution» distinti; @place=supralinear; mani
+    trattate per file. Migrato il lotto 1 (AuIn1, AuIn2, AuIn2_2, AuIn3, AuIn4, AuIn5).</change>
+  <change when="2026-12-04" who="#LL">Strato pubblico della redazione: build/redact.py genera gli
+    specimen con il testo-edizione oscurato.</change>
+  <change when="2026-11-16" who="#LL">Strumento di migrazione dal modello «Versioning Machine»
+    (build/migrate.py); strato privato escluso dal motore pubblico (.gitignore).</change>
+  <change when="2026-09-27" who="#LL">Schema di progetto (ODD → RNG), Schematron ISO e CI di
+    validazione; documento delle convenzioni.</change>
+  <change when="2026-08-23" who="#LL">Reingegnerizzazione: header di corpus unico; modello
+    parallel-segmentation senza lem con @varSeq; vocabolario controllato dei medium.</change>
   </revisionDesc>
 </teiHeader>
