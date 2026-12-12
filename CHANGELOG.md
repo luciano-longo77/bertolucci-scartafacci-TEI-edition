@@ -13,6 +13,24 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-12
+
+### Cambiato
+- **Convenzione delle mani**: l'invariante di corpus è il vocabolario controllato di `@medium`
+  (dichiarato nelle `handNotes` dell'header di corpus); gli identificatori delle mani
+  (`#pen1`, `#pen2`, `#matita`…) sono **locali al singolo file** e puntano a un `@medium`.
+  Scelta applicata **senza rigenerare** i file del lotto 1.
+- **`header/corpus-header.xml`** — `<availability>` riformulata: il testo integrale non è
+  distribuito; i versi sono oscurati negli specimen (cfr. `build/redact.py`); il testo completo
+  resta nello strato privato.
+
+### Aggiunto
+- **AuIn5** — marcati i due interventi a matita (v. 6 «Corri», v. 15 «con») con `@hand` verso una
+  `handNote` locale `medium="matita-grigia"`.
+
+### Corretto
+- **AuIn5** — refuso di trascrizione al v. 15: «co» → «con».
+
 ## 2026-12-11
 
 ### Corretto
