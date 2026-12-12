@@ -167,6 +167,9 @@
          <variantEncoding method="parallel-segmentation" location="internal"/>
       </encodingDesc>
       <profileDesc>
+         <handNotes>
+            <handNote xml:id="matita" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia; due interventi tardivi (v. 6, v. 15).</handNote>
+         </handNotes>
          <langUsage>
             <language ident="it">Lingua: Italiano</language>
          </langUsage>
@@ -252,7 +255,7 @@
                         <rdg wit="#txt-2"><del>▒▒▒</del><add> ▒▒▒</add></rdg>
                         <rdg wit="#txt-3"><del>▒▒▒</del><add> ▒▒▒</add></rdg>
                         <rdg wit="#txt-4"><del>▒▒▒</del><add> ▒▒▒</add></rdg>
-                        <rdg wit="#txt-5"><del>▒▒▒</del><add> ▒▒▒</add></rdg>
+                        <rdg wit="#txt-5"><del hand="#matita">▒▒▒</del><add hand="#matita"> ▒▒▒</add></rdg>
                         <rdg wit="#txt-c">▒▒▒</rdg>
                      </app>
                      <lb/></l>
@@ -274,7 +277,7 @@
                   <l n="15">▒▒▒
                      <app>
                         <rdg wit="#txt-1 #txt-2 #txt-3">▒▒▒</rdg>
-                        <rdg wit="#txt-4"><del>▒▒▒</del><add place="supralinear"> ▒▒▒</add></rdg>
+                        <rdg wit="#txt-4"><del hand="#matita">▒▒▒</del><add place="supralinear" hand="#matita"> ▒▒▒</add></rdg>
                         <rdg wit="#txt-5 #txt-c">▒▒▒</rdg>
                      </app>
                      ▒▒▒<lb/></l>
