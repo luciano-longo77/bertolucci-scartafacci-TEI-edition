@@ -15,6 +15,22 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 
 ## 2026-12-12
 
+### Aggiunto
+- **Lotto 2 migrato**: AuIn6 «Novembre», AuIn7 «Arrivammo a fresche acque correnti»,
+  AuIn8 «Rovaio» e l'autografo AuIn9, che raccoglie più testi (AuIn9_2 «Vento invernale»,
+  AuIn9_3 «Madrigale», AuIn9_4 «Autunno», AuIn9_5 «Endimione»; «Alla luce»/AuIn9_1 in
+  lavorazione). AuIn9 adotta il modello a `msDesc` condiviso (`ms-AuIn9`), che descrive l'intero
+  manoscritto con tutti i suoi testi, come già AuIn2/AuIn2_2.
+- **`build/redact.py`** — marcatore `@rend="riservato"`: un elemento del commento che riproduce
+  l'opera per esteso (per esempio una tavola comparativa) resta nel master ma viene oscurato nello
+  specimen, e il marcatore vale anche dentro le `<note>`. Applicato alle comparazioni di
+  AuIn8/AuIn9_2/AuIn9_4 e ai versi di «Notte» citati in AuIn9_5.
+- **`build/redact.py`** — eccezione inversa `supplied[@resp="#LL"]` fuori da zona-opera: la
+  datazione editoriale congetturale (AuIn9_3, AuIn9_4) non è opera e resta leggibile; un
+  `<supplied>` che ricostruisce un verso, stando dentro `<l>`/`<rdg>`, viene comunque oscurato.
+- **AuIn5** — marcati i due interventi a matita (v. 6 «Corri», v. 15 «con») con `@hand` verso una
+  `handNote` locale `medium="matita-grigia"`.
+
 ### Cambiato
 - **Convenzione delle mani**: l'invariante di corpus è il vocabolario controllato di `@medium`
   (dichiarato nelle `handNotes` dell'header di corpus); gli identificatori delle mani
@@ -23,13 +39,25 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 - **`header/corpus-header.xml`** — `<availability>` riformulata: il testo integrale non è
   distribuito; i versi sono oscurati negli specimen (cfr. `build/redact.py`); il testo completo
   resta nello strato privato.
-
-### Aggiunto
-- **AuIn5** — marcati i due interventi a matita (v. 6 «Corri», v. 15 «con») con `@hand` verso una
-  `handNote` locale `medium="matita-grigia"`.
+- **`build/verifica_specimen.py`** (R2) — non si scandaglia più il testo di un nodo che è un
+  identificatore ammesso (incipit o explicit); si evita così il falso positivo su un verso
+  contenuto per intero nell'explicit (AuIn9_4, dove il v. 2 è compreso nell'explicit del v. 6).
 
 ### Corretto
+- **AuIn8** (v. 7) e **AuIn9_2** (v. 3) — `choice` normalizzato, con `sic «quà»` / `corr «qua»` e
+  `resp="#LL"` (in AuIn9_2 `corr`/`sic` erano invertiti e `resp` puntava a `#txt-c`).
+- **AuIn9_2** (v. 2) — `@type` dell'`<add>` corretto da «substition» a «substitution».
+- **AuIn9_5** — etichetta dell'attestazione corretta da «AuIn8; Notte» a «Au10(2); Notte»,
+  coerente con la prosa della nota.
+- **AuIn9** (`msDesc`) — il `msItem` di «Endimione» recava per errore il titolo «Autunno»;
+  corretto in «Endimione».
 - **AuIn5** — refuso di trascrizione al v. 15: «co» → «con».
+
+### Rimosso
+- Artefatti del modello «Versioning Machine» nei file del lotto 2 (`facsimile`/`graphic`,
+  `extent`, `distributor`, `projectDesc`/`refsDecl` vuoti). In **AuIn8**, inoltre, la nota
+  `type="render"` (legenda del font) e il paragrafo `gap`/`supplied` in `editorialDecl`, copiato
+  da un altro file e non pertinente a «Rovaio».
 
 ## 2026-12-11
 
