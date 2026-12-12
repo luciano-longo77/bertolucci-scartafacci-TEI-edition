@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn9_5" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Endimione</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>Il manoscritto (AuIn9) è conservato presso l’Archivio di Stato di Parma,
+               "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+               «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4. </p>
+               <p>La poesia "Endimione", datata marzo 1934, è vergata a matita, consta di vv. 8 versi. Il manoscritto è in pulito.</p>
+               <p> AuIn9 è uno dei tre autografi inediti vergati a matita insieme a AuIn17 e AuIn59; la maggiorparte dei manoscritti è vergata ad inchiostro (nero o blu).</p>
+               <p>
+                  Un numero cospicuo di autografi inediti sono collocabili tra il 1930 e il 1937.
+                  All’interno dell’autografo numerato con 9 (AuIn9), le poesie "Madrigale" e "Autunno"
+                  non esibiscono una indicazione cronologica diretta; le altre invece presentano una data precisa:
+                  (AuIn9, c. 1r-v ) "Alla luce", datata 20 Marzo 1935; (AuIn9, c. 1v) "Vento invernale", datata febbraio 1934
+                  ed (AuIn9, c. 2r) "Endimione", datata marzo 1934. Valutando la coerenza del ductus e del mezzo scrittorio dell’intero autografo,
+                  l’arco temporale febbraio-marzo 1934 può essere esteso anche ai due testi in cui non vi è una attestazione diretta della data.
+                  L’indicazione cronologica di "Alla luce", 20 Marzo 1935, che amplia l’arco cronologico di AuIn9, dal 1934 al 1935, è frutto di una revisione:
+                  l’autore sovrascrive a correzione del quattro il cinque. Tale revisione cronologica è coerente con le correzioni in lapis presenti nel testo,
+                  che possono attestare un intervento successivo a una prima stabilizzazione del testo avvenuta verosimilmente intorno al 1934,
+                  in cui Bertolucci apporta integrazioni di tipo sostitutivo; quest’ultime sono assimilabili ad altri interventi correttori della stessa tipologia.
+               </p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile inserire "Endimione", Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn9">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,9</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn9</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Due fogli sciolti di carta di quaderno a righe di cm 15x20, vergati in entrambi i lati;
+                     essi contengono nella c. 1r-v "Alla luce" (datata 20 Marzo 1935); nella c. 1v "Vento invernale" (datata febbraio 1934);
+                     nella c. 1v e c. 2r "Madrigale" (nessuna data); nella c. 2r "Autunno" (nessuna data) ed "Endimione" (datata marzo 1934).
+                     L’autografo è vergato a matita e presenta la numerazione 9/1- 9/2. Lo specchio di scrittura consta di vv. 26 per "Alla luce",
+                     vv. 4 per "Vento invernale", vv. 8 per "Madrigale", vv. 6 per "Autunno", vv. 8 per "Endimione".</summary>
+                  <msItem n="I">
+                     <locus>c. 1r-v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Alla luce</title>
+                     <incipit>Luce del giorno, paziente luce</incipit>
+                     <explicit>Nella stretta delle sue braccia</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>L’autografo presenta diverse correzioni a matita,
+                        interpretabili come interventi successivi (varianti tardive) a una prima redazione stabile del testo.</note>
+                  </msItem>
+                  <msItem n="II">
+                     <locus>c. 1v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Vento invernale</title>
+                     <incipit>I nudi alberi martoria</incipit>
+                     <explicit>Sino a perdere il fiato.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il manoscritto è in pulito tranne una rivergatura nel titolo della -e finale di "invernale" e
+                        una correzione al v. 2 di "Ride" in luogo di "e in". AuIn9(2) è una variante, cronologicamente successiva,
+                        di "Rovaio" (AuIn8, vv. 5-8; gennaio 1934).</note>
+                  </msItem>
+                  <msItem n="III">
+                     <locus>c. 1v; c. 2r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Madrigale</title>
+                     <incipit>O bruna violetta</incipit>
+                     <explicit>Che fa, di marzo, la sua camicetta</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il manoscritto è in pulito.</note>
+                  </msItem>
+                  <msItem n="IV">
+                     <locus>c. 2r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Autunno</title>
+                     <incipit>Una piccola nuvola passava sulla luna</incipit>
+                     <explicit>Errò irrequieta brucando e scuotendo la testa</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il manoscritto è in pulito.</note>
+                  </msItem>
+                  <msItem n="V">
+                     <locus>c. 2r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Endimione</title>
+                     <incipit>Dormiva</incipit>
+                     <explicit>Si accumulava la polvere</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il manoscritto è in pulito.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support>
+                           <p><material>due fogli sciolti di carta di quaderno a righe
+                              <date>1934-1935</date>
+                           </material></p>
+                        </support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>15</height>
+                              <width>20</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1">
+                           <p>Testo vergato su una colonna; l'autografo presenta la numerazione 9/1 (c. 1r-v) e 9/2 (c. 2r).
+                              Lo specchio di scrittura consta di vv. 26 per "Alla luce", vv. 4 per "Vento invernale", vv. 8 per "Madrigale",
+                              vv. 6 per "Autunno", vv. 8 per "Endimione".</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con un ductus poco disteso.
+                           L’autografo è vergato a matita.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>I testi dell'autografo sono databili all'arco <origDate cert="medium">febbraio 1934 - marzo 1935</origDate>:
+                        "Vento invernale" è datata febbraio 1934, "Endimione" marzo 1934, "Alla luce" 20 Marzo 1935 (con revisione dell'anno, da 1934 a 1935);
+                        la datazione febbraio-marzo 1934 è estesa, per coerenza di ductus e mezzo scrittorio, anche a "Madrigale" e "Autunno", privi di data diretta.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2015</date>.</change>
+         <change>Il file è stato creato nel <date>Marzo del 2015</date> da <name> Luciano Longo.</name>
+            con il software "XML-Copy Editor®" e successivamente trattato con "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nell'
+            <list>
+               <item>Aprile del 2015, la successiva nel</item>
+               <item>Maggio del 2015 poi nel</item>
+               <item>Giugno del 2015 poi nel</item>
+               <item>Luglio del 2015 poi nel</item>
+               <item>Agosto del 2015 poi nel</item>
+               <item>Settembre del 2015 poi nel</item>
+               <item>Giugno del 2016 poi nel</item>
+               <item>Luglio del 2016 poi nell'</item>
+               <item>Ottobre del 2016  e infine nel </item>
+               <item>Novembre del 2016</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt-1">tb0, prima stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <pb n="c. 2r"/>
+         <div>
+            <head>
+               <fw type="sig" place="margin-topright">9/2
+                  <note type="physical">L'autografo riporta l'arabico 9/2 redatto dal curatore dell'Archivio.</note>
+               </fw>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">Endimione
+               <note type="critical">
+                  <p>Endimione è un personaggio della mitologia greca. Le fonti che lo presentano sono discorsanti fra loro:
+                  a volte lo caratterizzano come un pastore o un cacciatore della tribù degli Eoli, altre volte come un giovane principe dell'Elide.
+                  Fonti più tarde lo dipingono come astronomo, mentre Plinio il Vecchio lo cita come il primo uomo ad osservare le fasi lunari.</p>
+                  <p>All'interno degli autografi inediti di Bertolucci, Endimione è presente anche nella poesia "Notte", Au10(2), v. 4 "Il suo pastore Endimione"
+                  e viene raffigurato come un pastore che osserva il cielo ed è attento alle condizioni atmosferiche.
+                  In questa poesia, "Endimione", viene rappresentato come dormiente fra le braccie della luna; probabilmente Bertolucci sfrutta una declinazione del mito,
+                  in cui Endimione è l'amante di Selene, divinità lunare arcaica.</p>
+                  <p>Le fonti classiche raccontano che Endimione stesse sempre sotto l'occhio vigile della Dea personificazione della Luna.
+                  Probabilmente l'ispirazione e la raffigurazione di Endimione giungono a Bertolucci dalla lettura di Catullo ("La chioma di Berenice")
+                  o di Properzio ("Elegie", II.15).</p>
+               </note>
+               <note>Attestazione di Endimione in
+                  <title>Au10(2); Notte</title>
+                  <l n="1" rend="riservato">▒▒▒</l>
+                  <l n="2" rend="riservato">▒▒▒</l>
+                  <l n="3" rend="riservato">▒▒▒</l>
+                  <l n="4" rend="riservato">▒▒▒ <hi rend="underline">▒▒▒</hi></l>
+                  <l n="5" rend="riservato">▒▒▒</l>
+                  <l n="6" rend="riservato">▒▒▒</l>
+               </note>
+               <lb/>
+            </head>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">▒▒▒<lb/></l>
+               <l n="5">▒▒▒<lb/></l>
+               <l n="6">▒▒▒<lb/></l>
+               <l n="7">▒▒▒<lb/></l>
+               <l n="8">▒▒▒<lb/></l>
+            </lg>
+            <ab>
+               <date>marzo 1934</date>
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>
