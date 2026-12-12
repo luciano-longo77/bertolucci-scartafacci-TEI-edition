@@ -1,14 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="../schema/bertolucci.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/bertolucci.isosch.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<!--
-  Header di CORPUS condiviso (teiCorpus). Contiene UNA VOLTA i metadati comuni:
-  responsabilità, criteri editoriali, mani/medium (vocabolario controllato), lingua.
-  Le sigle dei testimoni/fasi restano nei singoli file (variano per componimento).
-  Modello: parallel-segmentation SENZA <lem> (statuto dell'edizione).
-  Il <revisionDesc> qui sotto è il registro UNICO delle revisioni di progetto: si aggiorna
-  qui a ogni tappa (le <revisionDesc> dei singoli file restano come storia pre-migrazione).
--->
 <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
   <fileDesc>
     <titleStmt>
@@ -22,61 +14,80 @@
     <publicationStmt>
       <publisher>Luciano Longo</publisher>
       <availability status="restricted">
-        <p>Il testo poetico di Attilio Bertolucci è protetto dal diritto d'autore (tutela fino al 2070)
-           ed è edito a stampa in <title>Il fuoco e la cenere</title> (Diabasis, 2014). Questo file è
-           il master privato dell'edizione: non è destinato alla distribuzione pubblica.</p>
+        <p>Il testo poetico di Attilio Bertolucci è protetto dal diritto d'autore (tutela fino al
+          2070) ed è edito a stampa in <title>Il fuoco e la cenere</title> (Diabasis, 2014). In
+          questa sede il testo integrale non è distribuito: gli specimen pubblici ne oscurano i
+          versi (cfr. <ref target="../build/redact.py">build/redact.py</ref>), mentre il testo
+          completo resta nello strato privato.</p>
       </availability>
     </publicationStmt>
     <sourceDesc>
       <p>I testimoni sono autografi conservati presso l'Archivio di Stato di Parma, «Archivio della
-         Letteratura – Archivio Bertolucci». La descrizione materiale del singolo testimone è nel
-         rispettivo &lt;msDesc&gt; di file.</p>
+        Letteratura – Archivio Bertolucci». La descrizione materiale del singolo testimone è nel
+        rispettivo &lt;msDesc&gt; di file.</p>
     </sourceDesc>
   </fileDesc>
 
   <encodingDesc>
     <variantEncoding method="parallel-segmentation" location="internal"/>
     <editorialDecl>
-      <p>Apparato in <hi rend="italic">parallel-segmentation</hi> con più &lt;rdg&gt; e <hi rend="bold">senza
-         &lt;lem&gt;</hi>: le lezioni delle diverse fasi coesistono senza gerarchizzarle in un lemma. La lezione
-         critica è a sua volta un &lt;rdg&gt; (testimone <hi rend="italic">txt-c</hi>). L'ordine cronologico delle
-         fasi è espresso da <hi rend="italic">@varSeq</hi>.</p>
+      <p>Apparato in <hi rend="italic">parallel-segmentation</hi> con più &lt;rdg&gt; e <hi
+          rend="bold">senza &lt;lem&gt;</hi>: le lezioni delle diverse fasi coesistono senza
+        gerarchizzarle in un lemma. La lezione critica è a sua volta un &lt;rdg&gt; (testimone <hi
+          rend="italic">txt-c</hi>). L'ordine cronologico delle fasi è espresso da <hi rend="italic"
+          >@varSeq</hi>.</p>
       <normalization>
         <p>Si conserva la maiuscola a inizio verso e il sistema interpuntivo dell'autografo.</p>
       </normalization>
       <interpretation>
-        <p>Le fasi sono distinte su base materiale (strumento scrittorio, inchiostro, topografia della
-           pagina) come dichiarato in &lt;handNotes&gt;.</p>
+        <p>Le fasi sono distinte su base materiale (strumento scrittorio, inchiostro, topografia
+          della pagina) come dichiarato in &lt;handNotes&gt;.</p>
       </interpretation>
     </editorialDecl>
   </encodingDesc>
 
   <profileDesc>
-    <!-- Vocabolario controllato delle mani/mezzi scrittori -->
+    <!-- Mani e mezzi scrittori.
+         INVARIANTE di corpus: il vocabolario controllato di @medium qui sotto
+         (inchiostro-nero, inchiostro-blu, matita-grigia, dattiloscritto) vale per tutti gli
+         autografi. Gli identificatori delle mani (#pen1, #pen2, …) sono invece LOCALI al
+         singolo file e puntano a uno di questi @medium, dichiarati nelle <handNotes> di
+         ciascun file: lo stesso id può indicare un mezzo diverso in autografi diversi, perché
+         la mano è sempre di Attilio Bertolucci e ciò che conta è il mezzo. -->
     <handNotes>
-      <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Penna a inchiostro nero.</handNote>
-      <handNote xml:id="pen2" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia; interventi tendenzialmente più tardi.</handNote>
+      <handNote xml:id="medium-inchiostro-nero" scribe="Bertolucci" medium="inchiostro-nero"
+        >Inchiostro nero.</handNote>
+      <handNote xml:id="medium-inchiostro-blu" scribe="Bertolucci" medium="inchiostro-blu"
+        >Inchiostro blu.</handNote>
+      <handNote xml:id="medium-matita-grigia" scribe="Bertolucci" medium="matita-grigia">Matita
+        grigia.</handNote>
+      <handNote xml:id="medium-dattiloscritto" scribe="Bertolucci" medium="dattiloscritto"
+        >Dattiloscritto.</handNote>
     </handNotes>
     <langUsage>
       <language ident="it">Italiano</language>
     </langUsage>
   </profileDesc>
 
-<revisionDesc>
-  <change when="2026-12-11" who="#LL">Chiusi i refusi di dato del lotto 1 (per esempio in AuIn4 la
-    nota al v. 2: testimone #txt-3 → #txt-2).</change>
-  <change when="2026-12-05" who="#LL">Regola di redazione R1/R2/R3 con il cancello
-    build/verifica_specimen.py (le note sono esentate da R2); catalogo degli autografi
-    (build/catalogo.py). Convenzioni di corpus: unità di analisi = il testo; titolo senza numero
-    romano; sigle tb/T/Tc; @type «integration» e «substitution» distinti; @place=supralinear; mani
-    trattate per file. Migrato il lotto 1 (AuIn1, AuIn2, AuIn2_2, AuIn3, AuIn4, AuIn5).</change>
-  <change when="2026-12-04" who="#LL">Strato pubblico della redazione: build/redact.py genera gli
-    specimen con il testo-edizione oscurato.</change>
-  <change when="2026-11-16" who="#LL">Strumento di migrazione dal modello «Versioning Machine»
-    (build/migrate.py); strato privato escluso dal motore pubblico (.gitignore).</change>
-  <change when="2026-09-27" who="#LL">Schema di progetto (ODD → RNG), Schematron ISO e CI di
-    validazione; documento delle convenzioni.</change>
-  <change when="2026-08-23" who="#LL">Reingegnerizzazione: header di corpus unico; modello
-    parallel-segmentation senza lem con @varSeq; vocabolario controllato dei medium.</change>
+  <revisionDesc>
+    <change when="2026-12-12" who="#LL">Mani: l'invariante di corpus è il vocabolario controllato di
+      @medium; gli identificatori delle mani (#pen1, #pen2…) restano locali al singolo file.
+      Riformulata l'availability: testo integrale non distribuito, versi oscurati negli
+      specimen.</change>
+    <change when="2026-12-11" who="#LL">Chiusi i refusi di dato del lotto 1 (per esempio in AuIn4 la
+      nota al v. 2: testimone #txt-3 → #txt-2).</change>
+    <change when="2026-12-05" who="#LL">Regola di redazione R1/R2/R3 con il cancello
+      build/verifica_specimen.py (le note sono esentate da R2); catalogo degli autografi
+      (build/catalogo.py). Convenzioni di corpus: unità di analisi = il testo; titolo senza numero
+      romano; sigle tb/T/Tc; @type «integration» e «substitution» distinti; @place=supralinear; mani
+      trattate per file. Migrato il lotto 1 (AuIn1, AuIn2, AuIn2_2, AuIn3, AuIn4, AuIn5).</change>
+    <change when="2026-12-04" who="#LL">Strato pubblico della redazione: build/redact.py genera gli
+      specimen con il testo-edizione oscurato.</change>
+    <change when="2026-11-16" who="#LL">Strumento di migrazione dal modello «Versioning Machine»
+      (build/migrate.py); strato privato escluso dal motore pubblico (.gitignore).</change>
+    <change when="2026-09-27" who="#LL">Schema di progetto (ODD → RNG), Schematron ISO e CI di
+      validazione; documento delle convenzioni.</change>
+    <change when="2026-08-23" who="#LL">Reingegnerizzazione: header di corpus unico; modello
+      parallel-segmentation senza lem con @varSeq; vocabolario controllato dei medium.</change>
   </revisionDesc>
 </teiHeader>
