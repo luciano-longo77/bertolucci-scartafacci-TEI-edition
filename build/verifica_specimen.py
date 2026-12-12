@@ -130,8 +130,12 @@ def main():
         linee, vocab, ammessi = versi_master(args.master)   # ammessi = tutti gli incipit/explicit
         proibite = {L for L in linee if L not in ammessi and len(L.split()) >= MIN_PAROLE_VERSO}
 
-        # R2: nessun verso intero (proibito) riprodotto in un nodo leggibile
-        leggibili = [norm(s) for s in nodi_leggibili(sroot)]
+        # R2: nessun verso intero (proibito) riprodotto in un nodo leggibile.
+        # Si scartano i nodi che SONO un identificatore ammesso (incipit/explicit):
+        # il loro testo è pubblicabile per intero, e un verso più breve può esservi
+        # contenuto come sottostringa (p.es. l'explicit che ripete l'ultimo verso)
+        # senza che ciò costituisca una riproduzione illecita.
+        leggibili = [n for n in (norm(s) for s in nodi_leggibili(sroot)) if n and n not in ammessi]
         viol = []
         for L in proibite:
             for nodo in leggibili:

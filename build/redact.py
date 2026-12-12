@@ -23,6 +23,11 @@ trascrive tutti i versi) va marcato rend="riservato". Il suo contenuto resta nel
 master privato ma viene OSCURATO nello specimen: si pubblica la discussione, non
 la ritrascrizione. Il marcatore vale anche dentro le note, dove ZONE non arriva.
 
+ECCEZIONE INVERSA — <supplied resp="#LL"> fuori da una zona-opera: è una
+integrazione editoriale di METADATO (tipicamente una datazione congetturale), non
+una ricostruzione dell'opera, e resta LEGGIBILE. Un <supplied> che ricostruisce
+un verso sta dentro <l>/<rdg> (zona-opera) e viene comunque oscurato.
+
 Uso:
     python3 build/redact.py texts/AuIn1.xml --out specimen/AuIn1.public.xml
     python3 build/redact.py texts/ --out specimen/
@@ -62,7 +67,10 @@ def oscura_sottoalbero(el):
 def processa(el, dentro):
     if ln(el) == "note":
         return                       # le note (commento) restano integre
-    qui = dentro or (ln(el) in ZONE)
+    # <supplied resp="#LL"> fuori da una zona-opera: integrazione editoriale di METADATO
+    # (p.es. datazione congetturale), non ricostruzione dell'opera → resta leggibile.
+    editoriale = (ln(el) == "supplied" and el.get("resp") == "#LL" and not dentro)
+    qui = (dentro or (ln(el) in ZONE)) and not editoriale
     if qui and el.text:
         el.text = oscura(el.text)
     for figlio in el:
