@@ -17,6 +17,12 @@ Le note possono citare frammenti di verso: in sede di critica e ricerca la
 citazione è legittima (diritto di citazione, art. 70 l. 633/1941). Ciò che non
 si pubblica è l'opera per intero, non il commento che la discute.
 
+ECCEZIONE — @rend="riservato": un elemento del commento che, pur essendo dentro
+una <note>, riproduce l'opera per esteso (p.es. una tavola comparativa che
+trascrive tutti i versi) va marcato rend="riservato". Il suo contenuto resta nel
+master privato ma viene OSCURATO nello specimen: si pubblica la discussione, non
+la ritrascrizione. Il marcatore vale anche dentro le note, dove ZONE non arriva.
+
 Uso:
     python3 build/redact.py texts/AuIn1.xml --out specimen/AuIn1.public.xml
     python3 build/redact.py texts/ --out specimen/
@@ -31,6 +37,9 @@ BLOCK = "▒▒▒"
 # elementi che trascrivono il TESTO dell'opera nel corpo: il loro contenuto si oscura.
 # NON vi figurano incipit/explicit/title (identificazione) né note (commento).
 ZONE = {"l", "rdg", "lem", "supplied"}
+# marcatore esplicito: commento che riproduce l'opera per esteso, da oscurare
+# nello specimen pur restando nel master (vale anche dentro una <note>).
+RISERVATO = "riservato"
 
 def oscura(s):
     if not s or not s.strip():
@@ -38,6 +47,16 @@ def oscura(s):
     lead = s[:len(s) - len(s.lstrip())]
     trail = s[len(s.rstrip()):]
     return lead + BLOCK + trail
+
+def oscura_sottoalbero(el):
+    """Oscura ogni testo nel sottoalbero di el (anche dentro le note), senza
+    toccarne il tail, che appartiene al flusso del genitore."""
+    if el.text:
+        el.text = oscura(el.text)
+    for figlio in el:
+        oscura_sottoalbero(figlio)
+        if figlio.tail:
+            figlio.tail = oscura(figlio.tail)
 
 # ---- oscura il testo nelle zone dell'opera; NON entra nelle note (il commento resta) ----
 def processa(el, dentro):
@@ -62,6 +81,9 @@ NOTICE = ('<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO
 def redigi(path: Path) -> str:
     tree = etree.parse(str(path))
     root = tree.getroot()
+    for el in root.iter():                       # pre-passata: commento marcato riservato,
+        if isinstance(el.tag, str) and el.get("rend") == RISERVATO:   # oscurato anche dentro le note
+            oscura_sottoalbero(el)
     processa(root, False)                        # oscura i versi e l'apparato
     for c in root.xpath("//comment()"):          # via i commenti del master (possono citare versi)
         p = c.getparent()
