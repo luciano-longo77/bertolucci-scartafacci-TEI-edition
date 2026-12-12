@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn8" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Rovaio</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>Il manoscritto AuIn8 è conservato presso l’Archivio di Stato di Parma,
+                  "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+                 «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.
+                 AuIn8 esibisce il testo "Rovaio".
+                 I vv 5-8 di "Rovaio" sono riutilizzati da Bertolucci nella poesia "Vento invernale" (AuIn9(2), febbraio 1934);
+                 il testo di "Vento invernale" esibisce al v. 1 "I nudi alberi" mentre AuIn8 "Gli spogli roseti";
+                 "Rovaio" presenta il gerundio "Correndo" (v. 7) in luogo dell’indicativo di AuIn9(2):
+                 "Corre" (v. 3) e al v. 8 "Fino" in luogo di "Sino" di AuIn9(2).
+                 Il rapporto fra i due testimoni (AuIn8~AuIn9(2)
+                 è da ascriversi non tanto a una situazione di pluralità redazionale ma a una prassi consueta
+                 di Bertolucci (ma non solo) di riuso di versi, anche in
+                 variazione, da un testo all’altro.</p>
+               <p>Comparazione AuIn8 vs AuIn9_2 (riservata allo strato privato; oscurata nello specimen pubblico):</p>
+               <list type="gloss" rend="riservato">
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒<hi rend="italic">▒▒▒</hi> ▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒<hi rend="italic">▒▒▒</hi> ▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒<hi rend="italic">▒▒▒</hi> ▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒<hi rend="italic">▒▒▒</hi> ▒▒▒</item>
+               </list>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui viene datata la poesia A. Bertolucci ha già pubblicato la prima raccolte di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+            <note type="context" anchored="true">La raccolta edita nel 1934, "Fuochi in Novembre" (Minardi, Parma, 1934),
+               in parte non presenta più il crepuscolarismo epigonale di "Sirio" (Minardi, Parma, 1929).</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn8">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,8</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn8</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Porzione di foglio di carta di quaderno a righe di cm 10x21, contiene il testo di "Rovaio".
+                     Il manoscritto, datato gennaio 1934, è vergato con inchiostro nero e presenta in alto a destra il numero 8.
+                     La poesia consta di vv. 8. Il manoscritto è in pulito.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Rovaio</title>
+                     <incipit>Il vento che chiamano rovaio</incipit>
+                     <explicit>Fino a perdere fiato.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support>
+                           <p><material>foglio di carta di quaderno a righe
+                              <date>1934</date>
+                           </material></p>
+                        </support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>10</height>
+                              <width>21</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="8">
+                           <p>Testo scritto su una colonna di 8 versi</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con un ductus tondeggiante e chiaro.
+                           L’autografo è vergato con inchiostro.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il testo è datato al <origDate cert="high">gennaio 1934</origDate>.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2015</date>.</change>
+         <change>Il file è stato creato nel <date>Marzo del 2015</date> da <name> Luciano Longo.</name>
+            con il software "XML-Copy Editor®" e successivamente trattato con "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nell'
+            <list>
+               <item>Aprile del 2015, la successiva nel</item>
+               <item>Maggio del 2015 poi nel</item>
+               <item>Giugno del 2015 poi nel</item>
+               <item> Luglio del 2015 poi nel</item>
+               <item>Agosto del 2015 poi nel</item>
+               <item>Settembre del 2015 poi nell'</item>
+               <item>Ottobre del 2015 poi nel</item>
+               <item>Novembre del 2016 e infine nel</item>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt-1">tb0, prima stesura</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <pb n="c. 1r"/>
+         <div>
+            <head>
+               <fw type="sig" place="margin-topright">8
+                  <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 8 dal curatore dell'Archivio Bertolucci.</note>
+               </fw>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt-c">▒▒▒</rdg>
+                  <rdg wit="#txt-1"><hi rend="underline">▒▒▒</hi></rdg>
+               </app>
+               <note type="metrical">La poesia si presenta con un'unica strofa, nella quale si alternano endecasibilli ed esametri,
+                  rimati secondo lo schema di tipo ABBA. In questo testo Bertolucci mantiene la struttura metrica tradizionale.</note>
+               <lb/>
+            </head>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒ <lb/></l>
+               <l n="2">▒▒▒ <lb/></l>
+               <l n="3">▒▒▒ <lb/></l>
+               <l n="4">▒▒▒<lb/></l>
+               <l n="5">▒▒▒<lb/></l>
+               <l n="6">▒▒▒<lb/></l>
+               <l n="7">▒▒▒
+                  <app>
+                     <rdg wit="#txt-c">
+                        <choice>
+                           <sic>▒▒▒</sic>
+                           <corr resp="#LL">▒▒▒</corr>
+                        </choice>
+                     </rdg>
+                     <rdg wit="#txt-1">▒▒▒</rdg>
+                  </app> ▒▒▒<lb/></l>
+               <l n="8">▒▒▒<lb/></l>
+            </lg>
+            <ab>
+               <date>gennaio 1934</date>
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>
