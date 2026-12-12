@@ -70,6 +70,11 @@
   </profileDesc>
 
   <revisionDesc>
+    <change when="2026-12-12" who="#LL">Mani: l'invariante di corpus è il vocabolario controllato
+      di @medium; gli identificatori delle mani sono locali al singolo file. Riformulata
+      l'availability (testo integrale non distribuito, versi oscurati negli specimen). AuIn5:
+      marcati a matita i due interventi (v. 6 «Corri», v. 15 «con») e corretto il refuso
+      «co»→«con» al v. 15.</change>
     <change when="2026-12-12" who="#LL">Mani: l'invariante di corpus è il vocabolario controllato di
       @medium; gli identificatori delle mani (#pen1, #pen2…) restano locali al singolo file.
       Riformulata l'availability: testo integrale non distribuito, versi oscurati negli
