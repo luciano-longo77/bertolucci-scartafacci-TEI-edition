@@ -80,6 +80,11 @@ def versi_master(path):
     vocab = {w for L in linee for w in L.split() if len(w) >= 4}
     ident = {norm(testo_el(e)) for e in r.iter(T + "incipit")}
     ident |= {norm(testo_el(e)) for e in r.iter(T + "explicit")}
+    # il titolo dell'opera (titleStmt) è un identificatore: quando coincide col primo
+    # verso (titolo = incipit), quel verso è pubblico come titolo e non va segnalato.
+    t = r.find(f".//{T}titleStmt/{T}title")
+    if t is not None:
+        ident.add(norm(testo_el(t)))
     ident -= {""}
     return linee, vocab, ident
 
