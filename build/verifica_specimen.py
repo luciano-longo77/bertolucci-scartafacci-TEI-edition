@@ -45,6 +45,23 @@ SOGLIA_COPERTURA = 0.66  # oltre questa frazione di parole-verso recuperabili da
 def testo_el(e):
     return "".join(e.itertext())
 
+def testo_opera(e):
+    """Testo di e ESCLUSO il contenuto delle <note> annidate: in un <l>/<rdg> il commento
+    (una nota critica) è leggibile per sua natura e non è testo-edizione da oscurare."""
+    parti = []
+    def rec(x):
+        if x.text:
+            parti.append(x.text)
+        for c in x:
+            if isinstance(c.tag, str) and ln(c) == "note":
+                pass                      # salta il commento
+            else:
+                rec(c)
+            if c.tail:
+                parti.append(c.tail)
+    rec(e)
+    return "".join(parti)
+
 def versi_master(path):
     """Linee del componimento (da <l>, <rdg>, <lem>), vocabolario di contenuto e
     identificatori ammessi (TUTTI gli incipit/explicit: un ms a più testi ne ha più d'uno).
@@ -116,7 +133,7 @@ def main():
     r1 = []
     for tag in ("l", "rdg", "lem"):
         for e in sroot.iter(T + tag):
-            t = testo_el(e).strip()
+            t = testo_opera(e).strip()   # esclude le <note>: un rdg di solo commento è lecito
             if t and "▒" not in t:
                 r1.append((tag, norm(t)[:60]))
     if r1:
