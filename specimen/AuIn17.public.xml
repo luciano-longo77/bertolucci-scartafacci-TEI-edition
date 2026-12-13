@@ -137,7 +137,8 @@
       </encodingDesc>
       <profileDesc>
          <handNotes>
-            <handNote xml:id="pen2" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia; interventi correttivi tardivi.</handNote>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia, prima cromia: stesura base del testo.</handNote>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia, seconda cromia: interventi correttivi tardivi.</handNote>
          </handNotes>
          <langUsage>
             <language ident="it">Lingua: Italiano</language>
