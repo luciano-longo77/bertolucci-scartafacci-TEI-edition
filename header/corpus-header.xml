@@ -70,6 +70,26 @@
   </profileDesc>
 
   <revisionDesc>
+    <change when="2026-12-13" who="#LL">Completato il lotto 3 con i restanti autografi a testo
+      singolo (AuIn13_1 «O anni lontani…», AuIn13_2 «Epigramma», AuIn14 «A Ninetta», AuIn15 «La
+      gaggìa ingiallì», AuIn16 «Tentenna graziosamente il tuo capo», AuIn17 «Canovaccio», AuIn18_1
+      «Come al mattino», AuIn21_2 «Luna in autunno», AuIn27 «Epicedio per il gatto di N.», AuIn28
+      «Il rosmarino profuma l’estate», AuIn29 «Al Ponte Dattaro», AuIn30 «Già l’uccellino del
+      freddo», AuIn34 «Con ritmo uguale, sempre le stesse parole», AuIn35 «Avevo dormito a lungo,
+      senza sogni», AuIn37 «O verde e tetra primavera», AuIn38 «Fine stagione»). Le collazioni a
+      più testimoni sono rese con un msDesc per ciascun autografo collazionato, poiché il dato
+      materiale esiste e va descritto: AuIn21_1 «Dodici Maggio» (ms-AuIn18/19/20/21), AuIn24 «Al
+      pomeriggio radioso» (ms-AuIn22/23/24), AuIn26 «Felici, rondini portate dal vento»
+      (ms-AuIn22/26) e AuIn32_2 «Monologo di Giovanna» (ms-AuIn31 con ms-AuIn32), mentre i
+      manoscritti che raccolgono più testi hanno un solo msDesc condiviso con più msItem (AuIn32_1
+      «Luna e nuvole» e AuIn33 «Primavera e morte», quest’ultimo con un appunto di lettera in
+      francese sul verso). In AuIn27 l’apparato registra una trasposizione con metamark e
+      listTranspose, e i versi della stabilizzazione alternativa restano riservati allo strato
+      privato. Chiusi i refusi di dato dei nuovi file (idno del msDesc al numero d’autografo
+      corretto; «substition»→«substitution», «above»→«supralinear», «ovestrike»→«overstrike»,
+      «contexual»→«context»; handNote allineate all’uso in AuIn27 e AuIn32; nota metrica di AuIn35
+      da quattro a tre strofe) e raffinato build/verifica_specimen.py in R2, dove anche il titolo
+      di titleStmt rientra tra gli identificatori ammessi.</change>
     <change when="2026-12-13" who="#LL">Migrato il lotto 3: l'autografo AuIn10, che raccoglie
       «Riflessioni su una cartolina illustrata» (AuIn10_1) e «Notte» (AuIn10_2) sotto un unico
       msDesc condiviso, AuIn11 «Questo è il caro autunno…» e AuIn12 «Umana vite». In AuIn12
