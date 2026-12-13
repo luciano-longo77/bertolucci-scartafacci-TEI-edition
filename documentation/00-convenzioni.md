@@ -1,4 +1,4 @@
-# 0. Convenzioni — quadro normativo
+# 0. Convenzioni - quadro normativo
 
 ## Edizione scientifica digitale degli «Scartafacci» di Attilio Bertolucci
 
@@ -110,6 +110,29 @@ una `<note type="physical">`. Niente `<app>` con `<rdg>` identici solo per ospit
 - **Struttura**: `<body>` › `<div type="poem">` › `<lg>` › `<l n="…">`; titolo in `<head>`, colophon in
   `<ab type="colophon">`. → scheda [`06-struttura-del-testo.md`](06-struttura-del-testo.md).
 - Grafia conservativa (maiuscole e interpunzione dell'autografo). Encoding UTF-8.
+
+---
+
+## 6. Marcatori di redazione per il commento
+
+Due marcatori governano il confine tra ciò che resta nel master privato e ciò che
+compare nello specimen pubblico; completano le regole R1/R2/R3, che agiscono sul
+testo-edizione.
+
+- **`@rend="riservato"`** — si applica a un elemento del commento che riproduce l'opera
+  per esteso, per esempio una tavola comparativa che trascrive tutti i versi o la
+  citazione integrale dei versi di un altro autografo inedito. L'elemento resta nel
+  master, dove serve all'analisi, ma `build/redact.py` ne oscura il contenuto nello
+  specimen. Il marcatore vale anche dentro le `<note>`, dove l'oscuramento ordinario
+  (riservato ai versi e all'apparato) non arriva. Nello specimen si pubblica così la
+  discussione critica, non la ritrascrizione.
+
+- **`<supplied resp="#LL">` fuori da una zona-opera** — è l'eccezione inversa. Un
+  `<supplied>` che integra un **metadato** editoriale, tipicamente una datazione
+  congetturale posta in `<ab>`, non è opera e resta leggibile nello specimen. Un
+  `<supplied>` che ricostruisce invece un **verso** sta dentro `<l>` o `<rdg>`, cioè in
+  zona-opera, e viene comunque oscurato. La discriminante non è il tag ma la posizione,
+  e la responsabilità editoriale dell'integrazione è di `#LL`.
 
 ---
 
