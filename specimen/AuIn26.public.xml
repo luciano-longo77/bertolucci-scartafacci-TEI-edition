@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn26" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Felici, rondini portate dal vento</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>I manoscritti AuIn22 e AuIn26 sono conservati presso l’Archivio di Stato di Parma, "Archivio della Letteratura-Archivio Bertolucci"
+                  nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>Verosimilmente la poesia può essere datata intorno al 1936, in riferimento alla datazione presente in AuIn22,
+                  testimone che rappresenta una variante del testo.
+                  AuIn26 presenta una cassatura dopo il v. 6 nella sezione finale del componimento da interpretarsi come tentativo di prosecuzione del testo.
+                  Dal confronto dei due testimoni emerge una differenza fondamentale individuabile nell’inversione dei vv. 5-6.</p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile datare la poesia A. Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn22">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,22</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn22</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libera di cm 21x30; la c. 1r contiene i testi "Al pomeriggio radioso" e "Più cara ti ritrovo", la c. 1v il testo "Felici, rondini portate dal vento". Il manoscritto, datato novembre 1936, nella c. 1r è vergato con inchiostro nero, tranne una aggiunta ai vv. 11-12 con inchiostro blu; è numerato nella c. 1r con l’arabico 22. "Al pomeriggio radioso" consta di vv. 13, "Più cara ti ritrovo" di vv. 12 e "Felici, rondini portate dal vento" di vv. 6.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Al pomeriggio radioso</title><incipit>Al pomeriggio radioso</incipit><explicit>Di gente allegra e lesta.</explicit><textLang mainLang="it">Italian</textLang></msItem>
+                  <msItem n="II"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Più cara ti ritrovo</title><textLang mainLang="it">Italian</textLang></msItem>
+                  <msItem n="III"><locus>c. 1v</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Felici, rondini portate dal vento</title><incipit>Felici, rondini portate dal vento</incipit><explicit>Senza respiro</explicit><textLang mainLang="it">Italian</textLang></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>foglio di carta libera<date>1936</date></material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>21</height><width>30</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1"><p>Testo vergato su una colonna; aggiunta a inchiostro blu ai vv. 11-12 di "Al pomeriggio radioso".</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero, con una aggiunta a inchiostro blu.</p></handNote></handDesc></physDesc>
+               <history><origin><p>Il manoscritto reca la data <origDate cert="high">novembre 1936</origDate>.</p></origin></history>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn26">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,26</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn26</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di cartoncino di cm 10,5x35, contiene il testo "Felici, rondini portate dal vento". Il manoscritto è vergato con inchiostro nero, è numerato con l’arabico 26 e non presenta alcuna datazione. Il cartoncino sul verso contiene disegni a inchiostro nero rappresentanti figure umane. La poesia consta di vv. 6.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Felici, rondini portate dal vento</title><incipit>Felici, rondini portate dal vento</incipit><explicit>In un perpetuo viaggio</explicit><textLang mainLang="it">Italian</textLang><note>Presenta un tentativo di prosecuzione del testo, cassato, dopo il v. 6.</note></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>foglio di cartoncino</material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>10,5</height><width>35</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1" ruledLines="6"><p>Testo scritto su una colonna di 6 versi; sul verso, disegni a inchiostro.</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero.</p></handNote></handDesc></physDesc>
+               <history><origin><p>Il manoscritto non presenta datazione; databile in via congetturale al <origDate cert="low">1936</origDate>.</p></origin></history>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1").</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®".</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt22-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt22-1">tb0, prima stesura del testo</witness>
+               <witness xml:id="txt26-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt26-1">tb0, prima stesura del testo</witness>
+               <witness xml:id="txt26-2">T1, seconda stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head rend="right">
+               <app>
+                  <rdg wit="#txt22-c #txt22-1">
+                     <fw type="sig" place="margin-topright">
+                        <supplied resp="#LL">▒▒▒</supplied>
+                        <note type="physical">L'autografo (c. 1r) è numerato in alto a destra a matita con l’arabico 22 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt26-c #txt26-1 #txt26-2">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 26 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+               </app>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt22-c #txt26-c">▒▒▒</rdg>
+                  <rdg wit="#txt22-1 #txt26-1 #txt26-2"/>
+                  <note type="critical">La poesia è senza titolo.</note>
+               </app>
+               <lb/>
+            </head>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">▒▒▒<lb/></l>
+               <l n="5">
+                  <app>
+                     <rdg wit="#txt22-c #txt22-1">▒▒▒</rdg>
+                     <rdg wit="#txt26-c #txt26-1 #txt26-2">▒▒▒ </rdg>
+                     <note type="critical">Dal confronto dei due testimoni (AuIn22 e AuIn26) emerge una differenza fondamentale individuabile nell’inversione dei vv. 5-6.</note>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="6">
+                  <app>
+                     <rdg wit="#txt22-c #txt22-1">▒▒▒</rdg>
+                     <rdg wit="#txt26-c #txt26-1 #txt26-2">▒▒▒
+                        <note type="critical">AuIn26 esibisce un tentativo di prosecuzione del testo poi interamente cassato.</note></rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <app>
+                  <rdg wit="#txt26-1">
+                     <l n="7">
+                        <del rend="overstrike" hand="#pen1">▒▒▒</del> ▒▒▒ <gap reason="punched" extent="several_character"/>▒▒▒
+                        <note type="critical">AuIn26 esibisce un tentativo di prosecuzione del testo poi interamente cassato.</note>
+                     </l>
+                  </rdg>
+                  <rdg wit="#txt26-2">
+                     <l n="7">
+                        <del rend="overstrike" hand="#pen1">▒▒▒ <gap reason="punched" extent="several_character"/>▒▒▒</del></l>
+                  </rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt26-1">
+                     <l n="8">▒▒▒
+                        <note type="critical">AuIn26 esibisce un tentativo di prosecuzione del testo poi interamente cassato.</note></l>
+                  </rdg>
+                  <rdg wit="#txt26-2">
+                     <l n="7"><del rend="overstrike" hand="#pen1">▒▒▒</del></l>
+                  </rdg>
+               </app>
+            </lg>
+            <note type="physical">Il manoscritto sul verso contiene disegni a inchiostro nero rappresentanti figure umane.</note>
+         </div>
+      </body>
+   </text>
+</TEI>

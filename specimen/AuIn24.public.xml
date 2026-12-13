@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn24" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Al pomeriggio radioso</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>I manoscritti (AuIn24, AuIn22 e AuIn23) sono conservati presso l’Archivio di Stato di Parma,
+                  "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+                  «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>"Al pomeriggio radioso" ha diverse redazioni con la presenza di alcune varianti; i manoscritti che presentano il testo sono AuIn24, AuIn22 e AuIn23.
+                  L’attestazione della data 1936 in AuIn22 potrebbe fornire una indicazione di massima anche sul periodo di scrittura del testo di AuIn24. </p>
+               <p>Il primo dei tre testimoni che documentano il testo "Al pomeriggio radioso" è il manoscritto AuIn22.
+                  Il manoscritto è vergato con inchiostro nero, tranne una aggiunta con inchiostro blu ai vv. 11-12; in AuIn22 si possono rintracciare due interventi
+                  effettuati sul testo base: una correzione immediata e una tardiva di natura sostitutiva.
+                  Il primo intervento avviene a inchiostro nero, il secondo a inchiostro blu. Il poeta dapprima scrive il v. 3, "Nel lungoparma brumoso",
+                  poi ha un ripensamento, lo cassa e lo riscrive, variandolo in "E per il lungoparma che ombra"; anche il v. 9 in una stesura iniziale era
+                  "Questa dolce mia pianura", ma viene sostituito nella fase di stabilizzazione del testo. Il v. 7 subisce una riscrittura in “diretta”,
+                  infatti l’attività variantiva è da considerarsi sostitutiva e immediata: Bertolucci in un primo momento scrive "Fu nell’inverno", ripensa il verso,
+                  cassa "Fu nel" e insisce "E", mantenendo la parte finale della preposizione; il poeta prosegue con la scrittura del verso, cassa c"he", e inserisce "s’avvicina"
+                  per completare il verso. Si possono considerare correzioni immediate anche gli inserimenti nell’interlinea superiore al v. 4 di "l’azzurro";
+                  al v. 10 di "fervida ora" in luogo di "ora fervida" e al v. 13 di "lesta" al posto di "onesta". Del secondo tipo di intervento, correttivo-aggiuntivo,
+                  stratificatosi su un testo già corretto in diretta, è esemplificazione l’aggiunta con inchiostro blu al v. 11 di "ognora ǀ e sonora", successiva
+                  alla cassatura di "e sonora". </p>
+               <p>Il secondo testimone è l’autografo AuIn23; esso è vergato con inchiostro nero e si presenta in pulito tranne una correzione
+                  al v. 9, "mi resta nel" viene modificato in "mi desta", con "nel" cassato e riscritto nel rigo successivo.</p>
+               <p>Il terzo testimone è AuIn24; esso è vergato con inchiostro nero e si presenta in pulito, tranne una correzione al v. 4 in cui "e" congiunzione
+                  viene sovrascritta a correzione di "è" verbo.</p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile inserire le attestazioni de "Al pomeriggio radioso",
+               Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn22">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,22</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn22</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libera di cm 21x30; la c. 1r contiene i testi "Al pomeriggio radioso" e "Più cara ti ritrovo", la c. 1v il testo "Felici, rondini portate dal vento". Il manoscritto, datato novembre 1936, nella c. 1r è vergato con inchiostro nero, tranne una aggiunta ai vv. 11-12 con inchiostro blu; è numerato nella c. 1r con l’arabico 22. "Al pomeriggio radioso" consta di vv. 13, "Più cara ti ritrovo" di vv. 12 e "Felici, rondini portate dal vento" di vv. 6.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Al pomeriggio radioso</title><incipit>Al pomeriggio radioso</incipit><explicit>Di gente allegra e lesta.</explicit><textLang mainLang="it">Italian</textLang></msItem>
+                  <msItem n="II"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Più cara ti ritrovo</title><textLang mainLang="it">Italian</textLang></msItem>
+                  <msItem n="III"><locus>c. 1v</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Felici, rondini portate dal vento</title><incipit>Felici, rondini portate dal vento</incipit><explicit>Senza respiro</explicit><textLang mainLang="it">Italian</textLang></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>foglio di carta libera<date>1936</date></material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>21</height><width>30</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1"><p>Testo vergato su una colonna; aggiunta a inchiostro blu ai vv. 11-12 di "Al pomeriggio radioso".</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero, con una aggiunta a inchiostro blu.</p></handNote></handDesc></physDesc>
+               <history><origin><p>Il manoscritto reca la data <origDate cert="high">novembre 1936</origDate>.</p></origin></history>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn23">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,23</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn23</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 21x30; la c. 1r contiene il testo "Al pomeriggio radioso", la c. 1v il testo "Più cara ti ritrovo", datato novembre 1936. L’autografo è vergato con inchiostro nero e non presenta alcuna numerazione. "Al pomeriggio radioso" consta di vv. 12, "Più cara ti ritrovo" di vv. 13.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Al pomeriggio radioso</title><incipit>Al pomeriggio radioso</incipit><explicit>Di gente allegra e onesta.</explicit><textLang mainLang="it">Italian</textLang><note>In pulito tranne una correzione al v. 9.</note></msItem>
+                  <msItem n="II"><locus>c. 1v</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Più cara ti ritrovo</title><textLang mainLang="it">Italian</textLang></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>foglio di carta libero<date>1936</date></material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>21</height><width>30</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1"><p>Testo vergato su una colonna.</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero; in pulito tranne una correzione al v. 9.</p></handNote></handDesc></physDesc>
+               <history><origin><p>"Più cara ti ritrovo" (c. 1v) reca la data <origDate cert="high">novembre 1936</origDate>.</p></origin></history>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn24">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,24</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn24</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 15x20, contiene il testo "Al pomeriggio radioso". Il manoscritto è vergato con inchiostro nero, è numerato con l’arabico 24 e non presenta alcuna datazione. La poesia consta di vv. 12.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Al pomeriggio radioso</title><incipit>Al pomeriggio radioso</incipit><explicit>Di gente allegra e presta.</explicit><textLang mainLang="it">Italian</textLang><note>In pulito tranne una correzione al v. 4.</note></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>foglio di carta libero</material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>15</height><width>20</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1" ruledLines="12"><p>Testo scritto su una colonna di 12 versi</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero; in pulito tranne una correzione al v. 4.</p></handNote></handDesc></physDesc>
+               <history><origin><p>Il manoscritto non presenta datazione.</p></origin></history>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, stesura base.</handNote>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, correzioni immediate e sostitutive.</handNote>
+            <handNote xml:id="pen3" scribe="Bertolucci" medium="inchiostro-blu" script="handwritten">Inchiostro blu, intervento correttivo-aggiuntivo tardivo (vv. 11-12 di AuIn22).</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt22-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt22-1">tb0, prima stesura del testo</witness>
+               <witness xml:id="txt22-2">tb1, interventi su tb0</witness>
+               <witness xml:id="txt22-3">T1, seconda stesura del testo</witness>
+               <witness xml:id="txt23-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt23-1">tb0, prima stesura del testo</witness>
+               <witness xml:id="txt23-2">T1, interventi su tb0</witness>
+               <witness xml:id="txt24-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt24-1">tb0, prima stesura del testo</witness>
+               <witness xml:id="txt24-2">T1, interventi su tb0</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head rend="right">
+               <app>
+                  <rdg wit="#txt24-c #txt24-1 #txt24-2">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 24 redatto dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt22-c #txt22-1 #txt22-2 #txt22-3">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 22 redatto dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt23-c #txt23-1 #txt23-2">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 23 redatto dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+               </app>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt24-c #txt22-c #txt23-c">▒▒▒</rdg>
+                  <rdg wit="#txt24-1 #txt24-2"/>
+                  <rdg wit="#txt22-1 #txt22-2 #txt22-3"/>
+                  <rdg wit="#txt23-1 #txt23-2"/>
+                  <note type="critical">La poesia è senza titolo. Essa è composta da 3 strofe di quartine con rima ABBA.</note>
+               </app>
+            </head>
+            <lb/>
+            <lg n="1" type="stanza">
+               <lg type="quatrain">
+                  <l n="1">▒▒▒<lb/></l>
+                  <l n="2">▒▒▒<lb/></l>
+                  <l n="3">
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2">▒▒▒</rdg>
+                        <rdg wit="#txt22-c #txt22-3">▒▒▒
+                           <note type="critical">In AuIn22 il poeta dapprima scrive "Nel lungoparma brumoso", poi ha un ripensamento, cassa il verso e lo riscrive,
+                              variandolo in "E per il lungoparma che ombra".</note>
+                        </rdg>
+                        <rdg wit="#txt23-c #txt23-1 #txt23-2">▒▒▒</rdg>
+                        <rdg wit="#txt22-1">▒▒▒</rdg>
+                        <rdg wit="#txt22-2"><del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           <note type="critical">Il poeta dapprima scrive "Nel lungoparma brumoso", poi ha un ripensamento, cassa il verso e lo riscrive,
+                              variandolo in "E per il lungoparma che ombra". La correzione avviene ad inchiostro nero rivelando la natura immediata dell'intervento scrittorio.</note>
+                        </rdg>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2 #txt23-c #txt23-1 #txt23-2">▒▒▒</rdg>
+                        <rdg wit="#txt22-c #txt22-3">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="4">
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2">▒▒▒</rdg>
+                        <rdg wit="#txt22-c #txt22-3 #txt23-c #txt23-1 #txt23-2">▒▒▒</rdg>
+                        <rdg wit="#txt22-1">▒▒▒</rdg>
+                        <rdg wit="#txt22-2">▒▒▒ <add place="supralinear" type="integration" hand="#pen2">▒▒▒</add> ▒▒▒</rdg>
+                     </app>
+                     <app>
+                        <rdg wit="#txt24-c">▒▒▒</rdg>
+                        <rdg wit="#txt24-1">▒▒▒</rdg>
+                        <rdg wit="#txt24-2">
+                           <del rend="overwritten" hand="#pen2">▒▒▒</del>
+                           <add place="inline" type="substitution" hand="#pen2">▒▒▒</add> ▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+               </lg>
+            </lg>
+            <lg n="2" type="stanza">
+               <lg type="quatrain">
+                  <l n="5">
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2">▒▒▒ </rdg>
+                        <rdg wit="#txt22-c #txt22-1 #txt22-2 #txt22-3">▒▒▒ </rdg>
+                        <rdg wit="#txt23-c #txt23-1 #txt23-2">▒▒▒ </rdg>
+                     </app>
+                     ▒▒▒
+                     <lb/>
+                  </l>
+                  <l n="6">▒▒▒<lb/></l>
+                  <l n="7">
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2">▒▒▒ </rdg>
+                        <rdg wit="#txt22-c #txt23-c #txt23-1 #txt23-2">▒▒▒ </rdg>
+                        <rdg wit="#txt22-1">▒▒▒</rdg>
+                        <rdg wit="#txt22-2"><del rend="overstrike" hand="#pen2">▒▒▒</del>▒▒▒ <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           <note type="critical">Il poeta in una prima scrittura esibisce il verso "Fu nell'inverno", ripensa il verso, cassa "Fu nel" e insisce "E",
+                              mantenendo la parte finale della preposizione; il poeta prosegue con la scrittura del verso, cassa "che", e inserisce "s’avvicina" per completare il verso.</note>
+                        </rdg>
+                        <rdg wit="#txt22-3">
+                           <add place="inline" type="integration" hand="#pen2">▒▒▒</add> ▒▒▒
+                           <note type="critical">Il poeta in una prima scrittura esibisce il verso "Fu nell'inverno", ripensa il verso, cassa "Fu nel" e insisce "E",
+                              mantenendo la parte finale della preposizione; il poeta prosegue con la scrittura del verso, cassa "che", e inserisce "s’avvicina" per completare il verso.</note>
+                        </rdg>
+                     </app>
+                     ▒▒▒
+                     <lb/>
+                  </l>
+                  <l n="8">
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2">▒▒▒ </rdg>
+                        <rdg wit="#txt22-c #txt22-1 #txt22-2 #txt22-3">▒▒▒ </rdg>
+                        <rdg wit="#txt23-c #txt23-1 #txt23-2">▒▒▒ </rdg>
+                     </app>
+                     ▒▒▒
+                     <lb/>
+                  </l>
+               </lg>
+            </lg>
+            <lg n="3" type="stanza">
+               <lg type="quatrain">
+                  <l n="9">
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2 #txt22-c #txt22-3 #txt23-c #txt23-1 #txt23-2">▒▒▒</rdg>
+                        <rdg wit="#txt22-1">▒▒▒</rdg>
+                        <rdg wit="#txt22-2">
+                           <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           <note type="critical">Il poeta in una prima scrittura esibisce il verso "Questa dolce pianura", poi ha un ripensamento,
+                              cassa il verso e lo riscrive. La correzione avviene ad inchiostro nero rivelando la natura immediata dell'intervento scrittorio. </note>
+                        </rdg>
+                     </app>
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2 #txt22-c #txt22-1 #txt22-2 #txt22-3 #txt23-c">▒▒▒</rdg>
+                        <rdg wit="#txt23-1">▒▒▒</rdg>
+                        <rdg wit="#txt23-2">
+                           <del rend="overwritten" hand="#pen2">▒▒▒</del>
+                           <add place="inline" type="substitution" hand="#pen2">▒▒▒</add>▒▒▒
+                           <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           <note type="critical">AuIn23 si presenta in pulito tranne la correzione al v. 9; "mi resta" nel viene modificato in "mi desta", con nel cassato e riscritto nel rigo successivo.</note>
+                        </rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="10">▒▒▒
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2 #txt23-c #txt23-1 #txt23-2"> ▒▒▒</rdg>
+                        <rdg wit="#txt22-1"> ▒▒▒ </rdg>
+                        <rdg wit="#txt22-2"> ▒▒▒ <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           ▒▒▒ <add place="inline" type="integration" hand="#pen2">▒▒▒</add></rdg>
+                        <rdg wit="#txt22-c #txt22-3"> ▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="11">
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2">▒▒▒</rdg>
+                        <rdg wit="#txt22-c">▒▒▒</rdg>
+                        <rdg wit="#txt22-1">▒▒▒</rdg>
+                        <rdg wit="#txt22-2">▒▒▒ <del rend="overstrike" hand="#pen3">▒▒▒</del></rdg>
+                        <rdg wit="#txt22-3">▒▒▒
+                           <add place="inline" type="integration" hand="#pen3"><hi rend="underline">▒▒▒</hi> ▒▒▒ <hi rend="underline">▒▒▒</hi></add></rdg>
+                        <rdg wit="#txt23-c #txt23-1 #txt23-2">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="12">▒▒▒
+                     <app>
+                        <rdg wit="#txt24-c #txt24-1 #txt24-2"> ▒▒▒</rdg>
+                        <rdg wit="#txt22-c #txt22-3"> ▒▒▒</rdg>
+                        <rdg wit="#txt22-1"> ▒▒▒</rdg>
+                        <rdg wit="#txt22-2"> <hi rend="underline">▒▒▒ <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           <add place="inline" type="substitution" hand="#pen2">▒▒▒</add></hi></rdg>
+                        <rdg wit="#txt23-c #txt23-1 #txt23-2"> ▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+               </lg>
+            </lg>
+            <ab>
+               <app>
+                  <rdg wit="#txt24-c #txt24-1 #txt24-2"/>
+                  <rdg wit="#txt22-c #txt22-1 #txt22-2 #txt22-3"><date>▒▒▒</date></rdg>
+                  <rdg wit="#txt23-c #txt23-1 #txt23-2"/>
+                  <note type="critical">L’attestazione della data 1936 in AuIn22 potrebbe fornire una indicazione di massima anche sul periodo di scrittura del testo di AuIn24 e AuIn23.</note>
+               </app>
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

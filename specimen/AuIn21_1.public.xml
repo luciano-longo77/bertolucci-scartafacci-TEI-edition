@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn21_1" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Dodici Maggio</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>I manoscritti (AuIn24, AuIn22 e AuIn23) sono conservati presso l’Archivio di Stato di Parma,
+                  "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+                  «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>La poesia "Dodici maggio" ha diverse redazioni con la presenza di alcune varianti; i manoscritti che presentano
+                  tale testo sono AuIn18 (Ore ǀ Dell’Amore), AuIn19 (Ore ǀ D’Amore) e AuIn20 (Ore ǀ D’Amore).
+                  L’attestazione della data 1935 in AuIn18 potrebbe fornire una indicazione di massima anche sul periodo di scrittura del testo.</p>
+               <p>Il primo dei tre testimoni è il manoscritto AuIn18; esso mostra degli interventi correttori immediati alla scrittura del testo.</p>
+               <p>Il secondo manoscritto che contiene una variazione della poesia è AuIn19.
+                  Il manoscritto si presenta in pulito. </p>
+               <p>Il terzo manoscritto che testimonia il testo "Dodici maggio" è AuIn20.
+                  L’autografo presenta ai vv. 7-8 delle cassature e una aggiunta nell’interlinea superiore che lasciano
+                  intendere tre interventi scrittori. I vv. 7-8 in una prima redazione si presentano nel seguente modo:
+                  "S’udia ǀ Da giovane gaggia"; succesivamente il poeta cassa il v. 7 "S’udia" e riscrive nella riga "E udia"; al v. 8,
+                  dopo una prima stabilizzazione del testo, cassa "Da giovane gaggia" e inizia a scrivere "D", che elimina, riscrivendo
+                  nella riga "Fra foglie di gaggia" (variante instaurativa). Alla rilettura del testo, Bertolucci cassa "Fra" inserendo
+                  una variante sostitutiva nell’interlinea con una penna diversa: "fresche", lasciando inalterata la parte finale del verso.</p>
+               <p>Il quarto manoscritto è AuIn21, l'unico testimone che esibisce un titolo. Il manoscritto è in pulito.</p>
+               <p>Dall’analisi comparativa dei quattro testimoni il testo "Dodici maggio" si può considerare la versione stabilizzante.</p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile inserire le attestazioni di "Dodici maggio",
+               Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn18">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,18</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn18</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta di quaderno a righe di cm 15x20, contiene i testi "Come al mattino" (c. 1r), "Ore ǀ Dell’amore" e "Una piccola nuvola passava" (c. 1v). Il manoscritto è datato 21 agosto 1935 nella c. 1r e 1935 nella c. 1v; è vergato con inchiostro nero ed è numerato con l’arabico 18. La poesia "Come al mattino" consta di vv. 16, "Ore ǀ Dell’amore" di vv. 8 e "Una piccola nuvola passava" di righe 4.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Come al mattino</title><incipit>Come al mattino</incipit><explicit>Obliata, si gualciva.</explicit><textLang mainLang="it">Italian</textLang></msItem>
+                  <msItem n="II"><locus>c. 1v</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Ore ǀ Dell’amore</title><incipit>Ore ǀ Dell’amore</incipit><textLang mainLang="it">Italian</textLang><note>Testimone del componimento "Dodici maggio".</note></msItem>
+                  <msItem n="III"><locus>c. 1v</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Una piccola nuvola passava</title><incipit>Una piccola nuvola passava</incipit><textLang mainLang="it">Italian</textLang><note>Quattro righe.</note></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>foglio di carta di quaderno a righe<date>1935</date></material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>15</height><width>20</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1"><p>Testo vergato su una colonna.</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero, con interventi correttori tardivi.</p></handNote></handDesc></physDesc>
+               <history><origin><p>"Come al mattino" reca la data <origDate cert="high">21 agosto 1935</origDate>; i testi della c. 1v recano l'indicazione <origDate cert="medium">1935</origDate>.</p></origin></history>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn19">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,19</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn19</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di colore rosa di cm 10x11, contiene il testo "Ore ǀ D’Amore". Il manoscritto è vergato con inchiostro nero ed è numerato con l’arabico 19. Il manoscritto si presenta in pulito e non esibisce una indicazione cronologica. La poesia consta di vv. 12.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Ore ǀ D’Amore</title><incipit>Ore ǀ D’amore</incipit><textLang mainLang="it">Italian</textLang><note>Testimone del componimento "Dodici maggio".</note></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>foglio di carta libero di colore rosa</material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>10</height><width>11</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1" ruledLines="12"><p>Testo scritto su una colonna di 12 versi</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero; in pulito.</p></handNote></handDesc></physDesc>
+               <history><origin><p>Il manoscritto non esibisce indicazione cronologica.</p></origin></history>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn20">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,20</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn20</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 15x10,5, contiene il testo "Ore ǀ D’Amore". Il manoscritto è vergato con inchiostro nero; al v. 8 è presente una inchiostrazione diversa. Il manoscritto è numerato con l’arabico 20. Il documento non esibisce una indicazione cronologica. La poesia consta di vv. 12.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Ore ǀ D’Amore</title><incipit>Ore ǀ D’amore</incipit><textLang mainLang="it">Italian</textLang><note>Testimone del componimento "Dodici maggio"; al v. 8 inchiostrazione diversa.</note></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>foglio di carta libero</material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>15</height><width>10,5</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1" ruledLines="12"><p>Testo scritto su una colonna di 12 versi</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero; al v. 8 inchiostrazione diversa.</p></handNote></handDesc></physDesc>
+               <history><origin><p>Il manoscritto non esibisce indicazione cronologica.</p></origin></history>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn21">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,21</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier><idno>AuIn21</idno><note>Sezione: Autografi inediti</note></altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Porzione di foglio di carta di quaderno a righe di cm 15x21; la c. 1r contiene la poesia "Dodici maggio", la c. 1v è occupata da "Luna in autunno". Il manoscritto è vergato con inchiostro nero ed è numerato con l’arabico 21. Il manoscritto non esibisce indicazione cronologica. La poesia "Dodici Maggio" consta di vv. 12, "Luna in autunno" di vv. 6.</summary>
+                  <msItem n="I"><locus>c. 1r</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Dodici maggio</title><incipit>Nell’ore ǀ Dell’amore</incipit><explicit>Sempre più stretto mi legavi.</explicit><textLang mainLang="it">Italian</textLang><note>Unico testimone che esibisce il titolo.</note></msItem>
+                  <msItem n="II"><locus>c. 1v</locus><author cert="high" key="Att_Bert">Attilio Bertolucci</author><title>Luna in autunno</title><incipit>La luna posò la sua lucerna</incipit><explicit>Addormentate, solitaria nel cielo.</explicit><textLang mainLang="it">Italian</textLang></msItem>
+               </msContents>
+               <physDesc><objectDesc form="autografo"><supportDesc material="paper"><support><p><material>porzione di foglio di carta di quaderno a righe</material></p></support><extent><dimensions scope="all" type="foglio" unit="cm"><height>15</height><width>21</width></dimensions></extent></supportDesc><layoutDesc><layout columns="1"><p>Testo vergato su una colonna.</p></layout></layoutDesc></objectDesc><handDesc><handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major"><p>Vergato con inchiostro nero.</p></handNote></handDesc></physDesc>
+               <history><origin><p>Il manoscritto non esibisce indicazione cronologica; databile in via congetturale al <origDate cert="low">1935</origDate>.</p></origin></history>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, prima cromia.</handNote>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, seconda cromia.</handNote>
+            <handNote xml:id="pen3" scribe="Bertolucci" medium="inchiostro-blu" script="handwritten">Inchiostro blu, intervento tardivo.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt18-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt18-1">tb0, prima stesura del testo</witness>
+               <witness xml:id="txt18-2">T1, seconda stesura del testo</witness>
+               <witness xml:id="txt19-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt19-1">tb0, prima stesura del testo</witness>
+               <witness xml:id="txt20-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt20-1">tb0, prima stesura del testo</witness>
+               <witness xml:id="txt20-2">tb1, seconda stesura del testo</witness>
+               <witness xml:id="txt20-3">T1, terza stesura del testo</witness>
+               <witness xml:id="txt21-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt21-1">tb0, prima stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head rend="right">
+               <app>
+                  <rdg wit="#txt18-c #txt18-1 #txt18-2">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 18 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt19-c #txt19-1">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 19 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt20-c #txt20-1 #txt20-2 #txt20-3">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 20 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt21-c #txt21-1">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 21 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+               </app>
+            </head><lb/>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt18-c #txt18-1 #txt18-2 #txt19-c #txt19-1 #txt20-c #txt20-1 #txt20-2 #txt20-3"/>
+                  <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                  <note type="critical">Il solo autografo 21 riporta il titolo; gli altri autografi, 18-19-20, sono senza un titolo.</note>
+               </app>
+            </head>
+            <lb/>
+            <lg n="1" type="stanza">
+               <lg type="quatrain">
+                  <l n="1">
+                     <app>
+                        <rdg wit="#txt18-c #txt19-c #txt19-1 #txt20-c #txt20-1 #txt20-2 #txt20-3">▒▒▒</rdg>
+                        <rdg wit="#txt18-1 #txt21-c #txt21-1">▒▒▒</rdg>
+                        <rdg wit="#txt18-2">
+                           <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           <add place="inline" type="substitution" hand="#pen2">▒▒▒</add>
+                        </rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="2">
+                     <app>
+                        <rdg wit="#txt18-c #txt18-1 #txt18-2 #txt21-c #txt21-1">▒▒▒</rdg>
+                        <rdg wit="#txt19-c #txt19-1 #txt20-c #txt20-1 #txt20-2 #txt20-3">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="3">
+                     <app>
+                        <rdg wit="#txt18-c #txt18-1 #txt18-2">▒▒▒</rdg>
+                        <rdg wit="#txt19-c #txt19-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-c #txt20-1 #txt20-2 #txt20-3">▒▒▒</rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="4">
+                     <app>
+                        <rdg wit="#txt18-c #txt18-1 #txt18-2 #txt19-c #txt19-1">▒▒▒ </rdg>
+                        <rdg wit="#txt20-c #txt20-1 #txt20-2 #txt20-3 #txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+               </lg>
+            </lg>
+            <lg n="2" type="stanza">
+               <lg type="quatrain">
+                  <l n="5">
+                     <app>
+                        <rdg wit="#txt18-c">▒▒▒</rdg>
+                        <rdg wit="#txt18-1">▒▒▒</rdg>
+                        <rdg wit="#txt18-2">
+                           <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           <add place="inline" type="substitution" hand="#pen2">▒▒▒</add>▒▒▒
+                        </rdg>
+                        <rdg wit="#txt19-c #txt19-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-c #txt20-1 #txt20-2 #txt20-3">▒▒▒</rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="6">
+                     <app>
+                        <rdg wit="#txt18-c #txt18-1 #txt18-2">▒▒▒</rdg>
+                        <rdg wit="#txt19-c #txt19-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-c #txt20-1 #txt20-2 #txt20-3">▒▒▒</rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="7">
+                     <app>
+                        <rdg wit="#txt18-c #txt18-1 #txt18-2">▒▒▒</rdg>
+                        <rdg wit="#txt19-c #txt19-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-c #txt20-3">▒▒▒</rdg>
+                        <rdg wit="#txt20-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-2">
+                           <del rend="overstrike" hand="#pen1">▒▒▒</del>
+                           <add place="inline" type="substitution" hand="#pen1">▒▒▒</add>
+                        </rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="8">
+                     <app>
+                        <rdg wit="#txt18-c">▒▒▒</rdg>
+                        <rdg wit="#txt18-1">▒▒▒</rdg>
+                        <rdg wit="#txt18-2">
+                           <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                        </rdg>
+                        <rdg wit="#txt19-c #txt19-1">
+                           <gap reason="punched" extent="several_character"/>▒▒▒
+                           <note type="critical">Il verso è illegibile</note>
+                        </rdg>
+                        <rdg wit="#txt20-c">▒▒▒</rdg>
+                        <rdg wit="#txt20-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-2">
+                           <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           ▒▒▒
+                           <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                           <add place="inline" type="substitution" hand="#pen2">▒▒▒</add>
+                           <note type="critical">Il poeta al v. 8, dopo una prima stabilizzazione del testo,
+                              cassa "Da giovane gaggia" e inizia a scrivere "D", che elimina, riscrivendo nella riga "Fra foglie di gaggia" (variante instaurativa). </note>
+                        </rdg>
+                        <rdg wit="#txt20-3">
+                           <del rend="overstrike" hand="#pen3">▒▒▒</del>
+                           <add place="supralinear" type="substitution" hand="#pen3"> ▒▒▒</add>
+                           ▒▒▒
+                           <note type="critical">Alla rilettura del testo, Bertolucci cassa "Fra" inserendo una variante sostitutiva nell’interlinea
+                              con una penna diversa: "fresche", lasciando inalterata la parte finale del verso. </note></rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+               </lg>
+            </lg>
+            <lg n="3" type="stanza">
+               <lg type="quatrain">
+                  <l n="9">
+                     <app>
+                        <rdg wit="#txt18-1 #txt18-2">▒▒▒</rdg>
+                        <rdg wit="#txt19-c #txt19-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-c #txt20-1 #txt20-2 #txt20-3">▒▒▒</rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="10">
+                     <app>
+                        <rdg wit="#txt19-c #txt19-1 #txt20-c #txt20-1 #txt20-2 #txt20-3">▒▒▒</rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="11">
+                     <app>
+                        <rdg wit="#txt19-c #txt19-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-c #txt20-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-2 #txt20-3">▒▒▒<retrace>▒▒▒</retrace>▒▒▒</rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="12">
+                     <app>
+                        <rdg wit="#txt19-c #txt19-1 #txt20-c #txt20-1">▒▒▒</rdg>
+                        <rdg wit="#txt20-2 #txt20-3">▒▒▒<retrace>▒▒▒</retrace> ▒▒▒</rdg>
+                        <rdg wit="#txt21-c #txt21-1">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+               </lg>
+            </lg>
+            <ab>
+               <app>
+                  <rdg wit="#txt18-c #txt18-1 #txt18-2">▒▒▒</rdg>
+                  <note type="critical">L’attestazione della data 1935 in AuIn18, potrebbe fornire una indicazione di massima
+                     anche sul periodo di scrittura del testo di "Dodici Maggio"</note>
+               </app>
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn21_2" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Luna in autunno</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>Il manoscritto AuIn21 è conservato presso l’Archivio di Stato di Parma presso l’Archivio di Stato di Parma,
+                  "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+                  «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.
+                  L'autografo esibisce nella c. 1r la poesia "Dodici maggio" (AuIn21(1), nella c. 1v "Luna in autunno" AuIn21(2).
+                  Il manoscritto presenta minime correzioni a matita al v. 2. </p>
+               <p>I vv. 3-5 della poesia "Luna in autunno" si leggono anche in "Autunno" (AuIn9(4), vv. 1-3), quest’ultimo testo prosegue al v. 4 con "Solitaria nel cielo",
+                  a differenza di AuIn21(2) che esibisce "Addormentate, solitaria nel cielo".
+                  Altra riproposizione dei vv. 3-6 di AuIn21(2) è in "Luna e nuvole" (AuIn32(1), vv. 3-6)
+                  in cui si legge:
+                  <l n="3" rend="riservato">▒▒▒</l>
+                  <l n="4" rend="riservato">▒▒▒</l>
+                  <l n="5" rend="riservato">▒▒▒</l>
+                  <l n="6" rend="riservato">▒▒▒</l>
+               </p>
+               <p> Il v. 3 di "Luna in autunno" trova una variazione anche ai vv. 1-2 di AuIn18(3), in cui si legge:
+                  "Una piccola nuvola passava sulla luna brucando, tranquilla".</p>
+               <p>Il rapporto fra AuIn21(2), AuIn9(4), AuIn18(3) (vv. 1-2) e AuIn32(1) (vv. 3-6)
+                  non è da ascriversi a una situazione di pluralità redazionale ma a una prassi consueta in Bertolucci (ma non solo) di riuso di versi,
+                  anche in variazione, da un testo all’altro. </p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui viene datata la poesia A. Bertolucci ha già pubblicato la prima raccolte di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+            <note type="context" anchored="true">La raccolta edita nel 1934, "Fuochi in Novembre" (Minardi, Parma, 1934),
+               in parte non presenta più il crepuscolarismo epigonale di "Sirio" (Minardi, Parma, 1929);
+               il testo qui edito vive ancora di questa atmosfera.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn21">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,21</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn21</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Porzione di foglio di carta di quaderno a righe di cm 15x21; la c. 1r contiene la poesia "Dodici maggio",
+                     la c. 1v è occupata da "Luna in autunno". Il manoscritto è vergato con inchiostro nero ed è numerato con l’arabico 21.
+                     Il manoscritto non esibisce indicazione cronologica. La poesia "Dodici Maggio" consta di vv. 12, "Luna in autunno" di vv. 6.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Dodici maggio</title>
+                     <incipit>Nell’ore ǀ Dell’amore</incipit>
+                     <explicit>Sempre più stretto mi legavi.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>L’autografo si presenta in pulito.</note>
+                  </msItem>
+                  <msItem n="II">
+                     <locus>c. 1v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Luna in autunno</title>
+                     <incipit>La luna posò la sua lucerna</incipit>
+                     <explicit>Addormentate, solitaria nel cielo.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il manoscritto è in pulito tranne due correzioni al v. 2.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support>
+                           <p><material>porzione di foglio di carta di quaderno a righe</material></p>
+                        </support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>15</height>
+                              <width>21</width>
+                           </dimensions>
+                        </extent>
+                        <condition>
+                           <p>Il manoscritto presenta i lembi leggermente sfrondati.</p>
+                        </condition>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1">
+                           <p>Testo vergato su una colonna: vv. 12 per "Dodici maggio" (c. 1r), vv. 6 per "Luna in autunno" (c. 1v).</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con un ductus disteso.
+                           L’autografo è vergato con inchiostro nero, con minime correzioni a matita al v. 2 di "Luna in autunno".</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il manoscritto non esibisce indicazione cronologica; è databile in via congetturale al <origDate cert="low">1935</origDate>.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, stesura base del testo.</handNote>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia, minime correzioni al v. 2.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt-1">tb0, prima stesura</witness>
+               <witness xml:id="txt-2">T1, seconda stesura</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head>
+               <supplied resp="#LL">c. 1v</supplied>
+               <note type="physical">La poesia "Luna in autunno" è vergata nella c. 1v di AuIn21; nella c. 1r vi è il testo "Dodici maggio".</note>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <pb n="c. 1v"/>
+            <head rend="center">Luna in autunno</head>
+            <note type="metrical">La poesia si presenta suddivisa in 3 strofe di distici, con versi di varia misura.</note>
+            <lb/>
+            <lg n="1" type="stanza">
+               <lg type="couplet">
+                  <l n="1">▒▒▒<lb/></l>
+                  <l n="2">
+                     <app>
+                        <rdg wit="#txt-c">▒▒▒</rdg>
+                        <rdg wit="#txt-1">▒▒▒</rdg>
+                        <rdg wit="#txt-2">
+                           <del rend="overwritten" hand="#pen2">▒▒▒</del>
+                           <del rend="overwritten" hand="#pen2">▒▒▒</del>
+                           <add place="superimposed" type="substitution" hand="#pen2">▒▒▒</add>▒▒▒
+                        </rdg>
+                        <note type="critical">In una prima fase di scrittura l'inizio del v. 2 si presentava: "E le nuvole"; in una fase di rilettura e revisione del testo
+                           il poeta cassa la "E" a inizio di verso e sovrascrive la "L-" maiuscola sulla "l-" minuscola.</note>
+                     </app>
+                     ▒▒▒
+                     <app>
+                        <rdg wit="#txt-c">▒▒▒</rdg>
+                        <rdg wit="#txt-1">▒▒▒<unclear cert="unknown">▒▒▒</unclear>▒▒▒</rdg>
+                        <rdg wit="#txt-2">▒▒▒
+                           <del rend="overwritten" hand="#pen2"><unclear cert="unknown">▒▒▒</unclear></del>
+                           <add place="superimposed" type="substitution" hand="#pen2">▒▒▒</add>▒▒▒
+                        </rdg>
+                     </app>
+                     <note type="critical">In una prima redazione il verbo "avvicinarono" presentava al posto della seconda -i- una lettera non più legibile;
+                        la -i- viene sovrascritta a correzione di questa iniziale lettera.</note>
+                      ▒▒▒<lb/></l>
+               </lg>
+            </lg>
+            <lg n="2" type="stanza">
+               <lg type="couplet">
+                  <l n="3">▒▒▒<lb/></l>
+                  <l n="4">▒▒▒<lb/></l>
+               </lg>
+            </lg>
+            <lg n="3" type="stanza">
+               <lg type="couplet">
+                  <l n="5">▒▒▒<lb/></l>
+                  <l n="6">▒▒▒<lb/></l>
+               </lg>
+            </lg>
+         </div>
+      </body>
+   </text>
+</TEI>
