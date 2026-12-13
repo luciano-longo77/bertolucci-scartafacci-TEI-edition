@@ -27,22 +27,60 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
   inchiostro nero sono rese come tre mani locali (`#pen1`, `#pen2`, `#pen3`, tutte
   `medium="inchiostro-nero"`), con la gradazione descritta nelle `handNote`; `#pen3` reca le
   cassature a tratteggio ondulato della revisione finale.
+- **Completato il lotto 3** con gli autografi a testo singolo: AuIn13_1 «O anni lontani…»,
+  AuIn13_2 «Epigramma», AuIn14 «A Ninetta», AuIn15 «La gaggìa ingiallì»,
+  AuIn16 «Tentenna graziosamente il tuo capo», AuIn17 «Canovaccio», AuIn18_1 «Come al mattino»,
+  AuIn21_2 «Luna in autunno», AuIn28 «Il rosmarino profuma l’estate», AuIn29 «Al Ponte Dattaro»,
+  AuIn30 «Già l’uccellino del freddo», AuIn35 «Avevo dormito a lungo, senza sogni»,
+  AuIn37 «O verde e tetra primavera», AuIn38 «Fine stagione».
+- **Collazioni a più testimoni**, rese con un `msDesc` per ciascun autografo collazionato in
+  `sourceDesc`: AuIn21_1 «Dodici Maggio» (`ms-AuIn18`/`19`/`20`/`21`),
+  AuIn24 «Al pomeriggio radioso» (`ms-AuIn22`/`23`/`24`),
+  AuIn26 «Felici, rondini portate dal vento» (`ms-AuIn22`/`26`) e
+  AuIn32_2 «Monologo di Giovanna» (`ms-AuIn31` + `ms-AuIn32`).
+- **Manoscritti condivisi**, resi con un solo `msDesc` e più `msItem`: AuIn32_1 «Luna e nuvole»
+  (`ms-AuIn32`, due testi insieme a «Monologo di Giovanna») e AuIn33 «Primavera e morte»
+  (`ms-AuIn33`, la poesia e un appunto di lettera in francese sul verso).
+- **AuIn27** «Epicedio per il gatto di N.» — apparato con trasposizione
+  (`metamark`/`listTranspose`/`transpose`); i tre versi della stabilizzazione alternativa
+  (vv. 9-11) sono marcati `rend="riservato"` e oscurati nello specimen. Le `handNote`
+  distinguono l’inchiostro blu della stesura base (`#pen1`) dal nero degli interventi tardivi
+  (`#pen2`).
+- **AuIn34** «Con ritmo uguale, sempre le stesse parole» — apparato genetico a quattro testimoni,
+  con correzioni immediate (`#pen1`) e integrazioni tardive nell’interlinea (`#pen2`).
+- **AuIn32_1 / AuIn33** citano «Autunno» (AuIn9_4) e «Luna in autunno» (AuIn21_2) in una matrice
+  comparativa `rend="riservato"`, conservata nel master e oscurata nello specimen.
 
 ### Cambiato
 - **`build/verifica_specimen.py`** (R1) — come R2, non considera il contenuto delle `<note>`;
   una `<rdg>` di solo commento (il titolo assente di AuIn12) non è più segnalata come
   testo-edizione leggibile.
+- **`build/verifica_specimen.py`** (R2) — tra gli identificatori ammessi è incluso anche il
+  titolo di `titleStmt`, così un verso che coincide con il titolo-incipit non è più un falso
+  positivo.
 
 ### Corretto
 - **AuIn10_1** — il francesismo «lorette» è reso con `textLang mainLang="it" otherLangs="fr"`
   (nell'originale erano due `textLang`, non validi).
 - **AuIn12** — `@type` «substition» → «substitution»; `@wit` resi tutti `#`-prefissati (senza il
   cancelletto il puntatore non risolve al testimone); `@place` «above» → «supralinear».
+- **Refusi di dato chiusi nei nuovi file**: `idno` del `msDesc` riportato al numero d’autografo
+  corretto («Busta II, fascicolo 4,N»), là dove il modello commentato dell’originale recava un
+  numero errato; `@type` «substition» → «substitution» e `@place` «above» → «supralinear»
+  (AuIn34); `@type` «ovestrike» → «overstrike» (AuIn35); `note type="contexual"` → «context»
+  (AuIn33, 35, 37, 38); `fw/@place` «margin_right» → «margin-topright».
+- **AuIn27 / AuIn32** — le `handNote` sono state allineate all’uso descritto nelle note critiche,
+  invertito nelle dichiarazioni dell’originale (in AuIn27 `#pen1` = inchiostro blu della stesura
+  base e `#pen2` = nero tardivo; in AuIn32 entrambe inchiostro nero).
+- **AuIn35** — corretta la nota metrica, «quattro» → «tre» strofe di quartine (il testo ha 12 vv.).
 
 ### Rimosso
 - Artefatti del modello «Versioning Machine» nei file del lotto 3 (`facsimile`/`graphic`,
   `pb ed/facs`, `extent`/`distributor`/`pubPlace`, `projectDesc`/`refsDecl` vuoti). In **AuIn12**,
   inoltre, la nota `type="render"` (legenda del font).
+- Gli stessi artefatti VM negli autografi migrati nel resto della giornata (AuIn13-38), e la nota
+  `type="render"` in **AuIn34**. In **AuIn33**, una `<correction>` di `editorialDecl` ereditata da
+  un altro autografo, che descriveva un intervento `supplied`/`gap` assente in questo testo.
 
 ## 2026-12-12
 
