@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn32_2" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Monologo di Giovanna</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>I manoscritti AuIn32 e AuIn31 sono conservati presso l’Archivio di Stato di Parma, "Archivio della Letteratura-Archivio Bertolucci"
+                  nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>La poesia "Monologo di Giovanna" è testimoniata da due manoscritti AuIn31 e AuIn32.
+                  Quest'ultimo manoscritto è una variazione progressiva di AuIn31, Monologo, che è da considerare una prima redazione del testo, stando alla presenza di
+                  un minimo processo variantivo. </p>
+               <p>AuIn31 presenta al v. 14 e al v. 15 due correzioni da considerarsi come varianti immediate e sostitutive,
+                  coeve all’atto di scrittura del testo. Dalla comparazione dei due testi si rileva che le varianti di "Monologo di Giovanna"
+                  rispetto ad AuIn31 sono poche e di carattere aggiuntivo, come il secondo membro del v. 16 "e marroni come i fasc terriers",
+                  o di carattere narrativo come l’inversione dei membri al v. 12, o di carattere esplicativo-colloquiale come al v. 9,
+                  in cui "prima elementare" sostituisce la lezione precedente: "prima classe". In AuIn32 muta la caratterizzazione del personaggio amato,
+                  diciottenne e non più diciassettenne. </p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile datare la poesia A. Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn31">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,31</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn31</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 19x14,5, contiene il testo "Monologo". L’autografo è vergato con inchiostro nero ed è numerato con l’arabico 31.
+                     Il manoscritto non presenta una indicazione cronologica, esibisce, invece, in calce al centro la firma dell’autore. La poesia consta di vv. 17. </summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Monologo</title>
+                     <incipit>Il mio fidanzato è morto.</incipit>
+                     <explicit>E mi chiamasse per nome.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il titolo è corretto da "Camminando per una città" in "Monologo".</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>19</height>
+                              <width>14,5</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="17">
+                           <p>Testo scritto su una colonna di 17 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con un ductus poco disteso.
+                           L’autografo è vergato a inchiostro nero, con due correzioni immediate e sostitutive ai vv. 14 e 15.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>L'autografo non esibisce una indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn32">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,32</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn32</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 22x37, contiene i testi "Luna e nuvole" e "Monologo di Giovanna".
+                     L’autografo è vergato con inchiostro nero ed è numerato con l’arabico 32;
+                     il documento non presenta una indicazione cronologica. La poesia "Luna e nuvole" consta di vv. 6 e "Monologo di Giovanna" di vv. 18.
+                     Il manoscritto è in pulito, ed esibisce in calce al centro la firma dell’autore.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Luna e nuvole</title>
+                     <incipit>La luna posò la sua lucerna</incipit>
+                     <explicit>Addormentate, solitaria nel cielo.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>L’autografo è in pulito.</note>
+                  </msItem>
+                  <msItem n="II">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Monologo di Giovanna</title>
+                     <incipit>Il mio fidanzato è morto.</incipit>
+                     <explicit>E mi chiamasse per nome.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>L’autografo è in pulito.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>22</height>
+                              <width>37</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="6">
+                           <p>Testo scritto su una colonna di 6 versi ("Luna e nuvole") e di 18 versi ("Monologo di Giovanna").</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con un ductus poco disteso.
+                           L’autografo è vergato a inchiostro nero.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>L'autografo non esibisce una indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1").</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, stesura base.</handNote>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, correzioni immediate e sostitutive coeve all'atto di scrittura (AuIn31).</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®".</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt31-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt31-1">Tb0, prima stesura del testo</witness>
+               <witness xml:id="txt31-2">Tb1, seconda stesura del testo</witness>
+               <witness xml:id="txt32-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt32-1">Tb0, prima stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head rend="right">
+               <app>
+                  <rdg wit="#txt31-c #txt31-1 #txt31-2">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 31 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt32-c #txt32-1">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 32 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+               </app>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt31-c">▒▒▒</rdg>
+                  <rdg wit="#txt31-1">▒▒▒</rdg>
+                  <rdg wit="#txt31-2"><del rend="overstrike" hand="#pen2">▒▒▒</del>
+                     <add place="supralinear" type="substitution" hand="#pen2">▒▒▒</add></rdg>
+                  <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+               </app>
+               <lb/>
+            </head>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                     <note type="critical">Dalla scrittura di AuIn31 a quella di AuIn32 muta la caratterizzazione anagrafica del ragazzo amato.</note>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="5">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="6">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="7">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="8">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒
+                        <note type="critical">Il verso in AuIn32 presenta "prima elementare".</note></rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="9">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒ </rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒
+                        <note type="critical">Il verso in AuIn31 presenta "prima classe".</note></rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="10">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒ </rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="11">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒
+                        <note type="critical">Il verso in AuIn32 si presenta "Gli dice il padre".</note></rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="12">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒
+                        <note type="critical">Il verso in AuIn31 si presenta "Il padre gli dice".</note></rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="13">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="14">
+                  <app>
+                     <rdg wit="#txt31-c">▒▒▒</rdg>
+                     <rdg wit="#txt31-1">▒▒▒</rdg>
+                     <rdg wit="#txt31-2"><del rend="overstrike" hand="#pen2">▒▒▒</del><add place="inline" type="substitution" hand="#pen2">▒▒▒</add>
+                        ▒▒▒
+                        <note type="critical">La correzione di "con i" in "i" è da considerare una variante immediata e sostitutiva.</note></rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="15">
+                  <app>
+                     <rdg wit="#txt31-c">▒▒▒
+                        <note type="critical">Il secondo membro del v. 16 di AuIn32 esbisce una aggiunta innovativa: "e marroni come i fasc terriers".</note></rdg>
+                     <rdg wit="#txt31-1">▒▒▒</rdg>
+                     <rdg wit="#txt31-2">▒▒▒ <del rend="overstrike" hand="#pen2">▒▒▒</del> <add place="inline" type="substitution" hand="#pen2">▒▒▒</add>
+                        <note type="critical">La correzione di "dolci" in "miti" è da considerare una variante immediata e sostitutiva.</note></rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="16">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒
+                        <note type="critical">Il secondo membro del v. 16 "e marroni come i fasc terriers" è una aggiunta innovativa rispetto all'autografo 31.</note></rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="17">
+                  <app>
+                     <rdg wit="#txt31-c #txt31-1 #txt31-2">▒▒▒</rdg>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="18">
+                  <app>
+                     <rdg wit="#txt32-c #txt32-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+            </lg>
+            <signed>
+               <app>
+                  <rdg wit="#txt31-c #txt31-1 #txt31-2 #txt32-c">▒▒▒</rdg>
+                  <rdg wit="#txt32-1"><hi rend="underline">▒▒▒</hi></rdg>
+               </app>
+            </signed>
+         </div>
+      </body>
+   </text>
+</TEI>
