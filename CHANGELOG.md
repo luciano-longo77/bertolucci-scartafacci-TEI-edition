@@ -13,6 +13,37 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-13
+
+### Aggiunto
+- **Lotto 3 migrato**: l'autografo AuIn10, che raccoglie due testi sotto un `msDesc` condiviso
+  (`ms-AuIn10`) — AuIn10_1 «Riflessioni su una cartolina illustrata» e AuIn10_2 «Notte» —,
+  AuIn11 «Questo è il caro autunno…» e AuIn12 «Umana vite».
+- **AuIn10_2** — i tre versi di «Autunno» (AuIn9_4) citati nella nota critica sono marcati
+  `rend="riservato"` e oscurati nello specimen. «Notte» corrisponde ad Au10(2), il testo citato
+  in AuIn9_5.
+- **AuIn12** — apparato genetico a cinque testimoni (`tb0`, `T1`, `T2`, `T3`, `Tc`): i 20 versi
+  originari sono ridotti a 11 per sottrazione in tre campagne correttorie. Le tre cromie di
+  inchiostro nero sono rese come tre mani locali (`#pen1`, `#pen2`, `#pen3`, tutte
+  `medium="inchiostro-nero"`), con la gradazione descritta nelle `handNote`; `#pen3` reca le
+  cassature a tratteggio ondulato della revisione finale.
+
+### Cambiato
+- **`build/verifica_specimen.py`** (R1) — come R2, non considera il contenuto delle `<note>`;
+  una `<rdg>` di solo commento (il titolo assente di AuIn12) non è più segnalata come
+  testo-edizione leggibile.
+
+### Corretto
+- **AuIn10_1** — il francesismo «lorette» è reso con `textLang mainLang="it" otherLangs="fr"`
+  (nell'originale erano due `textLang`, non validi).
+- **AuIn12** — `@type` «substition» → «substitution»; `@wit` resi tutti `#`-prefissati (senza il
+  cancelletto il puntatore non risolve al testimone); `@place` «above» → «supralinear».
+
+### Rimosso
+- Artefatti del modello «Versioning Machine» nei file del lotto 3 (`facsimile`/`graphic`,
+  `pb ed/facs`, `extent`/`distributor`/`pubPlace`, `projectDesc`/`refsDecl` vuoti). In **AuIn12**,
+  inoltre, la nota `type="render"` (legenda del font).
+
 ## 2026-12-12
 
 ### Aggiunto
