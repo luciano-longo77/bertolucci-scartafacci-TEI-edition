@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn11" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Questo è il caro autunno…</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>Il manoscritto (AuIn11) è conservato presso l’Archivio di Stato di Parma,
+               "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+               «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4. </p>
+               <p>Un numero cospicuo di autografi inediti sono collocabili tra il 1930 e il 1937;
+                  il manoscritto AuIn11 è datato 1934 così come i manoscritti AuIn8, AuIn9 e AuIn12.
+                  Gli altri manoscritti che presentano una specifica data sono:
+                  AuIn1 e AuIn13 datati 1930; AuIn2, AuIn3 e AuIn4, 1931;
+                  AuIn5 e AuIn6, 1932; AuIn7, 1933; AuIn8, AuIn9, AuIn11 e AuIn12, 1934;
+                  AuIn9, AuIn13, AuIn14, AuIn16, AuIn17 e AuIn18, 1935; AuIn22 e AuIn23, 1936; AuIn27, 1937.
+               </p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile inserire "Questo è il caro autunno…",
+               Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn11">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,11</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn11</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 27,5x23, contiene il testo di "Questo è il caro autunno…".
+                     Il manoscritto, datato settembre 1934, è vergato con inchiostro nero ed è numerato con l’arabico 11.
+                     La poesia consta di vv. 15. Il manoscritto è in pulito.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Questo è il caro autunno…</title>
+                     <incipit>Questo è il caro autunno.</incipit>
+                     <explicit>Fitti e dolci come grappoli d’uva.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support>
+                           <p><material>foglio di carta libero
+                              <date>settembre 1934</date>
+                           </material></p>
+                        </support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>27,5</height>
+                              <width>23</width>
+                           </dimensions>
+                        </extent>
+                        <condition>
+                           <p>L'autografo risulta danneggiato nel lembo inferiore.</p>
+                        </condition>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="15">
+                           <p>Testo scritto su una colonna di 15 versi</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con tratti chiari.
+                           L’autografo è vergato con inchiostro nero.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il testo è datato al <origDate cert="high">settembre 1934</origDate>.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2015</date>.</change>
+         <change>Il file è stato creato nel <date>Marzo del 2015</date> da <name> Luciano Longo.</name>
+            con il software "XML-Copy Editor®" e successivamente trattato con "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nell'
+            <list>
+               <item>Aprile del 2015, la successiva nel</item>
+               <item>Maggio del 2015 poi nel</item>
+               <item>Giugno del 2015 poi nel</item>
+               <item>Luglio del 2015 poi nel</item>
+               <item>Agosto del 2015 poi nel</item>
+               <item>Settembre del 2015 poi nel</item>
+               <item>Giugno del 2016 poi nel</item>
+               <item>Luglio del 2016 poi nell'</item>
+               <item>Ottobre del 2016 e infine nel</item>
+               <item>Novembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt-1">tb0, prima stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <pb n="c. 1r"/>
+         <div>
+            <head>
+               <fw type="sig" place="margin-topright">11
+                  <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 11 redatto dal curatore dell'Archivio.</note>
+               </fw>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">Questo è il caro autunno…</head>
+            <note type="metrical">La poesia si presenta in una unica strofa di 15 versi. </note>
+            <lb/>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">▒▒▒<lb/></l>
+               <l n="5">▒▒▒<lb/></l>
+               <l n="6">▒▒▒<lb/></l>
+               <l n="7">▒▒▒<lb/></l>
+               <l n="8">▒▒▒<lb/></l>
+               <l n="9">▒▒▒<lb/></l>
+               <l n="10">▒▒▒<lb/></l>
+               <l n="11">▒▒▒<lb/></l>
+               <l n="12">▒▒▒<lb/></l>
+               <l n="13">▒▒▒<lb/></l>
+               <l n="14">▒▒▒<lb/></l>
+               <l n="15">▒▒▒<lb/></l>
+            </lg>
+            <ab>
+               <app>
+                  <rdg wit="#txt-1"><hi rend="underline">▒▒▒</hi></rdg>
+                  <rdg wit="#txt-c">▒▒▒</rdg>
+               </app>
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>
