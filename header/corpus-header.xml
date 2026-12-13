@@ -70,6 +70,14 @@
   </profileDesc>
 
   <revisionDesc>
+    <change when="2026-12-13" who="#LL">Migrato il lotto 3: l'autografo AuIn10, che raccoglie
+      «Riflessioni su una cartolina illustrata» (AuIn10_1) e «Notte» (AuIn10_2) sotto un unico
+      msDesc condiviso, AuIn11 «Questo è il caro autunno…» e AuIn12 «Umana vite». In AuIn12
+      l'apparato genetico a cinque testimoni (vv. 20 ridotti a 11 per sottrazione) distingue tre
+      campagne a inchiostro nero come tre mani locali, poiché l'invariante @medium non si
+      moltiplica per una sola occorrenza. Raffinato build/verifica_specimen.py, dove R1, come già
+      R2, non considera il contenuto delle note, così una lettura di solo commento non viene
+      scambiata per testo-edizione leggibile.</change>
     <change when="2026-12-12" who="#LL">Migrato il lotto 2, ossia AuIn6 «Novembre», AuIn7
       «Arrivammo a fresche acque correnti», AuIn8 «Rovaio» e l'autografo AuIn9, che raccoglie
       più testi sotto un unico msDesc condiviso «ms-AuIn9» (AuIn9_2 «Vento invernale», AuIn9_3
