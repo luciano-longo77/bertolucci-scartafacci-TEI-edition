@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn16" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Tentenna graziosamente il tuo capo</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>Il manoscritto (AuIn16) è conservato presso l’Archivio di Stato di Parma,
+                  "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+                  «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.
+                  Il manoscritto esibisce il testo "Tentenna graziosamente il tuo capo". Il documento è redatto su entrambi i lati;
+                  nel recto esibisce il testo "Petit poéme en prose"
+                  preceduto da alcuni versi cassati ad inchiostro
+                  La poesia consta di vv. 5.
+                  l'autografo è in pulito.</p>
+               <p>AuIn46: foglio di carta libero di cm 15x28, contiene il testo "O anni lontani m’assale".
+                  L’autografo, datato 9 gennaio ma senza l’indicazione dell’anno, è vergato con
+                  inchiostro nero ed è numerato con l’arabico 46.
+                  La poesia "O anni lontani m’assale" consta di vv. 6.
+                  AuIn46 contiene anche tre appunti per poesie:
+                  "La primavera era verde e tetra, e i suoi"; "Tentenna graziosamente il tuo capo" e "Pietrino quando si fa un paltò".
+                  Il manoscritto è in pulito.</p>
+               <p>AuLuCa4: autografo conservato nella busta II- fascicolo 9 «LA LUCERTOLA DI CASAROLA. Varianti» presso l’Archivio di Stato di Parma.
+                  Porzione di foglio di carta di quaderno a righe di cm 15x10, contiene il testo "Ricordo a Milano, di carnevale, una famiglia".
+                  L’autografo, datato 1934, è vergato con inchiostro nero ed è numerato con l’arabico 4.</p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui viene datata la poesia A. Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn16">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,16</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn16</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Porzione di foglio di carta di quaderno a righe di cm 15x10, contiene il testo
+                     "Tentenna graziosamente il tuo capo" (c. 1v); la c. 1r è occupata dal testo "Ricordo a Milano, di carnevale, una famiglia".
+                     Il manoscritto, datato 29 luglio 1935, è vergato con inchiostro nero ed è numerato con l’arabico 16.
+                     La poesia consta di vv. 8. Il manoscritto è in pulito.</summary>
+                  <msItem n="I">
+                     <locus>c. 1v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Tentenna graziosamente il tuo capo</title>
+                     <incipit>Tentenna graziosamente il tuo capo</incipit>
+                     <explicit>Una sorgiva</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il testo è conservato, oltre che in AuIn16 (in fotocopia), anche nella sezione «La Lucertola di Casarola. Varianti»,
+                        Busta II, fascicolo 9 (AuLuCa4_2, testo inedito).</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support>
+                           <p><material>porzione di foglio di carta di quaderno a righe
+                              <date>1935</date>
+                           </material></p>
+                        </support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>15</height>
+                              <width>10</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="8">
+                           <p>Testo scritto su una colonna di 8 versi (c. 1v)</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>L’autografo è vergato con inchiostro nero ed è in pulito.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il testo reca la data <origDate cert="high">29 luglio 1935</origDate>.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Marzo del 2016</date> da <name> Luciano Longo.</name>
+            con il software "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Giugno del 2016 poi nel</item>
+               <item>Luglio del 2016  poi nell'</item>
+               <item>Ottobre del 2016 e infine nell'</item>
+               <item>Novembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt-1">tb0, prima stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head>
+               <supplied resp="#LL">c. 1v</supplied>
+               <note type="physical">la c. 1r è occupata dal componimento "Ricordo a Milano, di carnevale, una famiglia", datato 1934,
+                  edito poi nella raccolta "La Lucertola di Casarola", 1997
+                  (Ia ed. GARZANTI, MILANO) con il titolo "Petite poème en prose"</note>
+               <note type="critical">Il manoscritto è conservato, oltre che nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra»,
+                  Busta II, fascicolo 4 (in fotocopia), anche nella sez. «La Lucertola di Casarola. Varianti»,
+                  Busta II, fascicolo 9 (AuLuCa4_2, testo inedito).</note>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <pb n="c. 1v"/>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt-c">▒▒▒</rdg>
+                  <rdg wit="#txt-1"/>
+               </app>
+            </head>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">▒▒▒
+                  <note type="critical">I vv. 1-4 sono presenti anche nella poesia "La gaggìa ingiallì" (AuIn15) Str. III, vv. 29-32 e nell'autografo
+                     AuIn46; in questi testi l'unica differenza è al v. 4:
+                     <l n="4" rend="riservato">▒▒▒</l>
+                  </note>
+                  <lb/></l>
+               <l n="5">▒▒▒<lb/></l>
+               <l n="6">▒▒▒<lb/></l>
+               <l n="7">▒▒▒<lb/></l>
+               <l n="8">▒▒▒<lb/></l>
+            </lg>
+            <ab>
+               <date>29 luglio 1935</date>
+            </ab>
+            <note type="critical">Attestazione di riuso dei versi della poesia "Tentenna graziosamente il tuo capo".</note>
+            <note type="critical">Attestazione di riuso dei versi "Tentenna graziosamente il tuo capo".</note>
+         </div>
+      </body>
+   </text>
+</TEI>

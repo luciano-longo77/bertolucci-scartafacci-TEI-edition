@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn17" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Canovaccio</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>Il manoscritto AuIn17 è conservato presso l’Archivio di Stato di Parma presso l’Archivio di Stato di Parma,
+                  "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+                  «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.
+                  L'autografo esibisce il testo "Canovaccio".
+                  Il manoscritto presenta minime correzioni a matita: al v. 2 "Cominciò", che in una prima stesura era "Comincia"; al v. 8 in cui "torbido",
+                  si presentava come "torrido" e al v. 16 con il passaggio dal presente "vide" al passato remoto "vidi".
+                  I tre interventi sono da considerarsi come tardivi e integrativi, avvenuti dopo una prima stabilizzazione del testo. </p>
+               <p>Un numero cospicuo di manoscritti riportano una indicazione cronologica precisa. L'autografo AuIn17 è datato 1935 insieme ai manoscritti
+                  AuIn9, AuIn13(1), AuIn14, AuIn16, e AuIn18. </p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui viene datata la poesia A. Bertolucci ha già pubblicato la prima raccolte di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+            <note type="context" anchored="true">La raccolta edita nel 1934, "Fuochi in Novembre" (Minardi, Parma, 1934),
+               in parte non presenta più il crepuscolarismo epigonale di "Sirio" (Minardi, Parma, 1929);
+               il testo qui edito vive ancora di questa atmosfera.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn17">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,17</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn17</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio libero di carta di cm 22x30, contiene la poesia "Canovaccio" (c. 1r-v).
+                     Il manoscritto, datato 10 agosto 1935, è vergato a matita ed è numerato con l’arabico 17. La poesia consta di vv. 30.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r-v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Canovaccio</title>
+                     <incipit>Amore uccidi l’adolescenza in me,</incipit>
+                     <explicit>Grigia fra le grigia polvere di una strada</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>L’autografo presenta minime correzioni a matita, interpretabili come interventi tardivi e integrativi
+                        a una prima stabilizzazione del testo.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support>
+                           <p><material>foglio libero di carta
+                              <date>1935</date>
+                           </material></p>
+                        </support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>22</height>
+                              <width>30</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="30">
+                           <p>Testo scritto su una colonna di 30 versi in due carte (c. 1r-v)</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con un ductus disteso.
+                           L’autografo è vergato a matita, con minime correzioni successive.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il testo reca la data <origDate cert="high">10 agosto 1935</origDate> (Forte dei Marmi).</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia; interventi correttivi tardivi.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Novembre del 2016</date> da <name> Luciano Longo.</name>
+            con il software "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Novembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt-1">tb0, prima stesura</witness>
+               <witness xml:id="txt-2">T1, seconda stesura</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head>
+               <fw type="sig" place="margin-topright">17
+                  <note type="physical">La poesia "Canovaccio" è vergata nella c. 1r e nella c. 1v di AuIn17.</note>
+               </fw>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <pb n="c. 1r"/>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt-c">▒▒▒</rdg>
+                  <rdg wit="#txt-1">▒▒▒</rdg>
+                  <rdg wit="#txt-2">
+                     <retrace><hi rend="underline">▒▒▒</hi></retrace>
+                  </rdg>
+                  <note type="critical">Il titolo risulta rivergato a matita e sottolineato.</note>
+               </app>
+            </head>
+            <lb/>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒ <app>
+                     <rdg wit="#txt-c">▒▒▒</rdg>
+                     <rdg wit="#txt-1">▒▒▒</rdg>
+                     <rdg wit="#txt-2">▒▒▒<add place="inline" type="substitution" hand="#pen2">▒▒▒</add></rdg>
+                     <note type="critical">La redazione stabilizzata riporta "cominciò", con -ò corretta su -a.
+                        L'intervento è da considerarsi tardivo e integrativo, avvenuto dopo una prima stabilizzazione del testo (#txt-1).</note>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">▒▒▒<lb/></l>
+               <l n="5">▒▒▒<lb/></l>
+               <l n="6">▒▒▒<lb/></l>
+               <l n="7">▒▒▒<lb/></l>
+               <l n="8">▒▒▒ <app>
+                     <rdg wit="#txt-c">▒▒▒</rdg>
+                     <rdg wit="#txt-1">▒▒▒</rdg>
+                     <rdg wit="#txt-2">▒▒▒<add place="inline" type="substitution" hand="#pen2">▒▒▒</add>▒▒▒</rdg>
+                     <note type="critical">La redazione stabilizzata riporta "torbido", con -b- corretta su -r-.
+                        L'intervento è da considerarsi tardivo e integrativo, avvenuto dopo una prima stabilizzazione del testo (#txt-1).</note>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="9">▒▒▒<lb/></l>
+               <l n="10">▒▒▒<lb/></l>
+               <l n="11">▒▒▒<lb/></l>
+               <l n="12">▒▒▒<lb/></l>
+               <l n="13">▒▒▒<lb/></l>
+               <l n="14">▒▒▒<lb/></l>
+               <l n="15">▒▒▒<lb/></l>
+               <l n="16">▒▒▒ <app>
+                     <rdg wit="#txt-c">▒▒▒</rdg>
+                     <rdg wit="#txt-1">▒▒▒</rdg>
+                     <rdg wit="#txt-2">▒▒▒<add place="inline" type="substitution" hand="#pen2">▒▒▒</add></rdg>
+                     <note type="critical">La redazione stabilizzata riporta "vide", con -i corretta su -e .
+                        L'intervento è da considerarsi tardivo e integrativo, avvenuto dopo una prima stabilizzazione del testo (#txt-1).</note>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="17">▒▒▒<lb/></l>
+               <l n="18">▒▒▒<lb/></l>
+               <l n="19">▒▒▒<lb/></l>
+               <l n="20">▒▒▒<lb/></l>
+               <l n="21">▒▒▒<lb/></l>
+               <l n="22">▒▒▒<lb/></l>
+               <l n="23">▒▒▒<lb/></l>
+               <l n="24">▒▒▒<lb/></l>
+               <l n="25">▒▒▒<lb/></l>
+               <l n="26">▒▒▒<lb/></l>
+               <l n="27">▒▒▒<lb/></l>
+               <l n="28">▒▒▒ <app>
+                     <rdg wit="#txt-c">▒▒▒</rdg>
+                     <rdg wit="#txt-1">▒▒▒</rdg>
+                     <rdg wit="#txt-2">▒▒▒<del rend="overstrike" hand="#pen2">▒▒▒</del>▒▒▒</rdg>
+                     <note type="critical">La redazione stabilizzata riporta "in me", senza i tre punti sospensivi cassati durante la revisione del testo.</note>
+                  </app>
+                  <lb/>
+               </l>
+               <pb n="c. 1v"/>
+               <note type="critical">Gli ultimi due versi vengono redatti nel verso della carta, in cui non vi è indicazione numerica.
+                  L'indicazione geografica e cronologica è posta nel retro dell'autografo.</note>
+               <l n="29">▒▒▒<lb/></l>
+               <l n="30">▒▒▒<lb/></l>
+            </lg>
+            <ab>
+               <date>Forte dei Marmi 10 Agosto 1935</date>
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>
