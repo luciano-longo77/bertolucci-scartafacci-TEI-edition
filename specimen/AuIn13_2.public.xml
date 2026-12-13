@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn13_2" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Epigramma</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>Il manoscritto (AuIn13) è conservato presso l’Archivio di Stato di Parma, "Archivio della Letteratura-Archivio Bertolucci"
+                  nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>L’autografo che contiene il testo di "Epigramma" è vergato a matita ed è in pulito tranne delle minime correzioni.
+                  La poesia consta di vv. 8. Il <hi rend="italic">ductus</hi> evidenzia la natura occasionale del testo. </p>
+               <p>Il manoscritto n. 13 riporta nel <hi rend="italic">recto</hi> la poesia "O anni lontani...", mentre nel <hi rend="italic">verso</hi>
+                  "Epigramma" con l'indicazione cronologica "19-03-1930".
+                  AuIn13 esibisce nel <hi rend="italic">recto</hi> della carta l’indicazione 9-10 gennaio 1935; considerando la natura scrittoria del testo di AuIn13(2) (c. 1v)
+                  è ragionevole pensare che dopo aver steso il testo poetico di "Epigramma", Bertolucci riutilizzi la carta per scrivere il testo di "O anni lontani…"
+               </p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui viene datata la poesia A. Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn13">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,13</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn13</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 26x20, contiene nella c. 1r il testo "O anni lontani…" e nella c. 1v "Epigramma".
+                     Il manoscritto è datato "9-10 gennaio 1935" nella c. 1r, invece nella c. 1v riporta la datazione "19-03-1930".
+                     L’autografo è vergato con inchiostro nero e presenta nella c. 1r la numerazione arabica 13. La poesia "O anni lontani…" consta di vv. 13 e
+                     "Epigramma" di vv. 8.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>O anni lontani…</title>
+                     <incipit>O anni lontani, m’assale</incipit>
+                     <explicit>non smetti il tuo lamento.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento orginariamente risultava di vv. 19.</note>
+                  </msItem>
+                  <msItem n="II">
+                     <locus>c. 1v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Epigramma</title>
+                     <incipit>Come potrei preferire</incipit>
+                     <explicit>Entrare da Pagani e mangiare</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support>
+                           <p><material>foglio di carta libero</material></p>
+                        </support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>26</height>
+                              <width>20</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1">
+                           <p>Testo vergato su una colonna: vv. 13 per "O anni lontani…" (c. 1r), vv. 8 per "Epigramma" (c. 1v).</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con un ductus poco disteso.
+                           "Epigramma" è vergato a matita ed è in pulito tranne minime correzioni.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>"O anni lontani…" (c. 1r) reca la data <origDate cert="high">9-10 gennaio 1935</origDate>;
+                        "Epigramma" (c. 1v) reca la data cassata <origDate cert="medium">19-03-1930</origDate>.
+                        La carta sembra riutilizzata: steso prima "Epigramma" (1930), vi è poi vergato "O anni lontani…" (1935).</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia, prima stesura del testo.</handNote>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia, interventi correttivi.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Novembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®"</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Novembre del 2016 poi nel</item>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt-1">tb0 prima stesura del testo</witness>
+               <witness xml:id="txt-2">Tb0 interv. correttivi su tb0</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head>
+               <supplied resp="#LL">c. 1v
+                  <note type="physical">L'autografo nella c. 1r presenta la numerazione 13; assente nel <hi rend="italic">verso</hi> della carta.</note>
+               </supplied>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <pb n="c. 1v"/>
+            <head><hi rend="underline">Epigramma</hi><lb/></head>
+            <lg type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒ <app>
+                     <rdg wit="#txt-c">▒▒▒</rdg>
+                     <rdg wit="#txt-1">▒▒▒</rdg>
+                     <rdg wit="#txt-2">
+                        <del rend="overstrike" hand="#pen1">▒▒▒</del>
+                        <add place="superscript" type="substitution" hand="#pen1">▒▒▒</add></rdg>
+                  </app>▒▒▒
+                  <note type="critical">In "notte" Bertolucci sovr. su "N-" maiuscola la "n-" minuscola.</note>
+                  <app>
+                     <rdg wit="#txt-c #txt-2">▒▒▒</rdg>
+                     <rdg wit="#txt-1">
+                        <del rend="overstrike" hand="#pen1">▒▒▒</del>
+                        <add place="superscript" type="substitution" hand="#pen1" instant="true">▒▒▒</add>
+                     </rdg>
+                  </app>▒▒▒
+                  <note type="critical">Bertolucci inizia a scrivere "Pag(ani)" ma con una correzione immediata
+                     sovrascrive su "Pag" la "N" di "Ninetta".</note>
+                  ▒▒▒<lb/>
+               </l>
+               <l n="4">▒▒▒ <app>
+                     <rdg wit="#txt-c">
+                        <choice>
+                           <sic>▒▒▒</sic>
+                           <corr resp="#LL">▒▒▒</corr>
+                        </choice>
+                     </rdg>
+                     <rdg wit="#txt-1 #txt-2">▒▒▒</rdg>
+                  </app>
+                  <note type="critical">Il manoscritto riporta "e chiusi"; viene corretto in "è chiuso".</note>
+                  <lb/>
+               </l>
+               <l n="5">▒▒▒<lb/></l>
+               <l n="6">▒▒▒<lb/></l>
+               <l n="7">▒▒▒<lb/></l>
+               <l n="8">▒▒▒<lb/></l>
+            </lg>
+            <ab>
+               <app>
+                  <rdg wit="#txt-c"><hi rend="underline">▒▒▒</hi></rdg>
+                  <rdg wit="#txt-1 #txt-2">
+                     <date><hi rend="underline">▒▒▒ <del rend="overstrike" hand="#pen2">▒▒▒<retrace>▒▒▒</retrace>▒▒▒</del></hi></date></rdg>
+               </app>
+               <note type="critical">Il manoscritto riporta l'indicazione cronologica, "19-3-1930", cassata.</note>
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>
