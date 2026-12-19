@@ -13,6 +13,38 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-19
+
+### Aggiunto
+- **Lotto migrato**: AuIn39 «Per tutto un pomeriggio», AuIn40 «Primi appunti per il figliol
+  prodigo» (con il titolo riscritto: `del` «Il figliuol prodigo» / `add` «Primi appunti…», `#pen2`)
+  e AuIn45 «Alla mia giovinezza» (testo in pulito).
+- **Collazioni a più testimoni** (un `msDesc` per autografo in `sourceDesc`):
+  AuIn42 «La tua dolce pazienza si animava» (`ms-AuIn41` + `ms-AuIn42`), con le lacune materiali
+  dell’autografo 41 rese con `<gap reason="punched">`, e AuIn44 «Come lucciola allor ch’estate volge»
+  (`ms-AuIn43` + `ms-AuIn44`), con le varianti adiafore a latere di AuIn43 codificate come
+  `<add type="alternation">` collegate da `<alt>`.
+
+### Corretto
+- **Refusi di dato chiusi nei nuovi file**: `idno` del `msDesc` riportato al numero d’autografo
+  corretto («Busta II, fascicolo 4,N»), là dove il modello commentato dell’originale recava un
+  numero errato; `@type` «substition» → «substitution» (AuIn40, AuIn44); `@place` «above» →
+  «supralinear» (AuIn40, AuIn44); `note type="contexual"` → «context» (AuIn39, AuIn45);
+  `fw/@place` «margin_right» → «margin-topright».
+- **AuIn44** — riparati i puntatori che non risolvevano: `hand="black_ink_1"` → `#pen1`,
+  `@wit="#txt4-1"` → `#txt43-1`, aggiunto il `#` mancante a più `@wit` del gruppo txt44, e
+  normalizzato `@place` con underscore (`margin_left`/`margin_right` → `margin-left`/`margin-right`,
+  `inline_margin` → `inline`). Rimosso `<author>` dal `titleStmt` (il solo file che lo recava).
+- **AuIn39** — corretto il verso doppiato «Per tutto un **un** pomeriggio» → «Per tutto un
+  pomeriggio» (coerente con incipit e titolo).
+
+### Rimosso
+- Artefatti del modello «Versioning Machine» nei cinque file (`facsimile`/`graphic`, `pb ed/facs`,
+  `extent`/`distributor`/`pubPlace`, `projectDesc`/`refsDecl` vuoti) e la nota `type="render"`
+  (AuIn42, AuIn44). In **AuIn39**, una `<correction>` di `editorialDecl` ereditata da un altro
+  autografo (descriveva un intervento `supplied`/`gap` assente in questo testo) e un `msItem`
+  «francese» con incipit ed explicit copiati da AuIn33: AuIn39 è un solo testo di 3 versi.
+
 ## 2026-12-13
 
 ### Aggiunto
