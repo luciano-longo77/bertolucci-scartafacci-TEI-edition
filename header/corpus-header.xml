@@ -70,6 +70,20 @@
   </profileDesc>
 
   <revisionDesc>
+        <change when="2026-12-19" who="#LL">Migrati AuIn39 «Per tutto un pomeriggio», AuIn40 «Primi
+      appunti per il figliol prodigo» (titolo riscritto, cassatura e aggiunta sopralineare) e AuIn45
+      «Alla mia giovinezza», oltre a due collazioni rese con un msDesc per ciascun autografo
+      collazionato: AuIn42 «La tua dolce pazienza si animava» (ms-AuIn41 con ms-AuIn42), dove le
+      lacune materiali dell’autografo 41 sono codificate con gap, e AuIn44 «Come lucciola allor
+      ch’estate volge» (ms-AuIn43 con ms-AuIn44), dove le varianti adiafore a latere di AuIn43 sono
+      rese con add di tipo alternation collegate da alt. In AuIn44 sono stati riparati i puntatori
+      dell’originale che non risolvevano (hand "black_ink_1" ricondotto a #pen1, @wit "#txt4-1"
+      a #txt43-1, aggiunto il cancelletto mancante a più @wit, e @place con underscore normalizzato
+      a margin-left/margin-right e inline), ed è stato tolto l’author dal titleStmt. Chiusi i refusi
+      di dato dei nuovi file (idno del msDesc al numero d’autografo corretto; «substition» →
+      «substitution», «above» → «supralinear», «contexual» → «context»; in AuIn39 il verso doppiato
+      «un un» ridotto a «un»), e rimossi gli artefatti del modello «Versioning Machine» insieme a
+      una correction di editorialDecl e a un msItem ereditati da altri autografi in AuIn39.</change>
     <change when="2026-12-13" who="#LL">Completato il lotto 3 con i restanti autografi a testo
       singolo (AuIn13_1 «O anni lontani…», AuIn13_2 «Epigramma», AuIn14 «A Ninetta», AuIn15 «La
       gaggìa ingiallì», AuIn16 «Tentenna graziosamente il tuo capo», AuIn17 «Canovaccio», AuIn18_1
