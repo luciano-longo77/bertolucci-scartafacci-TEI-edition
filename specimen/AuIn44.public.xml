@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn44" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Come lucciola allor ch’estate volge</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>I manoscritti AuIn43 e AuIn44 sono conservati presso l’Archivio di Stato di Parma, "Archivio della Letteratura-Archivio Bertolucci"
+                  nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>In AuIn43 si rintraccia un intervento di tipo correttivo e uno di tipo integrativo; correttivo come la cassatura al v. 7 di "pino" dopo "curvo";
+                  integrativo o aggiuntivo come l’inserimento a latere del manoscritto di possibili sostituzioni (varianti adiafore).
+                  I casi di variante adiafora sono presenti al v. 8, in cui Bertolucci isola nel margine destro il lemma "declina" e sottolinea nel corpo del testo "rovina";
+                  al v. 9, con l’aggiunta a latere di "allor consoli" come variante alternativa di "ci consoli allora";
+                  al v. 10 "tremante" come lemma sostitutivo di "trepida", parola inserita nel corpo del testo e sottolineata. </p>
+               <p>L’autografo AuIn44 non esibisce elementi correttori; il solo v. 9 presenta l'aggiunta di "Una" nel rigo di scrittura.
+                  L'intervento integrativo è da considerarsi tardivo (T1), successivo alla redazione del testo (tb0).
+                  AuIn44 può considerarsi la redazione conclusiva, o comunque successiva, di AuIn43, autografo che presenta una variante di "Come lucciola allor ch’estate volge".
+                  Dalla comparazione dei due manoscritti si rilevano le seguenti variazioni: al v. 7 AuIn44 esibisce "Così" ad apertura di verso;
+                  al v. 8 AuIn44 muta aspetto in "Giro degli anni a sua fine declina", rispetto a "Giro degli anni torrido declina" di AuIn43;
+                  al v. 10 di AuIn44 Bertolucci recupera la prima lezione cassata con correzione immediata di AuIn43, ovvero ripresenta "quale" in luogo di "qual è".
+               </p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile datare la poesia A. Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn43">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,43</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn43</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta di quaderno a righe di cm 16,5x12, contiene il testo "Come lucciola allor ch’estate volge".
+                     L’autografo, danneggiato nel lembo superiore e con macchie di umidità,
+                     è vergato con inchiostro nero ed è numerato con l’arabico 43;
+                     esso non presenta indicazione cronologica. La poesia consta di vv. 12.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>Come lucciola allor ch’estate volge</incipit>
+                     <explicit>Su te, lucciola morente.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento è senza titolo; esibisce varianti adiafore a latere ai vv. 8-10.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta di quaderno</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>16,5</height>
+                              <width>12</width>
+                           </dimensions>
+                        </extent>
+                        <condition>
+                           <p>L’autografo è danneggiato nel lembo superiore e presenta macchie di umidità.</p>
+                        </condition>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="12">
+                           <p>Testo scritto su una colonna di 12 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con tratti chiari e piccoli.
+                           L’autografo è vergato a inchiostro nero, con interventi correttivi e varianti adiafore a latere.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>L'autografo non presenta indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn44">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,44</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn44</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta di quaderno di cm 21x30, contiene il testo "Come lucciola allor ch’estate volge".
+                     L’autografo è vergato con inchiostro nero ed è numerato con l’arabico 44; esso non presenta indicazione cronologica.
+                     Il manoscritto è in pulito. La poesia consta di vv. 12.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>Come lucciola allor ch’estate volge</incipit>
+                     <explicit>Su te, lucciola morente.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento è senza titolo; redazione conclusiva, con la sola aggiunta di "Una" al v. 9.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta di quaderno</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>21</height>
+                              <width>30</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="12">
+                           <p>Testo scritto su una colonna di 12 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con tratti chiari e piccoli.
+                           L’autografo è vergato a inchiostro nero; il manoscritto è in pulito.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>L'autografo non presenta indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero; interventi correttivi immediati e varianti adiafore inserite a latere.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2015-2016</date>.</change>
+         <change>Il file è stato creato nel <date>Marzo del 2016</date> da <name> Luciano Longo.</name>
+            con il software "Oxygen-XML Editor®".</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nell'
+            <list>
+               <item>Aprile del 2016, la successiva nel</item>
+               <item>Maggio del 2016 poi nel</item>
+               <item>Giugno del 2016 poi nel</item>
+               <item> Luglio del 2016 poi nel</item>
+               <item>Agosto del 2016 poi nel</item>
+               <item>Settembre del 2016 e infine nel</item>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt43-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt43-1">Tb0, prima stesura del testo</witness>
+               <witness xml:id="txt43-2">Tb1, seconda stesura del testo</witness>
+               <witness xml:id="txt43-3">T1, terza stesura del testo</witness>
+               <witness xml:id="txt43-4">T3, vr. adiafore</witness>
+               <witness xml:id="txt44-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt44-1">Tb0, prima stesura del testo</witness>
+               <witness xml:id="txt44-2">Tb1, seconda stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head rend="right">
+               <app>
+                  <rdg wit="#txt43-c #txt43-1 #txt43-2 #txt43-3 #txt43-4">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo AuIn43 è numerato in alto a destra a matita con l’arabico 43 dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt44-c #txt44-1 #txt44-2">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo AuIn44 è numerato in alto a destra a matita con l’arabico 44 dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+               </app>
+               <lb/>
+            </head>
+         </div>
+
+         <div>
+            <head>
+               <app>
+                  <rdg wit="#txt43-c #txt44-c">▒▒▒</rdg>
+                  <rdg wit="#txt43-1 #txt43-2 #txt43-3 #txt43-4 #txt44-1 #txt44-2"/>
+                  <note type="critical">La poesia è senza titolo</note>
+               </app>
+               <note type="metrical">La poesia si presenta suddivisa in 3 strofe di quartine, con versi di varia misura.</note>
+               <lb/>
+            </head>
+
+            <lg n="1" type="stanza">
+               <lg type="quatrain">
+                  <l n="1">▒▒▒<lb/></l>
+                  <l n="2">▒▒▒<lb/></l>
+                  <l n="3">▒▒▒<lb/></l>
+                  <l n="4">▒▒▒<lb/></l>
+               </lg>
+            </lg>
+
+            <lg n="2" type="stanza">
+               <lg type="quatrain">
+                  <l n="5">▒▒▒<lb/></l>
+                  <l n="6">▒▒▒<lb/></l>
+                  <l n="7">
+                     <app>
+                        <rdg wit="#txt43-c #txt43-1 #txt43-2 #txt43-3 #txt43-4">▒▒▒</rdg>
+                        <rdg wit="#txt44-c #txt44-1 #txt44-2">▒▒▒</rdg>
+                     </app>
+                     ▒▒▒
+                     <app>
+                        <rdg wit="#txt44-c #txt44-1 #txt44-2"/>
+                        <rdg wit="#txt43-1">▒▒▒</rdg>
+                        <rdg wit="#txt43-2">
+                           <del rend="overstrike" hand="#pen1">▒▒▒</del></rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="8">
+                     <app>
+                        <rdg wit="#txt43-c #txt44-c">▒▒▒</rdg>
+                        <rdg wit="#txt44-1 #txt44-2">▒▒▒</rdg>
+                        <rdg wit="#txt43-1 #txt43-2">▒▒▒</rdg>
+                        <rdg wit="#txt43-3">
+                           <add place="margin-left" type="integration" hand="#pen1">▒▒▒</add>
+                           <retrace>▒▒▒</retrace>▒▒▒ <hi rend="underline">▒▒▒</hi></rdg>
+                        <rdg wit="#txt43-4">▒▒▒
+                           <add place="margin-right" type="alternation" hand="#pen1">▒▒▒</add>
+                           <add place="margin-right" type="alternation" hand="#pen1">▒▒▒</add>
+                           <alt target="#txt43-3 #txt43-4" mode="excl" weights="0.1 0.9"/>
+                           <note type="critical">In AuIn43 si rintracciano due interventi di tipo integrativo o aggiuntivo come l’inserimento a latere
+                              del manoscritto di possibili sostituzioni (varianti adiafore). I casi di variante adiafora sono presenti al v. 8,
+                              in cui Bertolucci isola nel margine destro il lemma "declina" e sottolinea nel corpo del testo "rovina";
+                              al v. 9, con l’aggiunta sempre a latere di "allor consoli" come variante alternativa di "ci consoli allora";
+                              al v. 10 "tremante" come lemma sostitutivo di trepida, parola inserita nel corpo del testo e sottolineata.</note>
+                        </rdg>
+                     </app>
+                     <lb/>
+                  </l>
+               </lg>
+            </lg>
+
+            <lg n="3" type="stanza">
+               <lg type="quatrain">
+                  <l n="9">
+                     <app>
+                        <rdg wit="#txt44-1 #txt43-1 #txt43-2">▒▒▒</rdg>
+                        <rdg wit="#txt44-2">
+                           <add place="inline" type="integration" hand="#pen1">▒▒▒ </add> ▒▒▒
+                           <note type="critical">Il v. 9 di AuIn44 presenta l'aggiunta di "Una" nel rigo di scrittura.
+                              L'intervento è da considerarsi tardivo (T1), successivo alla redazione del testo (tb0).
+                           </note>
+                        </rdg>
+                        <rdg wit="#txt44-c #txt43-3 #txt43-4">▒▒▒</rdg>
+                        <rdg wit="#txt43-3">
+                           <add place="margin-left" type="integration" hand="#pen1">▒▒▒</add></rdg>
+                        <rdg wit="#txt43-4">
+                           <add place="margin-right" type="alternation" hand="#pen1">▒▒▒</add>
+                           <add place="margin-right" type="alternation" hand="#pen1">▒▒▒</add>
+                           <alt target="#txt43-3 #txt43-4" mode="excl" weights="0.1 0.9"/>
+                           <note type="critical">
+                              L’aggiunta al v. 9 a latere di "allor consoli" come variante alternativa di "ci consoli allora"
+                              è uno dei tre casi di adiaforia di AuIn43.
+                           </note>
+                        </rdg>
+                     </app>
+                     ▒▒▒
+                     <app>
+                        <rdg wit="#txt44-1 #txt44-2 #txt44-c">▒▒▒</rdg>
+                        <rdg wit="#txt43-1">▒▒▒</rdg>
+                        <rdg wit="#txt43-2"><add place="inline" type="substitution" hand="#pen1" resp="#txt43-2">▒▒▒</add>
+                           <del type="overwritten" hand="#pen1" resp="#txt43-2">▒▒▒</del>▒▒▒</rdg>
+                        <rdg wit="#txt43-3">▒▒▒</rdg>
+                        <rdg wit="#txt43-c">▒▒▒</rdg>
+                     </app>
+                     <lb/>
+                  </l>
+                  <l n="10">▒▒▒
+                     <app>
+                        <rdg wit="#txt44-1 #txt44-2 #txt44-c">▒▒▒</rdg>
+                        <rdg wit="#txt43-1 #txt43-2">▒▒▒</rdg>
+                        <rdg wit="#txt43-3"><hi rend="underline">▒▒▒<retrace>▒▒▒</retrace></hi></rdg>
+                        <rdg wit="#txt43-4">
+                           <add place="margin-right" type="alternation" hand="#pen1">▒▒▒</add>
+                           <add place="margin-right" type="alternation" hand="#pen1" resp="#txt43-4">▒▒▒</add>
+                           <alt target="#txt43-3 #txt43-4" mode="excl" weights="0.1 0.9"/>
+                           <note type="critical">
+                              Il v. 10 a latere esibisce di "tremante" come variante alternativa di "trepida".</note>
+                        </rdg>
+                     </app>
+                     <app>
+                        <rdg wit="#txt44-1 #txt44-2 #txt44-c"> ▒▒▒</rdg>
+                        <rdg wit="#txt43-1 #txt43-2"> ▒▒▒</rdg>
+                        <rdg wit="#txt43-3"> ▒▒▒<retrace>▒▒▒</retrace>▒▒▒</rdg>
+                        <rdg wit="#txt43-4 #txt43-c"> ▒▒▒</rdg>
+                     </app>
+                     <app>
+                        <rdg wit="#txt44-1 #txt44-2 #txt44-c #txt43-1">▒▒▒</rdg>
+                        <rdg wit="#txt43-2">▒▒▒<del rend="overstrike" hand="#pen1">▒▒▒</del>
+                           <add place="supralinear">▒▒▒</add>▒▒▒</rdg>
+                        <rdg wit="#txt43-3 #txt43-4 #txt43-c"> ▒▒▒</rdg>
+                     </app>
+                     <lb/></l>
+                  <l n="11">
+                     <app>
+                        <rdg wit="#txt44-1 #txt44-2 #txt44-c">▒▒▒ </rdg>
+                        <rdg wit="#txt43-1">▒▒▒</rdg>
+                        <rdg wit="#txt43-2">▒▒▒
+                           <add place="inline" type="integration" hand="#pen1">▒▒▒</add>▒▒▒<del type="overstrike">▒▒▒</del>
+                           <add place="inline" type="integration" hand="#pen1">▒▒▒</add>
+                           ▒▒▒<retrace cause="unclear">▒▒▒</retrace></rdg>
+                        <rdg wit="#txt43-3 #txt43-4 #txt43-c">▒▒▒</rdg>
+                     </app>
+                     ▒▒▒<lb/>
+                  </l>
+                  <l n="12">▒▒▒<lb/></l>
+               </lg>
+            </lg>
+         </div>
+      </body>
+   </text>
+</TEI>

@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn42" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>La tua dolce pazienza si animava</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>I manoscritti AuIn42 e AuIn41 sono conservati presso l’Archivio di Stato di Parma, "Archivio della Letteratura-Archivio Bertolucci"
+                  nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>Il testo di AuIn41 esibisce l’espunzione di alcuni versi, uno tra il v. 5 e il v. 6; gli altri fra il v. 6 e il v. 7.</p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile datare la poesia A. Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn41">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,41</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn41</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta di quaderno a righe di cm 16,5x12, contiene il testo "La tua dolce pazienza si anima". L’autografo,
+                     danneggiato nel lembo sinistro, è vergato con inchiostro nero ed è numerato con l’arabico 41;
+                     il manoscritto non reca una indicazione cronologica. La poesia consta di vv. 7.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>La tua dolce pazienza s’animava</incipit>
+                     <explicit>Alla fragrante</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento è senza titolo; il testo esibisce l’espunzione di alcuni versi.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta di quaderno</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>16,5</height>
+                              <width>12</width>
+                           </dimensions>
+                        </extent>
+                        <condition>
+                           <p>L’autografo è danneggiato nel lembo sinistro.</p>
+                        </condition>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="7">
+                           <p>Testo scritto su una colonna di 7 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna. L’autografo è vergato a inchiostro nero,
+                           con cassature a tratteggio della fase redazionale.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il manoscritto non reca una indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn42">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,42</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn42</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta di quaderno a righe di cm 16,5x12, contiene il testo "La tua dolce pazienza si anima". L’autografo,
+                     danneggiato nel lembo sinistro, è vergato con inchiostro nero ed è numerato con l’arabico 42;
+                     il documento non presenta una indicazione cronologica. La poesia consta di vv. 9.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>La tua dolce pazienza s’animava</incipit>
+                     <explicit>L’ombra circostante.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento è senza titolo.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta di quaderno</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>16,5</height>
+                              <width>12</width>
+                           </dimensions>
+                        </extent>
+                        <condition>
+                           <p>L’autografo è danneggiato nel lembo sinistro.</p>
+                        </condition>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="9">
+                           <p>Testo scritto su una colonna di 9 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna. L’autografo è vergato a inchiostro nero.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il documento non presenta una indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1").</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, stesura base e cassature redazionali (AuIn41).</handNote>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, seconda fase.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®".</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt41-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt41-1">Tb0, prima stesura del testo</witness>
+               <witness xml:id="txt41-2">T1, seconda stesura del testo</witness>
+               <witness xml:id="txt42-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt42-1">Tb0, prima stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head rend="right">
+               <app>
+                  <rdg wit="#txt41-c #txt41-1 #txt41-2">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 41 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt42-c #txt42-1">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 42 dal curatore dell'Archivio Bertolucci.</note>
+                     </fw>
+                  </rdg>
+               </app>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt41-c #txt42-c">▒▒▒</rdg>
+                  <rdg wit="#txt41-1 #txt41-2 #txt42-1"/>
+                  <note type="critical">La poesia è senza titolo.</note>
+               </app>
+               <lb/>
+            </head>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">
+                  <app>
+                     <rdg wit="#txt41-c #txt41-1 #txt41-2">▒▒▒</rdg>
+                     <rdg wit="#txt42-c #txt42-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="5">
+                  <app>
+                     <rdg wit="#txt41-c">▒▒▒</rdg>
+                     <rdg wit="#txt41-1">▒▒▒</rdg>
+                     <rdg wit="#txt41-2"><del rend="overstrike" hand="#pen1">▒▒▒</del> ▒▒▒</rdg>
+                     <rdg wit="#txt42-c #txt42-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="6">▒▒▒<lb/></l>
+               <l n="7">
+                  <app>
+                     <rdg wit="#txt41-1">▒▒▒</rdg>
+                     <rdg wit="#txt41-2"><del rend="overstrike" hand="#pen1">▒▒▒</del></rdg>
+                     <rdg wit="#txt41-c">▒▒▒</rdg>
+                     <rdg wit="#txt42-c #txt42-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="8">
+                  <app>
+                     <rdg wit="#txt41-1">▒▒▒ <gap reason="punched" extent="several_character"/>▒▒▒ <gap reason="punched" extent="several_character"/>▒▒▒</rdg>
+                     <rdg wit="#txt41-2"><del rend="overstrike" hand="#pen1">▒▒▒ <gap reason="punched" extent="several_character"/>▒▒▒ <gap reason="punched" extent="several_character"/>▒▒▒</del></rdg>
+                     <rdg wit="#txt42-c #txt42-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="9">
+                  <app>
+                     <rdg wit="#txt41-1">▒▒▒<gap reason="punched" extent="several_character"/>▒▒▒</rdg>
+                     <rdg wit="#txt41-2"><del rend="overstrike" hand="#pen1">▒▒▒<gap reason="punched" extent="several_character"/>▒▒▒</del></rdg>
+                     <rdg wit="#txt42-c #txt42-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <app>
+                  <rdg wit="#txt41-1 #txt41-2"><l n="10">▒▒▒</l></rdg>
+               </app>
+            </lg>
+         </div>
+      </body>
+   </text>
+</TEI>
