@@ -66,11 +66,11 @@
                   <msItem n="I">
                      <locus>c. 1r</locus>
                      <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
-                     <title>senza titolo</title>
+                     <title>A Ninetta</title>
                      <incipit>Ti ho sognata</incipit>
                      <explicit>Di quando eri una ragazza col paltò rosso.</explicit>
                      <textLang mainLang="it">Italian</textLang>
-                     <note>Il componimento è senza titolo; redazione con un intervento correttivo tardivo al v. 4.</note>
+                     <note>Redazione-variante di "Ti ho sognata", intitolata "A Ninetta"; reca un intervento correttivo tardivo al v. 4.</note>
                   </msItem>
                </msContents>
                <physDesc>
@@ -134,11 +134,11 @@
                   <msItem n="I">
                      <locus>c. 1r</locus>
                      <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
-                     <title>senza titolo</title>
+                     <title>Ti ho sognata</title>
                      <incipit>Ti ho sognata</incipit>
                      <explicit>Di quando eri una ragazza con un corto paltò rosso.</explicit>
                      <textLang mainLang="it">Italian</textLang>
-                     <note>Il componimento è senza titolo; testo stabilizzato, in pulito.</note>
+                     <note>Testo stabile, in pulito.</note>
                   </msItem>
                   <msItem n="II">
                      <locus>c. 1r-v</locus>
