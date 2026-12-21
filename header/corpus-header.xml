@@ -70,6 +70,22 @@
   </profileDesc>
 
   <revisionDesc>
+    <change when="2026-12-21" who="#LL">Migrati AuIn48 «Luna nel vento», AuIn56 «Soccorrimi mio
+      Dio», AuIn59 «Non è più tempo di violette» e AuIn63 «Prendete la via dei campi», e le due
+      collazioni rese con un msDesc per ciascun autografo collazionato: AuIn47 «O anni lontani
+      m’assale» (ms-AuIn46 con ms-AuIn47), che cita i vv. 1-6 di AuIn13 in una matrice riservata
+      allo strato privato, e AuIn50 «Ti ho sognata» (ms-AuIn49 con ms-AuIn50, quest’ultimo
+      manoscritto condiviso con un secondo msItem, «Leggendo i sonetti di Shakespeare», fuori da
+      questa unità). AuIn59 è il primo autografo migrato vergato a matita, con la mano dichiarata
+      medium="matita-grigia". AuIn50 è stato allineato all’edizione critica a stampa: il titolo-app
+      era invertito e i msItem privi di titolo, mentre AuIn49 reca il titolo «A Ninetta»
+      (redazione-variante) e AuIn50 «Ti ho sognata» (testo stabile), sicché «A Ninetta» non è un
+      refuso ma il titolo della redazione AuIn49. In AuIn59 è stato riparato l’apparato del v. 5
+      (l’alt puntava a identificatori inesistenti, ora i due add recano un xml:id) e il
+      verso-citazione dentro una nota è stato reso riservato. Chiusi i consueti refusi di dato
+      («substition» → «substitution»; «contexual» → «context»; fw/@place a «margin-topright»; idno
+      del msDesc al numero d’autografo corretto) e rimossi gli artefatti del modello «Versioning
+      Machine», la nota type="render" e l’author dal titleStmt di AuIn50.</change>
         <change when="2026-12-19" who="#LL">Migrati AuIn39 «Per tutto un pomeriggio», AuIn40 «Primi
       appunti per il figliol prodigo» (titolo riscritto, cassatura e aggiunta sopralineare) e AuIn45
       «Alla mia giovinezza», oltre a due collazioni rese con un msDesc per ciascun autografo
