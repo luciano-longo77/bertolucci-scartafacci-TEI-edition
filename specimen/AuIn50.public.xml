@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn50" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Ti ho sognata</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>I manoscritti AuIn49 e AuIn50 sono conservati presso l’Archivio di Stato di Parma,
+                  "Archivio della Letteratura-Archivio Bertolucci" nella sezione
+                  «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>"Ti ho sognata" ha due redazioni autografe con la presenza di alcune varianti.</p>
+               <p>In AuIn49 si può rintracciare un intervento correttivo tardivo e di tipo sostitutivo, spia di questa operazione è l’inchiostrazione più scura.
+                  Il poeta al v. 3 in un primo momento scrive "Sola e felice, nel sole d’autunno", al momento della revisione cassa "Sola e",
+                  facendo iniziare il verso con l’aggettivo "Felice".
+                  AuIn50 invece si presenta in pulito e può considerarsi il testo stabilizzante.</p>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui è possibile inserire le attestazioni de "Al pomeriggio radioso",
+               Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn49">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,49</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn49</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 22x28, contiene il testo "A Ninetta".
+                     L’autografo è vergato con inchiostro nero ed è numerato con l’arabico 49;
+                     il documento non presenta una indicazione cronologica. La poesia consta di vv. 20.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>Ti ho sognata</incipit>
+                     <explicit>Di quando eri una ragazza col paltò rosso.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento è senza titolo; redazione con un intervento correttivo tardivo al v. 4.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>22</height>
+                              <width>28</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="20">
+                           <p>Testo scritto su una colonna di 20 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna. L’autografo è vergato a inchiostro nero,
+                           con un intervento correttivo tardivo di inchiostrazione più scura.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il documento non presenta una indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn50">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,50</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn50</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 21x30; la c. 1r contiene il testo "Ti ho sognata"; la c. 1r-v, invece, la poesia "Leggendo i sonetti di Shakespeare".
+                     L’autografo è vergato con inchiostro nero ed è numerato nella c. 1r con l’arabico 50; la c. 1v non reca una indicazione cronologica.
+                     L’autografo esibisce nella parte inferiore un appunto di poesia redatto a matita e alcuni schizzi raffiguranti un volto umano.
+                     La poesia "Ti ho sognata" consta di vv. 17 e "Leggendo i sonetti di Shakespeare" di vv. 12. Il manoscritto si presenta in pulito.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>Ti ho sognata</incipit>
+                     <explicit>Di quando eri una ragazza con un corto paltò rosso.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento è senza titolo; testo stabilizzato, in pulito.</note>
+                  </msItem>
+                  <msItem n="II">
+                     <locus>c. 1r-v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Leggendo i sonetti di Shakespeare</title>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Poesia di vv. 12 presente sul medesimo foglio; non compresa in questa unità di edizione.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>21</height>
+                              <width>30</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="17">
+                           <p>Testo scritto su una colonna di 17 versi ("Ti ho sognata") e di 12 versi ("Leggendo i sonetti di Shakespeare").</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna. L’autografo è vergato a inchiostro nero; il manoscritto è in pulito.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>La c. 1v non reca una indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero, stesura base.</handNote>
+            <handNote xml:id="pen2" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero più scuro, intervento correttivo tardivo (AuIn49).</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®".</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt49-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt49-1">Tb0, prima stesura del testo</witness>
+               <witness xml:id="txt49-2">Tb1, interventi su Tb0</witness>
+               <witness xml:id="txt50-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt50-1">Tb0, prima stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head rend="right">
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2">
+                     <supplied>▒▒▒</supplied>
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato (c. 1v) in alto a destra a matita con l’arabico 49 redatto dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt50-c #txt50-1">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 50 redatto dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+               </app>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2">▒▒▒</rdg>
+                  <rdg wit="#txt50-c #txt50-1">▒▒▒</rdg>
+               </app>
+               <lb/>
+            </head>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">
+                  <app>
+                     <rdg wit="#txt49-c">▒▒▒</rdg>
+                     <rdg wit="#txt49-2"><del rend="overstrike" hand="#pen2">▒▒▒</del> <del rend="overstrike" hand="#pen2">▒▒▒</del>
+                        <add place="inline" type="substitution" hand="#pen1">▒▒▒</add>▒▒▒
+                        <note type="critical">L'intervento correttivo è di tipo tardivo e sostitutivo, spia di questa operazione è l’inchiostrazione più scura.</note>
+                     </rdg>
+                     <rdg wit="#txt50-c #txt50-1 #txt49-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <app>
+                  <rdg wit="#txt49-c"><l n="5">▒▒▒</l></rdg>
+                  <rdg wit="#txt49-1"><l n="5"> <gap reason="punched" extent="several_character"/>▒▒▒
+                     <note type="critical">A inizio del verso è presenta una parola illegibile.</note></l>
+                  </rdg>
+                  <rdg wit="#txt49-2"><l n="5"><del rend="overstrike" hand="#pen2"><gap reason="punched" extent="several_character"/>▒▒▒</del>
+                     <retrace>▒▒▒</retrace> ▒▒▒ <note type="critical">A inizio del verso è presenta una parola illegibile.</note></l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="6">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="7">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="8">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="9">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="10">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="11">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="5">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="12">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="6">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="13">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="7">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="14">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="8">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c"><l n="15">▒▒▒</l></rdg>
+                  <rdg wit="#txt49-1"><l n="15"> <gap reason="punched" extent="several_character"/>▒▒▒</l></rdg>
+                  <rdg wit="#txt49-2"><l n="15"><del rend="overstrike" hand="#pen2"><gap reason="punched" extent="several_character"/>▒▒▒</del>
+                     ▒▒▒ <note type="critical">A inizio del verso è presenta una parola illegibile.</note></l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt50-c #txt50-1"><l n="9">▒▒▒
+                     <note type="critical">I vv. 9-10 sono una aggiunta innovativa rispetto all'autografo 49.</note></l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="16">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="10">▒▒▒
+                     <note type="critical">I vv. 9-10 sono una aggiunta innovativa rispetto all'autografo 49.</note></l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt50-c #txt50-1"><l n="11">▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt50-c #txt50-1"><l n="12">▒▒▒</l></rdg>
+               </app>
+               <lb/>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="17">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="13">▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="18">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="14">▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="19">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="15">▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt49-c #txt49-1 #txt49-2"><l n="20">▒▒▒</l></rdg>
+                  <rdg wit="#txt50-c #txt50-1"><l n="16">▒▒▒</l></rdg>
+               </app>
+            </lg>
+         </div>
+      </body>
+   </text>
+</TEI>

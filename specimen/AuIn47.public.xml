@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn47" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>O anni lontani m’assale</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>I manoscritti AuIn46 e AuIn47 sono conservati presso l’Archivio di Stato di Parma, "Archivio della Letteratura-Archivio Bertolucci"
+                  nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.</p>
+               <p>Il testo di AuIn47, potrebbe considerarsi il testo stabilizzato di AuIn46; i due manoscritti differiscono per una sola variazione al v. 5:
+                  AuIn47 non presenta la congiunzione ad inizio del verso (v. 5 "Tentennano le luci", AuIn47; "E tentennano le luci", AuIn46)</p>
+               <p>I primi cinque versi di "O anni lontani…" sono riutilizzati da Bertolucci, con la presenza di alcune varianti, in AuIn13.
+                  Il componimento presente in AuIn46 esibisce un’ampia porzione testuale cassata che è in parte rielaborazione dei vv. 6-13
+                  di AuIn13.</p>
+               <p>Comparazione AuIn13 vs AuIn46=AuIn47 (vv. 1-6; riservata allo strato privato, oscurata nello specimen pubblico):</p>
+               <list type="gloss" rend="riservato">
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+                  <label>▒▒▒</label>
+                  <item>▒▒▒</item>
+               </list>
+            </note>
+            <note type="biographical" anchored="true">Negli anni in cui viene datata la poesia A. Bertolucci ha già pubblicato la prima raccolta di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+            <note type="context" anchored="true">La raccolta edita nel 1934, "Fuochi in Novembre" (Minardi, Parma, 1934),
+               in parte non presenta più il crepuscolarismo epigonale di "Sirio" (Minardi, Parma, 1929).</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn46">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,46</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn46</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 15x28, contiene il testo "O anni lontani m’assale". L’autografo, datato 9 gennaio ma senza l’indicazione dell’anno,
+                     è vergato con inchiostro nero ed è numerato con l’arabico 46.
+                     La poesia consta di vv. 6. AuIn46 contiene anche tre appunti per poesie. Il manoscritto è in pulito.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>O anni lontani m’assale</incipit>
+                     <explicit>E il cielo sereno si apre.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento è senza titolo; dopo il v. 6 esibisce sei versi cassati, in parte rielaborazione di AuIn13.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero<date>9 gennaio</date></material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>15</height>
+                              <width>28</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="6">
+                           <p>Testo scritto su una colonna di 6 versi, seguiti da sei versi cassati.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna. L’autografo è vergato a inchiostro nero,
+                           con una porzione testuale cassata a tratteggio.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>L'autografo reca la data <origDate cert="low">9 gennaio</origDate>, senza l’indicazione dell’anno.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn47">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,47</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn47</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 15x28, contiene il testo "O anni lontani m’assale". L’autografo,
+                     datato 9 gennaio ma senza l’indicazione dell’anno, è vergato con inchiostro nero ed è numerato con l’arabico 47.
+                     La poesia consta di vv. 6. AuIn47 contiene anche due appunti per poesie. Il manoscritto è in pulito.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>O anni lontani m’assale</incipit>
+                     <explicit>E il cielo sereno si apre.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il componimento è senza titolo; testo stabilizzato rispetto ad AuIn46.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero<date>9 gennaio</date></material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>15</height>
+                              <width>28</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="6">
+                           <p>Testo scritto su una colonna di 6 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna. L’autografo è vergato a inchiostro nero.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>L'autografo reca la data <origDate cert="low">9 gennaio</origDate>, senza l’indicazione dell’anno.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero; cassatura della porzione finale in AuIn46.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®".</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt46-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt46-1">Tb0, prima stesura</witness>
+               <witness xml:id="txt46-2">T1, seconda stesura</witness>
+               <witness xml:id="txt47-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt47-1">Tb0, prima stesura del testo</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <div>
+            <head rend="right">
+               <app>
+                  <rdg wit="#txt46-c #txt46-1 #txt46-2">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 46 redatto dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+                  <rdg wit="#txt47-c #txt47-1">
+                     <fw type="sig" place="margin-topright">▒▒▒
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 47 redatto dal curatore dell'Archivio.</note>
+                     </fw>
+                  </rdg>
+               </app>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt46-c #txt47-c">▒▒▒</rdg>
+                  <rdg wit="#txt46-1 #txt46-2 #txt47-1"/>
+                  <note type="critical">La poesia è senza titolo.</note>
+               </app>
+               <lb/>
+            </head>
+            <lg n="1" type="stanza">
+               <l n="1">▒▒▒<lb/></l>
+               <l n="2">▒▒▒<lb/></l>
+               <l n="3">▒▒▒<lb/></l>
+               <l n="4">▒▒▒<lb/></l>
+               <l n="5">
+                  <app>
+                     <rdg wit="#txt46-c #txt46-1 #txt46-2">▒▒▒</rdg>
+                     <rdg wit="#txt47-c #txt47-1">▒▒▒</rdg>
+                  </app>
+                  <lb/>
+               </l>
+               <l n="6">▒▒▒
+                  <note type="critical">AuIn46 dopo il v. 6 esibisce altri sei versi cassati; essi sono in parte rielaborazione
+                     dei versi contenuti in AuIn13.</note>
+                  <lb/>
+               </l>
+               <app>
+                  <rdg wit="#txt46-1"><l n="7">▒▒▒</l></rdg>
+                  <rdg wit="#txt46-2"><l n="7"><del rend="overstrike" hand="#pen1">▒▒▒</del>▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt46-1"><l n="8">▒▒▒</l></rdg>
+                  <rdg wit="#txt46-2"><l n="8"><del rend="overstrike" hand="#pen1">▒▒▒</del>▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt46-1"><l n="9">▒▒▒ </l></rdg>
+                  <rdg wit="#txt46-2"><l n="9"><del rend="overstrike" hand="#pen1">▒▒▒</del>▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt46-1"><l n="10">▒▒▒ </l></rdg>
+                  <rdg wit="#txt46-2"><l n="10"><del rend="overstrike" hand="#pen1">▒▒▒</del>▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt46-1"><l n="11">▒▒▒ </l></rdg>
+                  <rdg wit="#txt46-2"><l n="11"><del rend="overstrike" hand="#pen1">▒▒▒</del>▒▒▒</l></rdg>
+               </app>
+               <app>
+                  <rdg wit="#txt46-1"><l n="12">▒▒▒</l></rdg>
+                  <rdg wit="#txt46-2"><l n="12"><del rend="overstrike" hand="#pen1">▒▒▒</del>▒▒▒</l></rdg>
+               </app>
+            </lg>
+         </div>
+      </body>
+   </text>
+</TEI>

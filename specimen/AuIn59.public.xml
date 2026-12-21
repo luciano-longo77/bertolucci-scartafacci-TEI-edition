@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="AuIn59" xml:lang="it">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Non è più tempo di violette</title>
+            <respStmt>
+               <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+               <name>Luciano Longo.</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Luciano Longo</publisher>
+            <date>2015-2017</date>
+            <availability status="restricted">
+               <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+               <p>Le immagini possono essere consultate in modalità off-line. </p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note type="critical" anchored="true">
+               <p>Il manoscritto AuIn59 è conservato presso l’Archivio di Stato di Parma, "Archivio della Letteratura-Archivio Bertolucci"
+                  nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.
+                  Il manoscritto è in pulito con minime correzioni e annotazioni; presenta abbozzi di disegni e calcoli matematici.</p>
+               <p>L’autografo esibisce al v. 3 subito dopo "Quelle coglievano ragazzette" una freccia che può essere interpretata come indicazione di dislocamento
+                  del v. 3 subito dopo "Desio d’avventure".
+                  Al v. 5 il manoscritto esibisce dopo "Desio" fra parentisi tonde "(fette ǀ )"; da una analisi della modalità di tracciamento delle parentesi tonde entro cui Bertolucci
+                  spesso inserisce anche interi versi, questa parentesi di chiusura potrebbe essere letta come indicazione di cambio riga (ǀ); tale segno è sovrapponibile con altri segni similari.
+                  Altra interpretazione possibile è considerare "fette" come variante alternativa di "Desio", lasciata in rigo come possibile lezione stabilizzante del testo.</p>
+            </note>
+            <note type="biographical" anchored="true">
+               Negli anni in cui può essere datata la poesia (1930-1940), A. Bertolucci ha già pubblicato la prima raccolte di poesie,
+               "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie
+               che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934).
+               Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934
+               durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma.
+               Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+            <note type="context" anchored="true">
+               La raccolta edita nel 1934, "Fuochi in Novembre" (Minardi, Parma, 1934),
+               in parte non presenta più il crepuscolarismo epigonale di "Sirio" (Minardi, Parma, 1929).</note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-AuIn59">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,59</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>AuIn59</idno>
+                     <note>Sezione: Autografi inediti</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero di cm 13,5x19,5, contiene il testo "Non è più tempo di violette".
+                     L’autografo è vergato a matita ed è numerato con l’arabico 59; il documento non presenta una indicazione cronologica.
+                     La poesia consta di vv. 5. Il manoscritto esibisce abbozzi di disegni e di calcoli matematici.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>senza titolo</title>
+                     <incipit>Non è più tempo di violette</incipit>
+                     <explicit>Desio (fette) d’avventure</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>Il manoscritto presenta abbozzi di disegni e calcoli matematici.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>13,5</height>
+                              <width>19,5</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="5">
+                           <p>Testo scritto su una colonna di 5 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Il testo si presenta con una scrittura calligrafica moderna con un ductus irregolare.
+                           L’autografo è vergato a matita grigia.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il documento non presenta una indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+                  <listBibl>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+         <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+         <editorialDecl>
+            <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo
+               la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+            <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici;
+               si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+            <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+            <normalization>
+               <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+            </normalization>
+         </editorialDecl>
+         <variantEncoding method="parallel-segmentation" location="internal"/>
+      </encodingDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia; minime correzioni e varianti alternative in rigo.</handNote>
+         </handNotes>
+         <langUsage>
+            <language ident="it">Lingua: Italiano</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+            <date>2016</date>.</change>
+         <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+            con il software "Oxygen-XML Editor®".</change>
+         <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+            <list>
+               <item>Dicembre del 2016.</item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+      <front>
+         <div rend="witness">
+            <listWit>
+               <witness xml:id="txt-c">Tc, Edizione critica</witness>
+               <witness xml:id="txt-1">Tb0, prima stesura</witness>
+               <witness xml:id="txt-2">Tb1, prima stesura con modifiche</witness>
+               <witness xml:id="txt-3">T1, seconda stesura con corr.</witness>
+            </listWit>
+         </div>
+      </front>
+      <body>
+         <pb n="c. 1r"/>
+         <div>
+            <head>
+               <fw type="sig" place="margin-topright">59
+                  <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 59 dal curatore dell'Archivio Bertolucci.</note>
+               </fw>
+               <lb/>
+            </head>
+         </div>
+         <div>
+            <head rend="center">
+               <app>
+                  <rdg wit="#txt-c">▒▒▒</rdg>
+                  <rdg wit="#txt-1 #txt-2"/>
+                  <note type="critical">La poesia è senza titolo.</note>
+               </app>
+               <lb/>
+            </head>
+            <lg n="1" type="stanza">
+               <lg n="1" type="quatrain">
+                  <l n="1">▒▒▒<lb/></l>
+                  <l n="2">▒▒▒<lb/></l>
+                  <l n="3">▒▒▒
+                     <app>
+                        <rdg wit="#txt-c">▒▒▒</rdg>
+                        <rdg wit="#txt-1 #txt-2">▒▒▒</rdg>
+                        <rdg wit="#txt-3">
+                           ▒▒▒ <del rend="overstrike" hand="#pen1">▒▒▒</del>
+                           <add place="inline" type="integration" hand="#pen1">▒▒▒</add>
+                           <note type="critical">Bertolucci sovrascrive a "ragazze e" "-tte".</note>
+                        </rdg>
+                        <note type="critical">L’autografo esibisce al v. 3 subito dopo
+                           "Quelle" una freccia che può essere interpretata come indicazione di dislocamento del v. 3 subito dopo <l n="5" rend="riservato">▒▒▒</l></note>
+                     </app><lb/></l>
+                  <l n="4">▒▒▒<lb/></l>
+                  <l n="5">
+                     <app>
+                        <rdg wit="#txt-c #txt-3">▒▒▒</rdg>
+                        <rdg wit="#txt-1">
+                           <add xml:id="auin59-d1" place="inline" type="alternation" hand="#pen1">▒▒▒</add>
+                           <add xml:id="auin59-d2" place="inline" type="alternation" hand="#pen1">▒▒▒</add>
+                           <alt target="#auin59-d1 #auin59-d2" mode="excl" weights="0.9 0.1"/>
+                        </rdg>
+                        <rdg wit="#txt-2"><add place="inline" type="alternation" hand="#pen1">▒▒▒</add>
+                           <note type="critical">Al v. 5 il manoscritto esibisce dopo "Desio" fra parentisi tonde "(fette ǀ )"; in realtà da una analisi della modalità di
+                              tracciamento delle parentesi tonde entro cui Bertolucci spesso inserisce anche interi versi, questa parentesi di chiusura potrebbe essere
+                              letta come indicazione di cambio riga (ǀ); tale segno è sovrapponibile con altri segni similari. Altra interpretazione possibile è
+                              considerare "fette" come variante alternativa di "Desio", lasciata in rigo come possibile lezione stabilizzante del testo.</note>
+                        </rdg>
+                     </app>
+                     ▒▒▒<lb/>
+                  </l>
+               </lg>
+               <note>Il manoscritto presenta abbozzi di disegni e calcoli matematici.</note>
+            </lg>
+         </div>
+      </body>
+   </text>
+</TEI>
