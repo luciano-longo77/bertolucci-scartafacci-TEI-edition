@@ -13,6 +13,37 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-21
+
+### Aggiunto
+- **Lotto migrato**: AuIn48 «Luna nel vento», AuIn56 «Soccorrimi mio Dio», AuIn59 «Non è più tempo
+  di violette» e AuIn63 «Prendete la via dei campi».
+- **Collazioni a più testimoni** (un `msDesc` per autografo in `sourceDesc`): AuIn47 «O anni lontani
+  m’assale» (`ms-AuIn46` + `ms-AuIn47`) e AuIn50 «Ti ho sognata» (`ms-AuIn49` + `ms-AuIn50`);
+  in AuIn50 `ms-AuIn50` è un manoscritto condiviso con un secondo `msItem`, «Leggendo i sonetti di
+  Shakespeare», non compreso in questa unità di edizione.
+- **AuIn47** cita i vv. 1-6 di AuIn13 in una matrice comparativa `rend="riservato"`, conservata nel
+  master e oscurata nello specimen.
+- **AuIn59** è il primo autografo del corpus migrato vergato a **matita**: la mano è dichiarata con
+  `medium="matita-grigia"` (voce del vocabolario controllato).
+
+### Corretto
+- **AuIn50** — allineato all’edizione critica a stampa: il titolo-app era invertito e i `msItem`
+  erano privi di titolo. AuIn49 reca il titolo «A Ninetta» (redazione-variante), AuIn50 «Ti ho
+  sognata» (testo stabile); il verso critico resta «Ti ho sognata». «A Ninetta» non è dunque un
+  refuso, bensì il titolo della redazione AuIn49, distinto dall’omonimo AuIn14 («Giorno d’estate…»).
+- **AuIn59** — riparato l’apparato del v. 5: l’`<alt>` puntava a `#add1 #add2` inesistenti, ora i
+  due `<add>` recano un `xml:id` e l’`<alt>` vi rimanda; il verso-citazione «Desio d’avventure»
+  dentro una nota è stato marcato `rend="riservato"` (faceva trapelare il v. 5 nello specimen).
+- **Refusi di dato chiusi nei nuovi file**: `idno` del `msDesc` al numero d’autografo corretto;
+  `@type` «substition» → «substitution» (AuIn50); `note type="contexual"` → «context» (AuIn48, 56,
+  59, 63); `fw/@place` «margin_right» → «margin-topright».
+
+### Rimosso
+- Artefatti del modello «Versioning Machine» nei sei file (`facsimile`/`graphic`, `pb ed/facs`,
+  `extent`/`distributor`/`pubPlace`, `projectDesc`/`refsDecl` vuoti), la nota `type="render"`
+  (AuIn47, AuIn50) e l’`<author>` dal `titleStmt` di AuIn50.
+
 ## 2026-12-19
 
 ### Aggiunto
