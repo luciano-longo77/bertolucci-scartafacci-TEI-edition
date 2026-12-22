@@ -21,8 +21,8 @@ critiche, biografiche, di contesto) e `sourceDesc` con il `<msDesc>`.
 
 ```xml
 <titleStmt>
-  <title>I. Un triste canto, un dolce e triste canto</title>
-  <respStmt><resp>edizione</resp><name ref="#LL">Luciano Longo</name></respStmt>
+  <title>Un triste canto, un dolce e triste canto</title>
+  <respStmt><resp>edizione</resp><name xml:id="LL">Luciano Longo</name></respStmt>
 </titleStmt>
 ```
 

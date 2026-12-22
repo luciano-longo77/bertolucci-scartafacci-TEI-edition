@@ -79,17 +79,18 @@ Schematron, tipo *ISO Schematron*).
 
 ## 4. Validazione dei file dei testi (id «esterni»)
 
-Le mani (`#pen1`, `#pen2`) e la responsabilità (`#LL`) sono dichiarate **una sola volta**
-nell'header di corpus (`header/corpus-header.xml`). Poiché i file dei testi si validano
-singolarmente, lo Schematron elenca gli id attesi in una variabile `$esterni`:
+Le mani (`#pen1`, `#pen2`, `#pen3`, …) sono **locali a ciascun file**: ogni file le dichiara nelle
+proprie `<handNotes>`. La sola responsabilità `#LL` è dichiarata **una volta** nell'header di corpus
+(`header/corpus-header.xml`); poiché i file dei testi si validano singolarmente, lo Schematron elenca
+in `$esterni` **solo** gli id dichiarati nell'header, cioè `#LL`:
 
 ```xml
-<sch:let name="esterni" value="('pen1','pen2','LL')"/>
+<sch:let name="esterni" value="('LL')"/>
 ```
 
-Quando si aggiunge una mano nuova all'header, **aggiungerne l'id anche qui** (e il relativo `medium`
-nell'ODD e in `$medium-ammessi`). Validando invece il **corpus assemblato** (header + testo insieme)
-tutti gli id sono locali e `$esterni` diventa ridondante.
+Le mani non vanno in `$esterni` (sono locali). Si aggiunge un id a `$esterni` solo se dichiarato
+nell'header; un nuovo `@medium` va invece aggiunto all'ODD e a `$medium-ammessi`. Validando il
+**corpus assemblato** (header + testo insieme) anche `#LL` è locale e `$esterni` diventa ridondante.
 
 ## 5. Note
 

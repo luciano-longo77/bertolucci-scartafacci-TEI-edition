@@ -8,14 +8,14 @@
 
 ## 6.1 `<body>` / `<div>`
 
-Il corpo del testo è in `<text><body>`. Ogni componimento è un `<div type="poem">`;
+Il corpo del testo è in `<text><body>`. Ogni componimento è un `<div>`;
 al suo interno l'intestazione (`<head>`) e le strofe. Si usa **solo** `<div>`
 (mai la coppia numerata `<div1>`/`<div2>`).
 
 ```xml
 <text>
   <body>
-    <div type="poem" n="I">
+    <div>
       <head>…</head>
       …
     </div>

@@ -8,17 +8,19 @@
   tipo «ISO Schematron»), oppure in CI compilandolo con XSLT2 (Saxon-HE) via la pipeline ISO.
 
   Note di funzionamento:
-   · Le mani (#pen1, #pen2) e la responsabilità (#LL) sono dichiarate UNA volta nell'header di
-     corpus (header/corpus-header.xml). Poiché i file dei testi si validano singolarmente, gli id
-     "esterni" attesi sono elencati in $esterni: aggiungere qui ogni nuovo id dichiarato nell'header.
-   · Validando il corpus assemblato (header + testo) tutti gli id risultano locali e $esterni è ridondante.
+   · Le mani (#pen1, #pen2, #pen3, …) sono LOCALI al singolo file: ogni file le dichiara nelle
+     proprie <handNotes> (puntano al vocabolario @medium dell'header). La sola responsabilità #LL è
+     dichiarata UNA volta nell'header di corpus (header/corpus-header.xml); poiché i file dei testi
+     si validano singolarmente, #LL è elencato in $esterni. Aggiungere a $esterni solo nuovi id
+     dichiarati nell'header (non le mani, che restano locali).
+   · Validando il corpus assemblato (header + testo) anche #LL risulta locale e $esterni è ridondante.
 -->
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt2">
   <sch:title>Regole d'integrità — edizione «Scartafacci» (apparato senza lem)</sch:title>
   <sch:ns prefix="tei" uri="http://www.tei-c.org/ns/1.0"/>
 
-  <!-- id dichiarati altrove (header di corpus). Estendere quando si aggiungono mani/responsabili. -->
-  <sch:let name="esterni" value="('pen1','pen2','LL')"/>
+  <!-- id dichiarati nell'header di corpus: solo la responsabilità #LL (le mani #pen* sono locali a ogni file). -->
+  <sch:let name="esterni" value="('LL')"/>
   <sch:let name="locali"  value="//@xml:id"/>
   <sch:let name="noti"    value="($locali, $esterni)"/>
   <sch:let name="medium-ammessi" value="('inchiostro-nero','inchiostro-blu','matita-grigia','dattiloscritto')"/>
@@ -74,8 +76,8 @@
     <sch:rule context="tei:*[@hand]">
       <sch:assert test="starts-with(@hand,'#')" role="error">@hand deve iniziare con «#».</sch:assert>
       <sch:assert test="substring-after(@hand,'#') = $noti" role="error">@hand rimanda a una mano non
-        dichiarata: «<sch:value-of select="@hand"/>». Le mani vanno dichiarate in &lt;handNotes&gt;
-        (header di corpus); se nuova, aggiungerla anche a $esterni.</sch:assert>
+        dichiarata: «<sch:value-of select="@hand"/>». Le mani vanno dichiarate nelle &lt;handNotes&gt;
+        del file (sono locali: #pen1, #pen2, #pen3, …).</sch:assert>
     </sch:rule>
 
     <sch:rule context="tei:ptr[@target]">

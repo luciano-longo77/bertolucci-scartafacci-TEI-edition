@@ -6,21 +6,31 @@
 
 ![TEI P5](https://img.shields.io/badge/TEI-P5-blue) ![Stato](https://img.shields.io/badge/stato-attiva-brightgreen) ![Documentazione](https://img.shields.io/badge/documentazione-CC%20BY%204.0-green) ![Testi](https://img.shields.io/badge/testi-%C2%A9%20protetti-lightgrey)
 
-## 3.1 `<handNotes>` / `<handNote>` (nell'header di corpus)
+## 3.1 `<handNotes>` / `<handNote>` (mani locali al file; vocabolario nell'header)
 
-Nel `<profileDesc>` dell'header di corpus si dichiarano le **mani/mezzi
-scrittori** del corpus: ogni mano riceve un identificativo, richiamato poi nel
-corpo del testo dagli interventi (`@hand`).
+L'header di corpus (`header/corpus-header.xml`) dichiara, nel suo `<profileDesc>`, il **vocabolario
+dei mezzi scrittori** (`@medium`): una `<handNote>` per mezzo (`medium-inchiostro-nero`,
+`medium-inchiostro-blu`, `medium-matita-grigia`, `medium-dattiloscritto`). Le **mani** vere e proprie
+(`#pen1`, `#pen2`, …) sono invece **locali a ciascun file**: ogni file le dichiara nelle proprie
+`<handNotes>` facendole puntare a uno di quei `@medium`, e lo stesso id può indicare un mezzo diverso
+in file diversi. Gli interventi del corpo le richiamano con `@hand`.
 
 ```xml
+<!-- header di corpus: vocabolario dei @medium -->
 <handNotes>
-  <handNote xml:id="pen1" medium="inchiostro-nero"  scribe="Bertolucci" script="handwritten"/>
-  <handNote xml:id="pen2" medium="matita-grigia"    scribe="Bertolucci" script="handwritten"/>
+  <handNote xml:id="medium-inchiostro-nero" scribe="Bertolucci" medium="inchiostro-nero"/>
+  <handNote xml:id="medium-matita-grigia"   scribe="Bertolucci" medium="matita-grigia"/>
+</handNotes>
+
+<!-- nel singolo file: mani locali che puntano a un @medium -->
+<handNotes>
+  <handNote xml:id="pen1" medium="inchiostro-nero" scribe="Bertolucci" script="handwritten"/>
+  <handNote xml:id="pen2" medium="matita-grigia"   scribe="Bertolucci" script="handwritten"/>
 </handNotes>
 ```
 
 - **`@xml:id`** — identificativo (`pen1`, `pen2`): è il «ponte» fra la
-  dichiarazione nell'header e i richiami in `<text><body>` (`hand="#pen1"`).
+  dichiarazione locale nel file e i richiami in `<text><body>` (`hand="#pen1"`).
 - **`@medium`** — mezzo scrittorio, da **vocabolario controllato** (§3.3).
 - **`@scribe`** — soggetto operante (qui sempre *Bertolucci*).
 

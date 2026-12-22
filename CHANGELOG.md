@@ -13,6 +13,20 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-22 — Allineamento documentale
+
+### Corretto
+- Allineata la documentazione al modello reale delle mani: le mani `#pen1`/`#pen2`/`#pen3` sono
+  **locali a ciascun file**, mentre l'header di corpus dichiara solo il vocabolario dei `@medium`.
+  Di conseguenza in `schema/bertolucci.isosch.sch` la variabile `$esterni` passa da `('pen1','pen2','LL')`
+  a `('LL')` (col commento riscritto), e sono stati riallineati `schema/README.md` §4 e
+  `documentation/03-mani-e-medium.md` §3.1.
+- `documentation/02-teiHeader.md`: l'esempio di `titleStmt` ora porta il titolo senza numero romano e
+  `<name xml:id="LL">`, come nell'header reale.
+- `documentation/06-struttura-del-testo.md` §6.1: l'esempio usa `<div>` semplice (nessuno dei file usa
+  `div type="poem"`).
+- `documentation/README.md`: aggiunta all'indice la voce `08-catalogo-autografi.md`.
+
 ## 2026-12-22
 
 ### Aggiunto

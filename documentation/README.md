@@ -34,6 +34,7 @@ allo **statuto attuale** dell'edizione e allo schema di progetto.
 5. [Fenomeni materiali e incertezza](05-fenomeni-materiali.md) — `space`, `gap`, `supplied`, `unclear`, `choice`, `retrace`, `hi`.
 6. [Struttura del testo](06-struttura-del-testo.md) — `body`/`div`, `head`, `lg`/`l`, `ab`.
 7. [Diritti e facsimili](07-diritti-e-facsimili.md) — testo non distribuito, immagini non esposte, due strati.
+8. [Catalogo degli autografi](08-catalogo-autografi.md) — tavola d'insieme del corpus, generata da `build/catalogo.py`.
 
 ## Nota sulla reingegnerizzazione
 
