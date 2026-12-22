@@ -65,6 +65,8 @@ def oscura_sottoalbero(el):
 
 # ---- oscura il testo nelle zone dell'opera; NON entra nelle note (il commento resta) ----
 def processa(el, dentro):
+    if not isinstance(el.tag, str):  # commento o PI: li toglie redigi(), ma il tail va oscurato dal genitore
+        return
     if ln(el) == "note":
         return                       # le note (commento) restano integre
     # <supplied resp="#LL"> fuori da una zona-opera: integrazione editoriale di METADATO
@@ -96,6 +98,12 @@ def redigi(path: Path) -> str:
     for c in root.xpath("//comment()"):          # via i commenti del master (possono citare versi)
         p = c.getparent()
         if p is not None:
+            if c.tail:                            # lxml rimuove anche il tail: va conservato
+                prev = c.getprevious()
+                if prev is not None:
+                    prev.tail = (prev.tail or "") + c.tail
+                else:
+                    p.text = (p.text or "") + c.tail
             p.remove(c)
     body = etree.tostring(root, encoding="unicode")
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + PI + NOTICE + body + "\n"

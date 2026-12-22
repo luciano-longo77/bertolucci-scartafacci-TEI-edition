@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="PreSirio_8" xml:lang="it">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Poema (4)</title>
+                <author>Attilio Bertolucci</author>
+                <respStmt>
+                    <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+                    <name>Luciano Longo.</name>
+                </respStmt>
+                </titleStmt>
+            
+            <publicationStmt>
+                <publisher>Luciano Longo</publisher>
+                <date>2015-2017</date>
+                
+                <availability status="restricted">
+                    <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+                    <p>Le immagini possono essere consultate in modalità off-line. </p>
+                </availability>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critical" anchored="true">
+                    <p>La poesia "Poema" si presenta su un foglio di carta di quaderno a righe di cm 15x20; 
+                        la carta contiene una prima poesia col titolo di "Poema" (incipit: "Come una nera rupe"). 
+                        La poesia consta di vv. 6. 
+                    </p>
+                </note>
+                <note type="biographical" anchored="true">Negli anni in cui è possibile datare la poesia, A. Bertolucci vive a Parma e frequenta l'Università.</note>
+                <note type="context" anchored="true">
+                    I testi confluiti nella prima raccolta di Attilio Bertolucci, "Sirio" (Parma, 1929), 
+                    in parte riportano la data dei due mesi prima della stampa della raccolta, e in parte la data del 1928. 
+                    Invece, alcuni testi conservati nella Busta II, serie II, fascicolo 1 «Poesie inedite precedenti SIRIO» 
+                    recano la data 1927; essi permettono così di attestare direttamente, e non solo ricavabile da fonti indirette, 
+                    una laboriosità scrittoria fin dal 1927. I testi precedenti la pubblicazione di "Sirio", datati o databili prima del 1928-1929, e non confluiti in una raccolta, 
+                    esibiscono generalmente i temi e le caratteristiche già presenti in Sirio, come l’atmosfera tipicamente crepuscolare (cfr. "Caffè"), 
+                    e la caratterizzazione mitizzante dello spazio intorno a Parma e alla sua campagna (cfr. "Come una rupe"; "Te cerco, silenziosa acqua di Lete").
+                </note>
+            </notesStmt>
+            <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-Au2-Spre">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, serie II, fascicolo 1</idno>
+                  <msName>Poesie inedite precedenti SIRIO</msName>
+                  <altIdentifier>
+                     <idno>Au2-Spre</idno>
+                     <note>Sezione: Poesie precedenti «Sirio» (1929)</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio di carta libero a righe di cm 15x20, scritto su entrambi i lati. Il manoscritto è vergato con inchiostro nero e riporta
+                     quattro poesie con lo stesso titolo: "Poema". Il manoscritto non presenta elementi di datazione. I quattro testi constano tutti
+                     di vv. 6. L’autografo è in pulito.</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Poema</title>
+                     <incipit>Fredda estasi di pietre</incipit>
+                     <explicit>Di lune lontane e vedove.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                  </msItem>
+                  <msItem n="II">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Poema</title>
+                     <incipit>Radura, chiara radura</incipit>
+                     <explicit>Misterioso pesante sonno dei meriggi.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                  </msItem>
+                  <msItem n="III">
+                     <locus>c. 1v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Poema</title>
+                     <incipit>Come una nera rupe</incipit>
+                     <explicit>Del vostro capo nero.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                  </msItem>
+                  <msItem n="IV">
+                     <locus>c. 1v</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>Poema</title>
+                     <incipit>Un grido fermo</incipit>
+                     <explicit>e nulla vede.</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="autografo">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero a righe</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>15</height>
+                              <width>20</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1">
+                           <p>Due testi per facciata, ciascuno di 6 versi in due terzine.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="handwritten" scope="major">
+                        <p>Vergato con inchiostro nero; in pulito.</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il manoscritto non presenta elementi di datazione.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>L'autografo, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+            <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+            <editorialDecl>
+                <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo 
+                    la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+                <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici; 
+                    si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+                <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+                <normalization>
+                    <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+                </normalization>
+            </editorialDecl>
+            <variantEncoding method="parallel-segmentation" location="internal"/>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="it">Lingua: Italiano</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>.</change>
+            <change>Il file è stato creato nel <date>Settembre del 2016</date> da <name> Luciano Longo.</name>
+                con il software "Oxygen XML Editor®".</change>
+            <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+                <list>
+                    <item>Settembre del 2016, poi nell'</item>
+                    <item>Ottobre del 2016, poi nel</item>
+                    <item>Novembre del 2016.</item>
+                </list>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <div rend="witness">
+                <listWit>
+                    <witness xml:id="txt-c">Tc (Edizione critica);</witness>
+                    <witness xml:id="txt-1">tb0 (prima stesura del testo).</witness>
+                </listWit>
+            </div>
+        </front>
+        <body>
+            <pb n="c. 1v"/>
+            <div> 
+                <head>
+                    <supplied resp="#LL">c. 1v</supplied>
+                    <note type="physical">L'autografo nella c. 1r presenta una numerazione (2); assente nel verso della carta.
+                        La carta contiene una seconda poesia col titolo di "Poema".</note>
+                    <lb/>
+                </head>
+            </div>
+            <div>
+                <head rend="center">Poema
+                    <note type="metrical">La poesia è composta da due strofe di terzine.</note>
+                </head>
+                <lb/> 
+                
+                <lg type="stanza">
+                    <lg type="terzina">
+                        <l n="1">▒▒▒<lb/></l>
+                        <l n="2">▒▒▒<lb/></l>
+                        <l n="3">▒▒▒<lb/></l>
+                    </lg>
+                </lg>
+                
+                <lg type="stanza">
+                    <lg type="terzina">
+                        <l n="4">▒▒▒<lb/></l>
+                        <l n="5">▒▒▒<lb/></l>
+                        <l n="6">▒▒▒<lb/> </l>
+                    </lg>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

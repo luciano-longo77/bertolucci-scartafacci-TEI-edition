@@ -13,6 +13,50 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-22
+
+### Aggiunto
+- **Lotto 8 migrato**: Ds1 «Il passero», collazione dei tre testimoni AuIn22 → AuIn23 → Ds1 (un `msDesc`
+  per testimone: `ms-AuIn22` e `ms-AuIn23` sono condivisi, identici, con AuIn24; `ms-Ds1` descrive il
+  dattiloscritto numerato 25), e Ds2 «I due gatti», primo dattiloscritto del corpus migrato con la mano
+  dichiarata `medium="dattiloscritto"`; `ms-Ds2` è un foglio condiviso con un secondo `msItem`, «È
+  arrivato l’inverno», edito nella «Lucertola di Casarola» e non compreso in questa unità di edizione.
+- **Lotto 9 migrato**: le otto poesie precedenti «Sirio» (Busta II, serie II, fascicolo 1), su due
+  autografi descritti ciascuno da un `msDesc` condiviso: `ms-Au1-Spre` per PreSirio_1-4 («Caffè», «Come
+  una rupe», «Te cerco, silenziosa acqua di Lete», «Nessuna grazia m’offusca») e `ms-Au2-Spre` per
+  PreSirio_5-8 (quattro testi intitolati «Poema»).
+
+### Corretto
+- **Ds1** — completata la lettura di `#txt22-3` al v. 3, che riportava la sola aggiunta «il passero»;
+  al v. 9 tolto il `#txt22-c` ripetuto nel `@wit` e aggiunto `#txt22-3`, che mancava dall’`<app>`;
+  refuso «AuIn222 → AuIn232» → «AuIn22 → AuIn23» nella nota critica.
+- **Ds2** — `idno` del `msDesc` riportato al numero del dattiloscritto («fascicolo 4,57», non «4,2»);
+  altezza del foglio 20 → 20,5 cm, come nella descrizione; `lg/@type` «tertain» → «terzina»; il «6» di
+  mano dell’autore, in alto al centro, non è più marcato `margin-topright` ma `top-centre`; tolto il `@medium` composito
+  dal `handNote` del `msDesc`.
+- **PreSirio_6** — l’inquadratura di «Solenne» (v. 2), che non muta la lezione, esce dall’apparato e
+  resta in linea con una nota fisica, come le rivergature (00 §4); **PreSirio_3** — tolto
+  `<ab><date>Senza data</date></ab>`, che faceva passare per trascritta una dicitura del curatore;
+  **PreSirio_7-8** — la nota fisica non sta più dentro `<supplied>`; sigle «A1-Sprae»/«Au2-Sprae»
+  riportate ad «Au1-Spre»/«Au2-Spre».
+- **AuIn50** — `<supplied>` della c. 1r con `resp="#LL"` (lo specimen del 21/12 ne era privo).
+- **Refusi di dato chiusi nei nuovi file**: `@type` «substition» → «substitution»; `@place` «above» →
+  «supralinear», «margin_left» → «margin-left»; `note type="contexual"` → «context»; `@type`
+  « critical» con spazio iniziale → «critical»; `@medium` «black_ink_2», «datt_ink_1»,
+  «grey_pencil_1» ricondotti al vocabolario controllato.
+- **`build/redact.py`** — un commento XML dentro il documento faceva fallire la redazione, e rimuovendo i
+  commenti se ne perdeva il testo che li seguiva; **`build/catalogo.py`** — nelle collazioni contava
+  come stratigrafie i testi critici di ogni testimone (`txt46-c`…) e prendeva segnatura, data e
+  dimensioni dal primo autografo collazionato invece che da quello eponimo; il catalogo dichiara ora la
+  cartella da cui è generato.
+- **Licenze** — `documentation/07-diritti-e-facsimili.md` allineata al README (codice MIT, documentazione e contenuti del curatore CC BY 4.0, testo e immagini esclusi); aggiunti `LICENSE` (MIT) e `LICENSE-CC-BY-4.0`, citati nel README.
+
+### Rimosso
+- Artefatti del modello «Versioning Machine» nei dieci file (`facsimile`/`graphic`, `pb ed/facs`,
+  `extent`/`distributor`/`pubPlace`, `projectDesc`/`refsDecl` vuoti, `msDesc` e `facsimile` commentati,
+  tabelle di composizione in `sourceDesc`), la nota `type="render"` (Ds1) e i crediti di supervisione e
+  di sponsorizzazione dal `titleStmt`.
+
 ## 2026-12-21
 
 ### Aggiunto

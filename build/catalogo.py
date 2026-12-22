@@ -36,11 +36,17 @@ def scheda(path: Path):
     r = etree.parse(str(path)).getroot()
     sigla = r.get(XML_ID) or path.stem
     titolo = txt(r.find(f".//{T}titleStmt/{T}title")) or "—"
-    segnatura = txt(r.find(f".//{T}msIdentifier/{T}idno")) or "—"
-    od = r.find(f".//{T}origin//{T}origDate")
-    data = txt(od) if od is not None else txt(r.find(f".//{T}support//{T}date"))
+    # nelle collazioni la scheda descrive l'autografo eponimo (ms-<sigla>), non il primo collazionato
+    md = r.find(f".//{T}msDesc[@{XML_ID}='ms-{sigla}']")
+    if md is None:
+        md = r.find(f".//{T}msDesc")
+    if md is None:
+        md = r
+    segnatura = txt(md.find(f".//{T}msIdentifier/{T}idno")) or "—"
+    od = md.find(f".//{T}origin//{T}origDate")
+    data = txt(od) if od is not None else txt(md.find(f".//{T}support//{T}date"))
     anno = anno_di(data)
-    dim = r.find(f".//{T}dimensions")
+    dim = md.find(f".//{T}dimensions")
     if dim is not None:
         h = txt(dim.find(f"{T}height")); w = txt(dim.find(f"{T}width")); u = dim.get("unit") or ""
         dimensioni = f"{h}×{w} {u}".strip() if (h or w) else "—"
@@ -49,17 +55,17 @@ def scheda(path: Path):
     ns = [int(m.group()) for l in r.iter(T + "l")
           for m in [re.fullmatch(r"\d+", (l.get("n") or "").strip())] if m]
     versi = max(ns) if ns else "—"
-    stratigrafie = sum(1 for w in r.iter(T + "witness") if (w.get(XML_ID) or "") != "txt-c")
+    stratigrafie = sum(1 for w in r.iter(T + "witness") if not (w.get(XML_ID) or "").endswith("-c"))  # txt-c, txt46-c…: testi critici
     return dict(sigla=sigla, titolo=titolo, segnatura=segnatura,
                 anno=anno, dimensioni=dimensioni, versi=versi, stratigrafie=stratigrafie)
 
-def genera_md(schede):
+def genera_md(schede, fonte="texts/"):
     schede = sorted(schede, key=lambda s: s["sigla"])
     manoscritti = {s["segnatura"] for s in schede}
     oggi = datetime.date.today().isoformat()
     o = []
     o.append("# Catalogo degli autografi — «Scartafacci» di Attilio Bertolucci\n")
-    o.append(f"*Generato il {oggi} da `build/catalogo.py` dai master in `texts/` · "
+    o.append(f"*Generato il {oggi} da `build/catalogo.py` dai file in `{fonte}` · "
              f"{len(manoscritti)} manoscritti, {len(schede)} componimenti. Autore: Attilio Bertolucci.*\n")
     o.append("| Testimone | Componimento | Anno | Segnatura | Dimensioni | Versi | Stratigrafie | TEI |")
     o.append("|---|---|---|---|---:|---:|---:|:--:|")
@@ -83,7 +89,7 @@ def main():
     files = sorted(src.glob("*.xml")) if src.is_dir() else [src]
     if not files:
         sys.exit("Nessun file .xml trovato.")
-    md = genera_md([scheda(f) for f in files])
+    md = genera_md([scheda(f) for f in files], (src.as_posix().rstrip("/") + "/") if src.is_dir() else src.name)
     if args.out:
         Path(args.out).parent.mkdir(parents=True, exist_ok=True)
         Path(args.out).write_text(md, encoding="utf-8")

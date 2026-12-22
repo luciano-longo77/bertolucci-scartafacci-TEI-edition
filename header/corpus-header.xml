@@ -70,6 +70,19 @@
   </profileDesc>
 
   <revisionDesc>
+    <change when="2026-12-22" who="#LL">Migrati il lotto 8 e il lotto 9. Ds1 «Il passero» collaziona i
+      tre testimoni AuIn22, AuIn23 e Ds1 con un msDesc per ciascuno (ms-AuIn22 e ms-AuIn23 condivisi
+      con AuIn24, ms-Ds1 per il dattiloscritto numerato 25); Ds2 «I due gatti» è il primo dattiloscritto
+      migrato, con la mano dichiarata medium="dattiloscritto" e un msDesc condiviso con «È arrivato
+      l’inverno», fuori da questa unità. Le otto poesie precedenti «Sirio» (PreSirio_1-8, Busta II,
+      serie II, fascicolo 1) sono descritte da due msDesc condivisi, ms-Au1-Spre e ms-Au2-Spre. In Ds1
+      è stata completata la lettura di txt22-3 al v. 3 e riparato il @wit del v. 9 (sigla ripetuta,
+      testimone mancante); in Ds2 l’idno è stato riportato al numero del dattiloscritto (57) e
+      l’altezza del foglio a 20,5 cm; in PreSirio_6 l’inquadratura di una parola, che non muta la
+      lezione, è uscita dall’apparato; in PreSirio_3 è stata tolta una data «Senza data» codificata come
+      trascrizione. AuIn50 ha ricevuto il resp="#LL" mancante sul supplied. Chiusi i consueti refusi di
+      dato e rimossi gli artefatti del modello «Versioning Machine». Corretti build/redact.py (commenti
+      XML nel documento) e build/catalogo.py (stratigrafie e segnatura delle collazioni).</change>
     <change when="2026-12-21" who="#LL">Migrati AuIn48 «Luna nel vento», AuIn56 «Soccorrimi mio
       Dio», AuIn59 «Non è più tempo di violette» e AuIn63 «Prendete la via dei campi», e le due
       collazioni rese con un msDesc per ciascun autografo collazionato: AuIn47 «O anni lontani

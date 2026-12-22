@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/bertolucci.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/bertolucci.isosch.sch"
+            type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- SPECIMEN PUBBLICO — testo-edizione (versi e apparato) OSCURATO (▒).
+     Identificazione (titolo/incipit/explicit) e commento del curatore conservati
+     (diritto di citazione). Generato da build/redact.py dal master privato. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Ds2" xml:lang="it">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>I due gatti</title>
+                <respStmt>
+                    <resp>Trascrizione, codifica, annotazioni ed edizione critica a cura di </resp>
+                    <name>Luciano Longo.</name>
+                </respStmt>
+                </titleStmt>
+            <publicationStmt>
+                <publisher>Luciano Longo</publisher>
+                <date>2015-2017</date>
+                <availability status="restricted">
+                    <p>Questa poesia è riproducibile solo a scopo dimostrativo.</p>
+                    <p>Le immagini possono essere consultate in modalità off-line. </p>
+                </availability>
+            </publicationStmt>
+            <notesStmt>
+                <note type="critical" anchored="true">
+                    <p>Il dattiloscritto Ds2 è conservato presso l’Archivio di Stato di Parma, "Archivio della Letteratura-Archivio Bertolucci" 
+                        nella sezione «Poesie inedite degli anni tra le due guerre e del primo dopoguerra», Busta II, fascicolo 4.
+                        Ds2 contiene il testo inedito "I due gatti", e la poesia "È arrivato l’inverno" pubblicata nella silloge "La lucertola di Casarola" del 1997 
+                        (Milano, Garzanti).
+                        Il dattiloscritto è in pulito tranne una correzione a penna al v. 3 per un errore di battitura. </p>
+                </note>
+                <note type="biographical" anchored="true">
+                    Negli anni in cui può essere datata la poesia (1930-1940), A. Bertolucci ha già pubblicato la prima raccolte di poesie, 
+                    "Sirio" (Minardi, Parma, 1929), e probabilmente ha già composto parte delle poesie 
+                    che confluiranno poi nella raccolta "Fuochi in Novembre" (Minardi, Parma, 1934). 
+                    Infatti il nucleo fondante della raccolta del 1934, verrà scritto dal poeta tra il 1932-1934 
+                    durante un periodo di malattia (pleurite). In questi anni Bertolucci si iscrive alla Facoltà di Giurisprudenza a Parma. 
+                    Nel 1935 si sposterà a Bologna alla Facoltà di Lettere.</note>
+                <note type="context" anchored="true">
+                    La raccolta edita nel 1934, "Fuochi in Novembre" (Minardi, Parma, 1934), 
+                    in parte non presenta più il crepuscolarismo epigonale di "Sirio" (Minardi, Parma, 1929).</note>
+            </notesStmt>
+            <sourceDesc>
+            <msDesc xml:lang="it" xml:id="ms-Ds2">
+               <msIdentifier>
+                  <country><name type="place">Italia</name></country>
+                  <region><name type="place">Emilia Romagna</name></region>
+                  <settlement><name type="place">Parma</name></settlement>
+                  <institution>Archivio di Stato</institution>
+                  <repository>Fondo Attilio Bertolucci</repository>
+                  <collection>Carte Attilio Bertolucci</collection>
+                  <idno>Busta II, fascicolo 4,57</idno>
+                  <msName>Poesie inedite degli anni tra le due guerre e del primo dopoguerra</msName>
+                  <altIdentifier>
+                     <idno>Ds2</idno>
+                     <note>Sezione: Autografi inediti (dattiloscritti)</note>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Foglio dattiloscritto di carta libero di cm 20,5x21,5, contiene i testi "I due gatti" e "È arrivato l’inverno".
+                     Il documento è numerato con l’arabico 57; esso reca al centro il numero sei (6) e non presenta indicazione cronologica.
+                     La poesia "I due gatti" consta di vv. 11; il testo "È arrivato l’inverno" è formato da vv. 16. Il dattiloscritto è in pulito,
+                     tranne una correzione a penna al v. 3 e una in battuta al v. 8 di "I due gatti".</summary>
+                  <msItem n="I">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>I due gatti</title>
+                     <incipit>Giocavano come acrobati</incipit>
+                     <explicit>Con dei dolci occhi ipocriti di donna…</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                  </msItem>
+                  <msItem n="II">
+                     <locus>c. 1r</locus>
+                     <author cert="high" key="Att_Bert">Attilio Bertolucci</author>
+                     <title>È arrivato l’inverno</title>
+                     <incipit>È arrivato l’inverno</incipit>
+                     <explicit>è fiorita la prima neve</explicit>
+                     <textLang mainLang="it">Italian</textLang>
+                     <note>La poesia è pubblicata nella silloge "La lucertola di Casarola" del 1997 (Milano, Garzanti); non è compresa in questa unità di edizione.</note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="dattiloscritto">
+                     <supportDesc material="paper">
+                        <support><p><material>foglio di carta libero dattiloscritto</material></p></support>
+                        <extent>
+                           <dimensions scope="all" type="foglio" unit="cm">
+                              <height>20,5</height>
+                              <width>21,5</width>
+                           </dimensions>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="1" ruledLines="11">
+                           <p>"I due gatti": testo scritto su una colonna di 11 versi.</p>
+                        </layout>
+                        <layout columns="1" ruledLines="16">
+                           <p>"È arrivato l’inverno": testo scritto su una colonna di 16 versi.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scribe="Attilio_Bertolucci" script="typewritten" scope="major">
+                        <p>Il testo è dattiloscritto, con una correzione a penna (inchiostro nero) al v. 3 di "I due gatti".</p>
+                     </handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <p>Il dattiloscritto non presenta indicazione cronologica.</p>
+                  </origin>
+               </history>
+               <additional>
+                  <surrogates>
+                     <p>Il dattiloscritto, riprodotto in formato jpeg, è consultabile presso l'Archivio di Stato di Parma.</p>
+                  </surrogates>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>La trascrizione è in linea con le indicazione della TEI (P5) ed è conforme alla sintassi XML.</p>
+            <p>Il modello di marcatura dell’edizione digitale, è basato sulla TEI P5 adattato alle esigenze delle presente edizione. </p>
+            <editorialDecl>
+                <p>Questo documento utilizza il sistema di codifica della TEI P5; la codifica dell'apparato critico avviene secondo 
+                    la metodologia "parallel segmentation" presentata da Versioning Machine®.</p>
+                <p>La DTD è costruita sulla base delle indicazioni della TEI P5 riguardante i testi poetici; 
+                    si utilizza il tagset riguardante il linking, figures, analysis, transcr., textcrit. </p>
+                <p>La numerazione dei versi non è presente nell'autografo; essa viene inserita come integrazione editoriale (ex: l n="1")</p>
+                <normalization>
+                    <p>Si è mantenuta la maiuscola all'inizio del capoverso; allo stesso modo si è conservato il sistema interpuntivo.</p>
+                </normalization>
+            </editorialDecl>
+            <variantEncoding method="parallel-segmentation" location="internal"/>
+        </encodingDesc>
+        <profileDesc>
+            <handNotes>
+                <handNote xml:id="pen1" scribe="Bertolucci" medium="dattiloscritto" script="typewritten">Battitura a macchina, compresa la correzione in battuta al v. 8.</handNote>
+                <handNote xml:id="pen2" scribe="Bertolucci" medium="inchiostro-nero" script="handwritten">Inchiostro nero (nella matrice: «black_ink_2»), correzione a penna al v. 3.</handNote>  
+            </handNotes>
+            <langUsage>
+                <language ident="it">Lingua: Italiano</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change>Gli interventi integrativi e correttivi sono a cura di <name>Luciano Longo</name>,
+                <date>2016</date>.</change>
+            <change>Il file è stato creato nel <date>Dicembre del 2016</date> da <name> Luciano Longo</name>
+                con il software "Oxygen-XML Editor®"</change>
+            <change> La prima revisione del testo, a cura di <name>Luciano Longo,</name> è avvenuta nel
+                <list>
+                    <item>Dicembre del 2016.</item>
+                </list>
+            </change>
+        </revisionDesc>
+    </teiHeader> 
+    <text>
+        <front>
+            <div rend="witness">
+                <listWit>
+                    <witness xml:id="txt-c">Tc, Edizione critica</witness>
+                    <witness xml:id="txt-1">tb0 prima stesura del testo</witness>
+                    <witness xml:id="txt-2">Tb0 interv. correttivi su tb0</witness>
+                </listWit>
+            </div>
+        </front>
+        <body>
+            <pb n="c. 1r"/>
+            <div>
+                <head>
+                    <fw type="sig" place="margin-topright">57
+                        <note type="physical">L'autografo è numerato in alto a destra a matita con l’arabico 56 dal curatore dell'Archivio Bertolucci.</note>
+                    </fw>
+                    <fw type="sig" place="top-centre">6
+                        <note type="physical">L'autografo è numerato in alto a centro con il numero 6 da Bertolucci.</note>
+                    </fw>
+                    <lb/>
+                </head>
+            </div>
+            <div>
+                    <head rend="center">
+                        <app>
+                            <rdg wit="#txt-c">▒▒▒</rdg>
+                            <rdg wit="#txt-1 #txt-2"><hi rend="underline">▒▒▒</hi></rdg>
+                            <note type="critical">La poesia è composta da 3 strofe; la I e la III di quartine, la II di terzine.</note>                    
+                        </app>
+                    </head>
+                    <lb/>
+                    <lg n="1" type="stanza">
+                        <lg n="1" type="quatrain">
+                            <l n="1">▒▒▒<lb/></l>
+                            <l n="2">▒▒▒<lb/></l>
+                            <l n="3">▒▒▒ 
+                                <app>
+                                    <rdg wit="#txt-c">▒▒▒</rdg>
+                                    <rdg wit="#txt-1">▒▒▒</rdg>
+                                    <rdg wit="#txt-2">▒▒▒<del rend="overstrike" hand="#pen2">▒▒▒</del>
+                                    <add place="margin-left" type="substitution" hand="#pen2">▒▒▒</add>▒▒▒</rdg>
+                                    <note type="critical">Il dattiloscritto presenta una correzione a inchiostro scuro su "foflie"; la "f-" a inchiostro è posta sul margine sinistro. 
+                                        La correzione è su un errore di battitura.</note>                                    
+                                </app>
+                                <lb/></l>
+                            <l n="4"> ▒▒▒<lb/></l>
+                        </lg>
+                    </lg>
+                    <lg n="2" type="stanza">
+                        <lg n="2" type="terzina">
+                            <l n="5">▒▒▒<lb/></l>
+                            <l n="6">▒▒▒<lb/></l>
+                            <l n="7">▒▒▒<lb/></l>
+                        </lg>
+                    </lg>
+                    <lg n="3" type="stanza">
+                        <lg n="3" type="quatrain">
+                            <l n="8">▒▒▒ 
+                                <app>
+                                    <rdg wit="#txt-c">▒▒▒</rdg>
+                                    <rdg wit="#txt-1">▒▒▒</rdg>
+                                    <rdg wit="#txt-2"><del rend="overstrike" hand="#pen1">▒▒▒</del>
+                                        <add place="inline" type="substitution" hand="#pen1">▒▒▒</add>▒▒▒</rdg>
+                                    <note type="critical">Il dattiloscritto presenta una correzione di un errore di battitura: "lll'improvviso" viene corretto in "all'improvviso.</note>                                    
+                                </app>
+                                <lb/></l>
+                            <l n="9">▒▒▒<lb/></l>
+                            <l n="10">▒▒▒<lb/></l>
+                            <l n="11">▒▒▒<lb/></l>
+                        </lg>
+                    </lg>
+            </div>
+        </body>
+    </text>
+</TEI>

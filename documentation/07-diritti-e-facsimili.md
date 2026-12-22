@@ -14,9 +14,10 @@ perduto*, a cura di P. Lagazzi e G. Palli Baroni, Diabasis, 2014. **Non è
 distribuito** nell'edizione digitale pubblica. La documentazione può citare
 **brevi frammenti** a fini di studio e critica (art. 70, l. 633/1941).
 
-> **Licenze.** La **documentazione** e il **metodo** (schede, schema, strumenti)
+> **Licenze.** Il **codice** (ODD, schemi derivati, script, fogli di trasformazione)
+> è rilasciato con licenza MIT; la **documentazione** e i **contenuti del curatore**
 > sono rilasciati CC BY 4.0. Il **testo poetico** e le **immagini** dei
-> manoscritti **non** rientrano in questa licenza: restano tutelati e non
+> manoscritti **non** rientrano in queste licenze: restano tutelati e non
 > distribuiti.
 
 ## 7.2 Facsimili

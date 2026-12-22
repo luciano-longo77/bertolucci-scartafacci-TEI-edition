@@ -85,9 +85,10 @@ il riferimento metodologico dell'edizione.
 
 ## Licenza
 
-- **Codice** (ODD, script, fogli di trasformazione): licenza MIT.
+- **Codice** (ODD, script, fogli di trasformazione): licenza MIT, testo in [`LICENSE`](LICENSE).
 - **Contenuti originali del curatore** (documentazione, descrizione dei manoscritti,
-  apparato, note): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  apparato, note): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), rinvio in
+  [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0).
 - **Testo di Attilio Bertolucci:** © aventi diritto; non incluso e non licenziato in
   questa sede.
 
