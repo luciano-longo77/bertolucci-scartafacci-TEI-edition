@@ -13,6 +13,32 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-27
+
+### Aggiunto
+- **`documentation/09-stato-migrazione.md`** — resoconto della migrazione dal modello «Versioning
+  Machine» al modello di progetto: corpus per lotti, modelli di descrizione, esito delle prove.
+
+### Cambiato
+- `README.md` e `documentation/README.md`: la migrazione è indicata come conclusa, con rinvio alla
+  scheda 09, aggiunta all'indice.
+
+### Corretto
+- **Rettifica della voce del 2026-12-21**: AuIn59 non è il primo autografo del corpus migrato vergato
+  a matita; lo precedono AuIn9_2 (2026-12-12), AuIn13_2 e AuIn17 (2026-12-13). In AuIn1, AuIn4, AuIn5,
+  AuIn13_1, AuIn21_2 e Ds1 la matita grigia è dichiarata per i soli interventi successivi alla stesura.
+- **AuIn9_3, AuIn9_4, AuIn9_5** — rilevata un'omissione della migrazione: le matrici dichiaravano la
+  mano a matita nelle `handNotes` (senza richiami `@hand`), gli specimen non la riportano. La
+  descrizione del manoscritto conserva l'indicazione «vergato a matita». Gli specimen restano invariati.
+- **`build/catalogo.py`** — quando l'autografo eponimo di una collazione raccoglie più testi, la scheda
+  prendeva segnatura e dimensioni dal primo testimone collazionato: AuIn21_1 passa da 4,18 a 4,21
+  (15×21 cm), AuIn32_2 da 4,31 a 4,32 (22×37 cm). I manoscritti si contano per `xml:id` del `msDesc` e
+  non più per segnatura, che univa i due autografi PreSirio. Rigenerato
+  `documentation/08-catalogo-autografi.md`; il totale resta di 46 manoscritti, perché i due difetti si
+  compensavano.
+- `documentation/09-stato-migrazione.md` §9.2: il testimone critico è `txt-c` nei testi singoli e
+  `txtNN-c` nelle nove collazioni.
+
 ## 2026-12-22 — Allineamento documentale
 
 ### Corretto

@@ -71,9 +71,11 @@ In programma: `analysis/` (statistiche delle varianti) e `CITATION.cff` + DOI.
 
 Reingegnerizzazione dal precedente modello *Versioning Machine* **consolidata**:
 header di corpus unico, vocabolari controllati e schema di progetto (ODD) con
-Schematron e CI sono **attivi**. È in corso la **migrazione** dei file del corpus
-al nuovo modello (strato privato). La documentazione tecnica in `documentation/` è
-il riferimento metodologico dell'edizione.
+Schematron e CI sono **attivi**. La **migrazione** dei file del corpus al nuovo
+modello è **conclusa**; il resoconto è in
+[`documentation/09-stato-migrazione.md`](documentation/09-stato-migrazione.md).
+La documentazione tecnica in `documentation/` è il riferimento metodologico
+dell'edizione.
 
 ## Come citare
 

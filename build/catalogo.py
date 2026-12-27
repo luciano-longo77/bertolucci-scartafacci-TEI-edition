@@ -36,8 +36,11 @@ def scheda(path: Path):
     r = etree.parse(str(path)).getroot()
     sigla = r.get(XML_ID) or path.stem
     titolo = txt(r.find(f".//{T}titleStmt/{T}title")) or "—"
-    # nelle collazioni la scheda descrive l'autografo eponimo (ms-<sigla>), non il primo collazionato
+    # nelle collazioni la scheda descrive l'autografo eponimo (ms-<sigla>), non il primo collazionato;
+    # se l'autografo raccoglie più testi il suo id è senza numero del testo (AuIn32_2 → ms-AuIn32)
     md = r.find(f".//{T}msDesc[@{XML_ID}='ms-{sigla}']")
+    if md is None:
+        md = r.find(f".//{T}msDesc[@{XML_ID}='ms-{sigla.split('_')[0]}']")
     if md is None:
         md = r.find(f".//{T}msDesc")
     if md is None:
@@ -56,12 +59,12 @@ def scheda(path: Path):
           for m in [re.fullmatch(r"\d+", (l.get("n") or "").strip())] if m]
     versi = max(ns) if ns else "—"
     stratigrafie = sum(1 for w in r.iter(T + "witness") if not (w.get(XML_ID) or "").endswith("-c"))  # txt-c, txt46-c…: testi critici
-    return dict(sigla=sigla, titolo=titolo, segnatura=segnatura,
+    return dict(sigla=sigla, titolo=titolo, segnatura=segnatura, ms=md.get(XML_ID) or segnatura,
                 anno=anno, dimensioni=dimensioni, versi=versi, stratigrafie=stratigrafie)
 
 def genera_md(schede, fonte="texts/"):
     schede = sorted(schede, key=lambda s: s["sigla"])
-    manoscritti = {s["segnatura"] for s in schede}
+    manoscritti = {s["ms"] for s in schede}  # xml:id del msDesc: una segnatura può comprendere più autografi
     oggi = datetime.date.today().isoformat()
     o = []
     o.append("# Catalogo degli autografi — «Scartafacci» di Attilio Bertolucci\n")
@@ -76,7 +79,8 @@ def genera_md(schede, fonte="texts/"):
     o.append("")
     o.append("> «Testimone» è la sigla dell'autografo; «Stratigrafie» conta le fasi redazionali, "
              "esclusa l'edizione critica (Tc). Più componimenti con la stessa segnatura appartengono "
-             "allo stesso manoscritto (così AuIn2 e AuIn2_2, le due carte dell'autografo 2). "
+             "allo stesso manoscritto (così AuIn2 e AuIn2_2, le due carte dell'autografo 2), tranne i testi "
+             "PreSirio, che sotto un'unica segnatura comprendono due autografi (PreSirio_1-4 e PreSirio_5-8). "
              "Il link «TEI» punta allo specimen pubblico (testo oscurato).")
     o.append("")
     return "\n".join(o)

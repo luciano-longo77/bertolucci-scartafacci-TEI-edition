@@ -35,11 +35,12 @@ allo **statuto attuale** dell'edizione e allo schema di progetto.
 6. [Struttura del testo](06-struttura-del-testo.md) — `body`/`div`, `head`, `lg`/`l`, `ab`.
 7. [Diritti e facsimili](07-diritti-e-facsimili.md) — testo non distribuito, immagini non esposte, due strati.
 8. [Catalogo degli autografi](08-catalogo-autografi.md) — tavola d'insieme del corpus, generata da `build/catalogo.py`.
+9. [Stato della migrazione](09-stato-migrazione.md) — resoconto del passaggio dal modello *Versioning Machine*: corpus per lotti, modelli di descrizione, esito delle prove.
 
 ## Nota sulla reingegnerizzazione
 
 L'edizione ha **abbandonato** gli strumenti legati a *Versioning Machine* e
 consolidato: header di corpus unico, vocabolari controllati, validazione via
 ODD/Schematron con integrazione continua. L'apparato **senza `<lem>`** non è in
-discussione: è statuto dell'edizione. Resta da completare la **migrazione** dei
-file ancora nel vecchio impianto (strato privato).
+discussione: è statuto dell'edizione. La **migrazione** dei file dal vecchio
+impianto è conclusa (vedi [09 – Stato della migrazione](09-stato-migrazione.md)).

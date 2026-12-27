@@ -1,6 +1,6 @@
 # Catalogo degli autografi — «Scartafacci» di Attilio Bertolucci
 
-*Generato il 2026-12-22 da `build/catalogo.py` dai file in `specimen/` · 46 manoscritti, 60 componimenti. Autore: Attilio Bertolucci.*
+*Generato il 2026-12-27 da `build/catalogo.py` dai file in `specimen/` · 46 manoscritti, 60 componimenti. Autore: Attilio Bertolucci.*
 
 | Testimone | Componimento | Anno | Segnatura | Dimensioni | Versi | Stratigrafie | TEI |
 |---|---|---|---|---:|---:|---:|:--:|
@@ -17,7 +17,7 @@
 | AuIn17 | Canovaccio | 1935 | Busta II, fascicolo 4,17 | 22×30 cm | 30 | 2 | [TEI](../specimen/AuIn17.public.xml) |
 | AuIn18_1 | Come al mattino | 1935 | Busta II, fascicolo 4,18 | 15×20 cm | 16 | 2 | [TEI](../specimen/AuIn18_1.public.xml) |
 | AuIn2 | Amore | 1931 | Busta II, fascicolo 4,2 | 15×20 cm | 18 | 4 | [TEI](../specimen/AuIn2.public.xml) |
-| AuIn21_1 | Dodici Maggio | 1935 | Busta II, fascicolo 4,18 | 15×20 cm | 12 | 7 | [TEI](../specimen/AuIn21_1.public.xml) |
+| AuIn21_1 | Dodici Maggio | 1935 | Busta II, fascicolo 4,21 | 15×21 cm | 12 | 7 | [TEI](../specimen/AuIn21_1.public.xml) |
 | AuIn21_2 | Luna in autunno | 1935 | Busta II, fascicolo 4,21 | 15×21 cm | 6 | 2 | [TEI](../specimen/AuIn21_2.public.xml) |
 | AuIn24 | Al pomeriggio radioso | / | Busta II, fascicolo 4,24 | 15×20 cm | 12 | 7 | [TEI](../specimen/AuIn24.public.xml) |
 | AuIn26 | Felici, rondini portate dal vento | 1936 | Busta II, fascicolo 4,26 | 10,5×35 cm | 8 | 3 | [TEI](../specimen/AuIn26.public.xml) |
@@ -28,7 +28,7 @@
 | AuIn3 | A una ballerina di tango | 1931 | Busta II, fascicolo 4,3 | 15×20 cm | 20 | 3 | [TEI](../specimen/AuIn3.public.xml) |
 | AuIn30 | Già l’uccellino del freddo | / | Busta II, fascicolo 4,30 | 10×15 cm | 4 | 1 | [TEI](../specimen/AuIn30.public.xml) |
 | AuIn32_1 | Luna e nuvole | / | Busta II, fascicolo 4,32 | 22×37 cm | 6 | 1 | [TEI](../specimen/AuIn32_1.public.xml) |
-| AuIn32_2 | Monologo di Giovanna | / | Busta II, fascicolo 4,31 | 19×14,5 cm | 18 | 3 | [TEI](../specimen/AuIn32_2.public.xml) |
+| AuIn32_2 | Monologo di Giovanna | / | Busta II, fascicolo 4,32 | 22×37 cm | 18 | 3 | [TEI](../specimen/AuIn32_2.public.xml) |
 | AuIn33 | Primavera e morte | / | Busta II, fascicolo 4,33 | 21,5×15 cm | 9 | 1 | [TEI](../specimen/AuIn33.public.xml) |
 | AuIn34 | Con ritmo uguale, sempre le stesse parole | / | Busta II, fascicolo 4,34 | 15×20,5 cm | 16 | 3 | [TEI](../specimen/AuIn34.public.xml) |
 | AuIn35 | Avevo dormito a lungo, senza sogni | / | Busta II, fascicolo 4,35 | 15×14 cm | 12 | 1 | [TEI](../specimen/AuIn35.public.xml) |
@@ -65,4 +65,4 @@
 | PreSirio_7 | Poema (3) | / | Busta II, serie II, fascicolo 1 | 15×20 cm | 6 | 1 | [TEI](../specimen/PreSirio_7.public.xml) |
 | PreSirio_8 | Poema (4) | / | Busta II, serie II, fascicolo 1 | 15×20 cm | 6 | 1 | [TEI](../specimen/PreSirio_8.public.xml) |
 
-> «Testimone» è la sigla dell'autografo; «Stratigrafie» conta le fasi redazionali, esclusa l'edizione critica (Tc). Più componimenti con la stessa segnatura appartengono allo stesso manoscritto (così AuIn2 e AuIn2_2, le due carte dell'autografo 2). Il link «TEI» punta allo specimen pubblico (testo oscurato).
+> «Testimone» è la sigla dell'autografo; «Stratigrafie» conta le fasi redazionali, esclusa l'edizione critica (Tc). Più componimenti con la stessa segnatura appartengono allo stesso manoscritto (così AuIn2 e AuIn2_2, le due carte dell'autografo 2), tranne i testi PreSirio, che sotto un'unica segnatura comprendono due autografi (PreSirio_1-4 e PreSirio_5-8). Il link «TEI» punta allo specimen pubblico (testo oscurato).
