@@ -270,7 +270,7 @@
                         <l n="11">
                            <app>
                               <rdg wit="#txt-1 #txt-2 #txt-3 #txt-4"/>
-                              <rdg wit="#txt-5 #txt-c" varSeq="5"><add place="supralinear" hand="#pen1">▒▒▒<retrace instant="true" rend="overwritten" cause="unclear" hand="#pen1">▒▒▒</retrace> ▒▒▒</add>
+                              <rdg wit="#txt-5 #txt-c"><add place="supralinear" hand="#pen1">▒▒▒<retrace instant="true" rend="overwritten" cause="unclear" hand="#pen1">▒▒▒</retrace> ▒▒▒</add>
                                  <note>La -e- viene rivergata con lo stesso inchiostro del resto del ms.</note></rdg>
                            </app>
                         </l>

@@ -28,7 +28,8 @@ plurime, testi depennati, appunti d'autore).
   of Primary Sources, Critical Apparatus, Linking*).
 - **Apparato:** *parallel-segmentation* con `<app>`/`<rdg>` **senza `<lem>`** (scelta
   statutaria): le fasi coesistono senza gerarchizzarle in un lemma; la lezione
-  critica è a sua volta un `<rdg>` (`#txt-c`), ordinata insieme alle altre da `@varSeq`.
+  critica è a sua volta un `<rdg>` (`#txt-c`); l'ordine delle fasi è dato dai `<witness>`
+  di `<listWit>`.
 - **Fenomeni codificati:** aggiunte, cassature, sostituzioni, rivergature, spazi
   bianchi, lacune materiali e incertezze grafiche (`add`, `del`, `subst`,
   `retrace`, `space`, `gap`, `supplied`, `unclear`).

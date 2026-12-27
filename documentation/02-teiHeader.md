@@ -58,8 +58,8 @@ Il codice lingua è **`it`** (BCP 47), non `italiano`; lo Schematron lo verifica
 ## 2.4 `<revisionDesc>` — storia del *file*
 
 Registra le modifiche al **file XML** (chi, quando, cosa). Da non confondere con
-le **fasi del testo**: queste sono i `<witness>` dichiarati in `<front><listWit>`
-e ordinati da `@varSeq` (vedi [01 §1.2](01-modello-editoriale.md)). Sono due piani
+le **fasi del testo**: queste sono i `<witness>` dichiarati in `<front><listWit>`,
+che dà il loro ordine (vedi [01 §1.2](01-modello-editoriale.md)). Sono due piani
 diversi — il file non usa `<listChange>`/`@change` per le fasi.
 
 ## 2.5 `<msDesc>` — descrizione del manoscritto

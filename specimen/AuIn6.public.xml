@@ -131,6 +131,10 @@
          <variantEncoding method="parallel-segmentation" location="internal"/>
       </encodingDesc>
       <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" medium="inchiostro-nero" scribe="Bertolucci"/>
+            <handNote xml:id="pen2" medium="inchiostro-nero" scribe="Bertolucci"/>
+         </handNotes>
          <langUsage>
             <language ident="it">Lingua: Italiano</language>
          </langUsage>

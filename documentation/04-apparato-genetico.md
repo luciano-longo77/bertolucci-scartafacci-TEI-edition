@@ -19,8 +19,8 @@ Ogni luogo variante è un `<app>` che contiene **più `<rdg>` e nessun `<lem>`**
 ```xml
 <app>
   <rdg wit="#txt-c">Sempre smorta e stanca</rdg>          <!-- Tc: testo critico -->
-  <rdg wit="#txt-1" varSeq="1">E stanca <space unit="char" quantity="12"/> e stanca</rdg>
-  <rdg wit="#txt-2" varSeq="2"><del rend="overstrike-wavy" hand="#pen1">E stanca</del>
+  <rdg wit="#txt-1">E stanca <space unit="char" quantity="12"/> e stanca</rdg>
+  <rdg wit="#txt-2"><del rend="overstrike-wavy" hand="#pen1">E stanca</del>
     <space unit="char" quantity="12"/> e stanca</rdg>
 </app>
 ```
@@ -61,10 +61,8 @@ con `<subst>`, che **richiede** almeno un `<del>` e un `<add>`:
 
 ## 4.3 Ordine delle fasi
 
-L'ordine cronologico delle lezioni è il contenuto stesso dell'edizione ed è reso
-esplicito e *machine-actionable* da **`@varSeq`** sui `<rdg>` (interi crescenti:
-1, 2, 3…); `#txt-c` di norma non porta `@varSeq`. Le fasi sono i `<witness>`
-dichiarati in `<listWit>` (vedi [01 §1.2](01-modello-editoriale.md)): il progetto
+L'ordine cronologico delle lezioni è il contenuto stesso dell'edizione ed è dato
+dai `<witness>` di `<listWit>`, che dichiarano le fasi (vedi [01 §1.2](01-modello-editoriale.md)): il progetto
 **non** usa `<listChange>`/`@change`. L'assenza di `<lem>` resta invariata.
 
 ## 4.4 Annidamento e rivergature

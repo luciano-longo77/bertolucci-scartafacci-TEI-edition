@@ -17,8 +17,8 @@ allo **statuto attuale** dell'edizione e allo schema di progetto.
   stratificato: si rappresenta il *processo* di scrittura (fasi, correzioni,
   stratificazioni), non un testo fisso.
 - **Apparato:** *parallel-segmentation* con `<app>`/`<rdg>` **senza `<lem>`** —
-  scelta statutaria. Le fasi sono i `<witness>` di `<listWit>`, ordinate da
-  `@varSeq`. Vedi [04 – Apparato genetico](04-apparato-genetico.md).
+  scelta statutaria. Le fasi sono i `<witness>` di `<listWit>`, che dà
+  il loro ordine. Vedi [04 – Apparato genetico](04-apparato-genetico.md).
 - **Governance:** header di corpus unico, vocabolari controllati (mani/`medium`),
   validazione via **ODD + Schematron** con CI (vedi [`../schema/README.md`](../schema/README.md)).
 - **Standard:** TEI P5 (moduli *Header, Manuscript Description, Verse, Transcription
@@ -30,7 +30,7 @@ allo **statuto attuale** dell'edizione e allo schema di progetto.
 1. [Modello editoriale](01-modello-editoriale.md) — tipo di edizione, fasi, criteri.
 2. [Il teiHeader](02-teiHeader.md) — intestazione, header di corpus, `msDesc`.
 3. [Mani e mezzi scrittori](03-mani-e-medium.md) — `handNotes`, `@medium` (vocabolario chiuso), `@hand`.
-4. [Apparato genetico](04-apparato-genetico.md) — `app`/`rdg` senza `lem`, `add`/`del`/`subst`, `@varSeq`.
+4. [Apparato genetico](04-apparato-genetico.md) — `app`/`rdg` senza `lem`, `add`/`del`/`subst`, ordine delle fasi.
 5. [Fenomeni materiali e incertezza](05-fenomeni-materiali.md) — `space`, `gap`, `supplied`, `unclear`, `choice`, `retrace`, `hi`.
 6. [Struttura del testo](06-struttura-del-testo.md) — `body`/`div`, `head`, `lg`/`l`, `ab`.
 7. [Diritti e facsimili](07-diritti-e-facsimili.md) — testo non distribuito, immagini non esposte, due strati.

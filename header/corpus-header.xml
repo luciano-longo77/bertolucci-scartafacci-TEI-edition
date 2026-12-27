@@ -34,8 +34,8 @@
       <p>Apparato in <hi rend="italic">parallel-segmentation</hi> con più &lt;rdg&gt; e <hi
           rend="bold">senza &lt;lem&gt;</hi>: le lezioni delle diverse fasi coesistono senza
         gerarchizzarle in un lemma. La lezione critica è a sua volta un &lt;rdg&gt; (testimone <hi
-          rend="italic">txt-c</hi>). L'ordine cronologico delle fasi è espresso da <hi rend="italic"
-          >@varSeq</hi>.</p>
+          rend="italic">txt-c</hi>). L'ordine delle fasi è dato dai &lt;witness&gt; di
+        &lt;listWit&gt;.</p>
       <normalization>
         <p>Si conserva la maiuscola a inizio verso e il sistema interpuntivo dell'autografo.</p>
       </normalization>

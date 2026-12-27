@@ -186,6 +186,9 @@
          <variantEncoding method="parallel-segmentation" location="internal"/>
       </encodingDesc>
       <profileDesc>
+         <handNotes>
+            <handNote xml:id="pen1" medium="matita-grigia" scribe="Bertolucci"/>
+         </handNotes>
          <langUsage>
             <language ident="it">Lingua: Italiano</language>
          </langUsage>

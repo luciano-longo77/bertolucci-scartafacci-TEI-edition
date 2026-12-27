@@ -26,6 +26,8 @@ Per ogni file il trasferimento ha comportato:
 
 Le divergenze dei file di partenza sono state **segnalate** nel [`CHANGELOG.md`](../CHANGELOG.md) e lasciate invariate nel merito.
 
+Il 2026-12-27 sono state ripristinate le mani (`handNotes`) che il trasferimento aveva omesso in 22 file, ed è stato tolto da AuIn1 l'attributo `@varSeq`, assente nelle matrici.
+
 ## 9.3 Corpus migrato, per lotti
 
 La data è quella del primo deposito dello specimen su `main`.
@@ -46,11 +48,11 @@ Totale: **60 componimenti**. La numerazione dei lotti è quella dei messaggi di 
 - **Testo singolo**: un `msDesc`, un `msItem`.
 - **Manoscritto condiviso**: un solo `msDesc` con più `msItem`, quando un autografo raccoglie più testi (per esempio AuIn32_1 «Luna e nuvole» con «Monologo di Giovanna»).
 - **Collazione a più testimoni**: un `msDesc` per ciascun autografo collazionato. I file con più `msDesc` sono nove: AuIn21_1, AuIn24, AuIn26, AuIn32_2, AuIn42, AuIn44, AuIn47, AuIn50, Ds1.
-- **Casi particolari**: AuIn27 (trasposizione con `metamark`/`listTranspose`); testi interamente a matita (`medium="matita-grigia"`): AuIn9_2, AuIn13_2, AuIn17, AuIn59; Ds2 (primo dattiloscritto del corpus migrato con la mano dichiarata `medium="dattiloscritto"`); matrici comparative che citano altri autografi marcate `rend="riservato"` e oscurate nello specimen (per esempio in AuIn9_4, AuIn32_1, AuIn47).
+- **Casi particolari**: AuIn27 (trasposizione con `metamark`/`listTranspose`); testi interamente a matita (`medium="matita-grigia"`): AuIn9_2, AuIn9_3, AuIn9_4, AuIn9_5, AuIn13_2, AuIn17, AuIn59; Ds2 (primo dattiloscritto del corpus migrato con la mano dichiarata `medium="dattiloscritto"`); matrici comparative che citano altri autografi marcate `rend="riservato"` e oscurate nello specimen (per esempio in AuIn9_4, AuIn32_1, AuIn47).
 
 ## 9.5 Esito delle prove (commit `bf9f6ce`)
 
-Le prove sono state rieseguite in locale il 2026-12-27 sul commit indicato; per la CI è riportato l'esito registrato su GitHub.
+Le prove sono state rieseguite in locale il 2026-12-27 sul commit indicato; per la CI è riportato l'esito registrato su GitHub. Sono state ripetute nello stesso giorno dopo il ripristino delle mani e la rimozione di `@varSeq` (§9.2), con gli stessi esiti.
 
 | Prova | Ambito | Esito |
 |---|---|---|

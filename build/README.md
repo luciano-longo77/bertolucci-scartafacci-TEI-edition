@@ -40,7 +40,7 @@ ciò che lo *identifica* o lo *commenta*, dove citarne frammenti è legittimo. I
 | il testo dei versi del corpo (`l`) | l'**identificazione**: titolo, `incipit`, `explicit` (come in ogni scheda di catalogo) |
 | il testo delle letture d'apparato (`rdg`/`lem`) e degli interventi che vi stanno dentro (`del`, `add`, `retrace`, `supplied`, `hi`) | la **descrizione**: `summary` e tutta la `msDesc` |
 | | il **commento** del curatore, cioè ogni `<note>` critica, fisica o biografica, comprese le citazioni di verso che vi compaiono |
-| | tutti i **tag** e gli **attributi** (`@wit`, `@varSeq`, `@hand`, `@rend`…) e la **struttura** dell'apparato |
+| | tutti i **tag** e gli **attributi** (`@wit`, `@hand`, `@rend`…) e la **struttura** dell'apparato |
 
 ### Come funziona
 
@@ -56,7 +56,7 @@ Nel master privato il verso è trascritto con tutto il suo apparato e la relativ
 
 ```xml
 <l n="14"><app>
-  <rdg wit="#txt-3" varSeq="3"><add hand="#pen2">Sempre smorta e</add> <del hand="#pen2">e</del> stanca</rdg>
+  <rdg wit="#txt-3"><add hand="#pen2">Sempre smorta e</add> <del hand="#pen2">e</del> stanca</rdg>
 </app>
   <note type="critical">… cassa "E stanca", lasciando il secondo "e stanca" (txt2=T1);
      infine aggiunge a matita "Sempre smorta e", cassando la "e" (T3).</note></l>
@@ -66,7 +66,7 @@ Nello specimen pubblico il verso e l'apparato spariscono, mentre la nota resta i
 
 ```xml
 <l n="14"><app>
-  <rdg wit="#txt-3" varSeq="3"><add hand="#pen2">▒▒▒</add> <del hand="#pen2">▒▒▒</del> ▒▒▒</rdg>
+  <rdg wit="#txt-3"><add hand="#pen2">▒▒▒</add> <del hand="#pen2">▒▒▒</del> ▒▒▒</rdg>
 </app>
   <note type="critical">… cassa "E stanca", lasciando il secondo "e stanca" (txt2=T1);
      infine aggiunge a matita "Sempre smorta e", cassando la "e" (T3).</note></l>

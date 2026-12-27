@@ -32,8 +32,8 @@ Le sigle usate nell'apparato rimandano a questi momenti:
 
 **`xml:id` e sigla sono indipendenti.** L'`xml:id` è posizionale (`txt-1`, `txt-2`…
 in ordine di comparsa); la sigla esprime il senso genetico. Un testo con sole due
-fasi avrà `txt-1`=Tb0 e `txt-2`=**T1** (senza Tb1). La cronologia è resa
-*machine-actionable* da **`@varSeq`** sui `<rdg>` (interi crescenti). Regole
+fasi avrà `txt-1`=Tb0 e `txt-2`=**T1** (senza Tb1). L'ordine delle fasi è
+dato dai `<witness>` di `<listWit>`. Regole
 normative in [00 – Convenzioni §1](00-convenzioni.md).
 
 ## 1.3 Criterio dell'apparato: nessun lemma

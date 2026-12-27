@@ -13,6 +13,21 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-27 — Fedeltà alle matrici
+
+### Corretto
+- **Mani ripristinate in 22 file**: le `handNotes` delle matrici, che la migrazione aveva omesso, tornano
+  con lo stesso numero di mani e il `@medium` ricondotto al vocabolario controllato, senza richiami
+  `@hand` aggiunti. `matita-grigia`: AuIn9_3 (due mani), AuIn9_4, AuIn9_5. `inchiostro-nero`: AuIn6 (due
+  mani), AuIn7, AuIn8, AuIn10_1, AuIn10_2, AuIn11, AuIn14, AuIn15, AuIn16, AuIn28, AuIn29, AuIn30,
+  AuIn32_1, AuIn33, AuIn37, AuIn39, AuIn45, AuIn48, AuIn56.
+
+### Rimosso
+- **`@varSeq`**: l'attributo non compare in nessuna delle 60 matrici ed era stato introdotto dalla
+  migrazione nel solo AuIn1, da cui è tolto. L'ordine delle fasi è dato dai `<witness>` di `<listWit>`;
+  allineati `README.md`, `build/README.md`, `header/corpus-header.xml`, le schede 00, 01, 02, 04 e 09 e
+  l'indice della documentazione.
+
 ## 2026-12-27
 
 ### Aggiunto

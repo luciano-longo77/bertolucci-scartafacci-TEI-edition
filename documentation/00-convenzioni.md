@@ -24,7 +24,7 @@ standard** (`tei_all.rng`).
 ## 1. Apparato senza `<lem>` · sigle dei testimoni
 
 Apparato in *parallel-segmentation*: le fasi coesistono come più `<rdg>`, **nessun `<lem>`**; la lezione
-critica è `<rdg wit="#txt-c">`; la cronologia è in `@varSeq`. → scheda
+critica è `<rdg wit="#txt-c">`; l'ordine delle fasi è dato dai `<witness>` di `<listWit>`. → scheda
 [`04-apparato-genetico.md`](04-apparato-genetico.md).
 
 Sigle **normative** (ogni file le dichiara in `<front><listWit>`; il numero di fasi varia per componimento):
@@ -48,7 +48,7 @@ scontato che `txt-2`≡Tb1.
 sostanziali). Una correzione istantanea *a penna currente* che non altera il testo resta dentro la sua
 fase: una fase nuova deve avere un contenuto testuale reale, non un micro-fenomeno materiale.
 
-Regola tecnica: `@varSeq` interi crescenti; `#txt-c` di norma senza `@varSeq`; lezioni identiche accorpate
+Regola tecnica: lezioni identiche accorpate
 (`wit="#txt-c #txt-1"`).
 
 ---
@@ -151,5 +151,5 @@ testo-edizione.
 
 ---
 
-*Ultimo aggiornamento: 2026-11-16. Ogni modifica alle regole vincolanti va riportata insieme nell'ODD,
+*Ultimo aggiornamento: 2026-12-27. Ogni modifica alle regole vincolanti va riportata insieme nell'ODD,
 nello Schematron e in questa pagina.*
