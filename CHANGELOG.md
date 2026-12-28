@@ -20,6 +20,18 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
   migrazione: la matrice dichiara `medium="black_ink_pen+pencil"` e descrive l'autografo come vergato con
   inchiostro nero, tranne due interventi a matita ai vv. 6 e 15. La mano a matita conserva l'identificatore
   `matita` e i richiami `@hand` sono invariati. Si aggiunge alle mani ripristinate in 22 file il 2026-12-27.
+- **Rettifica della voce del 2026-12-27** — «Fedeltà alle matrici» non registrava due punti.
+  In AuIn21_2 il `@medium` della prima mano si scosta dall'etichetta della matrice, che marca a matita
+  entrambe le mani operative (`black_pencil_1`, `black_pencil_2`): lo specimen dichiara `pen1`
+  `inchiostro-nero`, perché la prosa della matrice dice il manoscritto «vergato con inchiostro nero» e il
+  facsimile attesta la stesura a inchiostro. Le correzioni del v. 2 sono a matita secondo la matrice
+  (etichetta e prosa) e `pen2` resta `matita-grigia`.
+  Il secondo punto è il criterio seguito per il `handNote` descrittivo, privo di `xml:id`: le matrici che
+  lo hanno, con un `@medium`, sono 44, e in tutte sta in un `msDesc` commentato. Questo `handNote` non fa
+  fede: in nove matrici il suo `@medium` diverge dalle mani operative (AuIn9_3, AuIn13_2, AuIn16, AuIn17,
+  AuIn28, AuIn32_1, AuIn34, AuIn59, Ds2). Valgono le mani operative e la prosa esterna a quel `msDesc`,
+  riferita al singolo testo. Fa eccezione AuIn5, privo di mani operative: lì le fonti sono il `handNote`
+  descrittivo e la prosa.
 
 ## 2026-12-27 — Fedeltà alle matrici
 
