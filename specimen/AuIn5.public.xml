@@ -168,6 +168,7 @@
       </encodingDesc>
       <profileDesc>
          <handNotes>
+            <handNote xml:id="pen1" medium="inchiostro-nero" scribe="Bertolucci"/>
             <handNote xml:id="matita" scribe="Bertolucci" medium="matita-grigia" script="handwritten">Matita grigia; due interventi tardivi (v. 6, v. 15).</handNote>
          </handNotes>
          <langUsage>

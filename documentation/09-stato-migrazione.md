@@ -2,31 +2,23 @@
 
 ## Edizione scientifica digitale degli «Scartafacci» di Attilio Bertolucci
 
-*Resoconto della migrazione dal modello «Versioning Machine» (VM) al modello di progetto. Riferito al commit `bf9f6ce` (2026-12-22).*
+*Resoconto della migrazione dal modello «Versioning Machine» (VM) al modello di progetto. Stato al commit `6ea8cbd` (2026-12-27).*
 
-## 9.1 Sintesi
+## 9.1 Esito della migrazione
 
-La migrazione del corpus dal modello VM al modello di progetto è conclusa: tutte le matrici di partenza sono state trasferite.
+Il livello principale della cartella `samples` di «Versioning Machine» conserva sessanta matrici, cinquantadue fra autografi (`AuIn*`) e dattiloscritti (`Ds*`) e otto testi anteriori a «Sirio» (`PreSirio_*`). Il modello di progetto presenta oggi sessanta specimen, uno per ciascun componimento, depositati in `specimen/` come file `*.public.xml`. Il confronto fra le due serie non registra matrici rimaste senza specimen corrispondente né specimen privi della matrice di partenza, e la migrazione del corpus è quindi conclusa. I sessanta componimenti si distribuiscono su quarantasei manoscritti, secondo il catalogo degli autografi [`08-catalogo-autografi.md`](08-catalogo-autografi.md), perché un singolo autografo può raccogliere più testi.
 
-- **60 componimenti** migrati, uno per `specimen/*.public.xml`;
-- **46 manoscritti**, secondo il catalogo in [`08-catalogo-autografi.md`](08-catalogo-autografi.md);
-- **60 matrici VM** di partenza (livello principale della cartella `samples` del progetto VM), tutte trasferite: 52 fra autografi (`AuIn*`) e dattiloscritti (`Ds*`) e 8 testi anteriori a «Sirio» (`PreSirio_*`);
-- **0 matrici non trasferite**, **0 specimen senza matrice** di partenza.
+## 9.2 Il trasferimento da un modello all'altro
 
-## 9.2 Dal modello VM al modello di progetto
+Il modello VM lasciava nel file una serie di elementi funzionali alla sua visualizzazione ed estranei alla descrizione del testo: il richiamo al foglio di stile `vmachine.xsl`, gli elementi `<facsimile>` e `<graphic>`, i `<pb>` d'immagine, i campi `extent`, `distributor` e `pubPlace`, i blocchi vuoti `projectDesc` e `refsDecl`, le note `type="render"`. Il trasferimento rimuove questi elementi e ricostruisce la descrizione del testimone (`msDesc`) secondo lo schema di progetto, con la segnatura d'archivio ricondotta al numero d'autografo corretto.
 
-Per ogni file il trasferimento ha comportato:
+L'apparato è stato riportato al metodo del progetto, la parallel-segmentation senza elemento `<lem>`, con la lezione critica affidata a un `<rdg>` del testimone critico. L'identificatore di quel testimone è `txt-c` nei testi a redazione singola e `txtNN-c`, col numero dell'autografo, nelle nove collazioni a più testimoni, dove la sigla deve restare distinta da un autografo all'altro.
 
-- rimozione degli artefatti VM: foglio `vmachine.xsl`, `<facsimile>`/`<graphic>`, `<pb>` d'immagine, `extent`/`distributor`/`pubPlace`, blocchi `projectDesc`/`refsDecl` vuoti, note `type="render"`;
-- `msDesc` ricostruito dallo schema di progetto (segnatura d'archivio al numero d'autografo corretto);
-- apparato in *parallel-segmentation* **senza `<lem>`**, lezione critica come `<rdg>` del testimone critico, `txt-c` nei testi singoli e `txtNN-c` (con il numero dell'autografo) nelle nove collazioni;
-- `@medium` ricondotto al vocabolario chiuso (`inchiostro-nero`, `inchiostro-blu`, `matita-grigia`, `dattiloscritto`); mani (`#pen1`, `#pen2`, …) locali al file;
-- puntatori `@wit`/`@hand`/`@target` prefissati con `#` e risolti; refusi di marcatura normalizzati (per esempio `substition` → `substitution`, `contexual` → `context`);
-- generazione dello *specimen* pubblico col corpo oscurato (`▒`) tramite [`build/redact.py`](../build/redact.py), con il testo integrale che resta nello strato privato.
+Gli attributi descrittivi sono stati ricondotti al vocabolario chiuso del progetto. Il mezzo scrittorio (`@medium`) ammette i soli quattro valori `inchiostro-nero`, `inchiostro-blu`, `matita-grigia` e `dattiloscritto`, mentre le mani (`#pen1`, `#pen2`, …) restano locali a ciascun file e non rinviano a un elenco di corpus. I puntatori `@wit`, `@hand` e `@target` sono stati prefissati con `#` e verificati uno per uno, e i refusi di marcatura delle matrici sono stati normalizzati, per esempio `substition` in `substitution` e `contexual` in `context`.
 
-Le divergenze dei file di partenza sono state **segnalate** nel [`CHANGELOG.md`](../CHANGELOG.md) e lasciate invariate nel merito.
+L'ultima operazione genera lo specimen pubblico. Lo strumento [`build/redact.py`](../build/redact.py) oscura il corpo del testo col carattere `▒` e lascia il testo integrale nello strato privato, fuori dal repository pubblico. Le divergenze delle matrici di partenza sono state registrate nel [`CHANGELOG.md`](../CHANGELOG.md) e lasciate invariate nel merito, perché la migrazione trasferisce la codifica esistente e non la rivede.
 
-Il 2026-12-27 sono state ripristinate le mani (`handNotes`) che il trasferimento aveva omesso in 22 file, ed è stato tolto da AuIn1 l'attributo `@varSeq`, assente nelle matrici.
+Il 2026-12-27 il trasferimento è stato reso più aderente alle matrici. Le mani (`handNote`) omesse in ventidue file sono state ripristinate, e da AuIn1 è stato tolto l'attributo `@varSeq`, che le matrici di partenza non recano.
 
 ## 9.3 Corpus migrato, per lotti
 
@@ -45,14 +37,15 @@ Totale: **60 componimenti**. La numerazione dei lotti è quella dei messaggi di 
 
 ## 9.4 Modelli di descrizione adottati
 
-- **Testo singolo**: un `msDesc`, un `msItem`.
-- **Manoscritto condiviso**: un solo `msDesc` con più `msItem`, quando un autografo raccoglie più testi (per esempio AuIn32_1 «Luna e nuvole» con «Monologo di Giovanna»).
-- **Collazione a più testimoni**: un `msDesc` per ciascun autografo collazionato. I file con più `msDesc` sono nove: AuIn21_1, AuIn24, AuIn26, AuIn32_2, AuIn42, AuIn44, AuIn47, AuIn50, Ds1.
-- **Casi particolari**: AuIn27 (trasposizione con `metamark`/`listTranspose`); testi interamente a matita (`medium="matita-grigia"`): AuIn9_2, AuIn9_3, AuIn9_4, AuIn9_5, AuIn13_2, AuIn17, AuIn59; Ds2 (primo dattiloscritto del corpus migrato con la mano dichiarata `medium="dattiloscritto"`); matrici comparative che citano altri autografi marcate `rend="riservato"` e oscurate nello specimen (per esempio in AuIn9_4, AuIn32_1, AuIn47).
+La descrizione dei testimoni segue tre modelli, secondo il rapporto fra l'autografo e il testo. Un componimento a redazione singola occupa un `msDesc` con un solo `msItem`. Quando un autografo raccoglie più testi, come AuIn32_1, che porta «Luna e nuvole» insieme a «Monologo di Giovanna», un solo `msDesc` descrive l'autografo e un `msItem` distinto descrive ciascun testo. Nelle collazioni a più testimoni ogni autografo collazionato ha il proprio `msDesc`, e i file con più `msDesc` sono nove: AuIn21_1, AuIn24, AuIn26, AuIn32_2, AuIn42, AuIn44, AuIn47, AuIn50, Ds1.
 
-## 9.5 Esito delle prove (commit `bf9f6ce`)
+Alcuni file richiedono una marcatura aggiuntiva. AuIn27 registra una trasposizione con `metamark` e `listTranspose`; Ds2, primo dattiloscritto del corpus, porta `medium="dattiloscritto"`; le matrici che citano altri autografi a scopo comparativo marcano quei richiami con `rend="riservato"`, che li oscura nello specimen pubblico, come accade in AuIn9_4, AuIn32_1 e AuIn47.
 
-Le prove sono state rieseguite in locale il 2026-12-27 sul commit indicato; per la CI è riportato l'esito registrato su GitHub. Sono state ripetute nello stesso giorno dopo il ripristino delle mani e la rimozione di `@varSeq` (§9.2), con gli stessi esiti.
+Il mezzo scrittorio distingue i testi vergati interamente a matita da quelli in cui la matita interviene su una base a inchiostro. Sette testi sono interamente a matita (`medium="matita-grigia"`), AuIn9_2, AuIn9_3, AuIn9_4, AuIn9_5, AuIn13_2, AuIn17 e AuIn59. In altri sei la matita compare solo per singoli interventi su una stesura a inchiostro nero, AuIn1, AuIn4, AuIn5, AuIn13_1, AuIn21_2 e Ds1.
+
+## 9.5 Esito delle prove
+
+Le prove sono state rieseguite in locale sul commit `6ea8cbd`. La CI «Validazione TEI» ha dato esito positivo sull'ultimo commit che ha modificato gli specimen (`382c119`, 2026-12-27), i cui specimen coincidono con quelli di `6ea8cbd`.
 
 | Prova | Ambito | Esito |
 |---|---|---|
@@ -60,4 +53,4 @@ Le prove sono state rieseguite in locale il 2026-12-27 sul commit indicato; per 
 | Grammatica RNG (jing) | header + 60 specimen | 61 conformi |
 | Integrità Schematron ISO (Saxon-HE) | header + 60 specimen | 61 conformi |
 | Redazione R1 (forma CI) | 60 specimen | 0 bloccati |
-| CI «Validazione TEI» del commit | `bf9f6ce` | esito positivo |
+| CI «Validazione TEI» (commit `382c119`) | header + specimen | esito positivo |

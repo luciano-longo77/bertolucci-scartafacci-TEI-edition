@@ -1,6 +1,6 @@
 # Catalogo degli autografi — «Scartafacci» di Attilio Bertolucci
 
-*Generato il 2026-12-27 da `build/catalogo.py` dai file in `specimen/` · 46 manoscritti, 60 componimenti. Autore: Attilio Bertolucci.*
+*Generato il 2026-12-28 da `build/catalogo.py` dai file in `specimen/` · 46 manoscritti, 60 componimenti. Autore: Attilio Bertolucci.*
 
 | Testimone | Componimento | Anno | Segnatura | Dimensioni | Versi | Stratigrafie | TEI |
 |---|---|---|---|---:|---:|---:|:--:|

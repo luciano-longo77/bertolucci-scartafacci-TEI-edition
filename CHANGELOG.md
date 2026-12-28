@@ -13,6 +13,14 @@ Attilio Bertolucci (motore pubblico e metodo). Il formato segue
 > Questo changelog riguarda il motore pubblico (schema, strumenti, documentazione,
 > specimen redatti) e le decisioni di metodo.
 
+## 2026-12-28
+
+### Corretto
+- **AuIn5** — ripristinata la mano a inchiostro nero (`pen1`, `inchiostro-nero`), omessa dalla
+  migrazione: la matrice dichiara `medium="black_ink_pen+pencil"` e descrive l'autografo come vergato con
+  inchiostro nero, tranne due interventi a matita ai vv. 6 e 15. La mano a matita conserva l'identificatore
+  `matita` e i richiami `@hand` sono invariati. Si aggiunge alle mani ripristinate in 22 file il 2026-12-27.
+
 ## 2026-12-27 — Fedeltà alle matrici
 
 ### Corretto
